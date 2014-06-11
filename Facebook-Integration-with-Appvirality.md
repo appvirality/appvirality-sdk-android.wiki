@@ -20,11 +20,7 @@ If you do not already have a Facebook app just follow these simple steps:
 4. Export the hash key from your Android keystore. All Android apps are required to be signed prior to running on a device and you will already have created a keystore while building your Android app.
 Your keystore contains a public key which Facebook needs to identify your Android app.On your development machine (where you are building your Android app), run the following command to generate a key hash:
 <pre>keytool -exportcert -alias myReleasekey -keystore “C:\Users\location-of-your-release-key\keyname” | “c:\openssl\bin\openssl” sha1 -binary | “c:\openssl\bin\openssl” base64</pre>
-
-<b>Make sure you use the correct key store to generate the hash.</b> 
-For more help visit [How to Get Android Hash Key?](http://techpep.com/2014/04/facebook-release-key-hashes-for-android-app/)
-
-5. **Next add your key hash to your Facebook app.**
+5. Next add your key hash to your Facebook app.
 
 Paste your key into the “key hash” section of your Facebook app.
 ![](https://github.com/appvirality/appvirality-sdk-android/raw/master/images/FB6.jpg)
@@ -32,3 +28,7 @@ Paste your key into the “key hash” section of your Facebook app.
 **NOTE:** Ensure Android Native Deep Linking is **DISABLED** and Enable **Single Sign On**.
 
 Generally it makes sense to add BOTH your **debug** and your **release** keys to Facebook to avoid problems during development and testing.
+
+<b>Make sure you use the correct key store to generate the hash.</b> 
+For more help visit [How to Get Android Hash Key?](http://techpep.com/2014/04/facebook-release-key-hashes-for-android-app/)
+
