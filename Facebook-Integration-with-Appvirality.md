@@ -1,0 +1,27 @@
+# Facebook Integration with Appvirality
+
+Integrating Facebook with Appvirality helps to maximize the exposure and promotion of your app.
+
+To add Facebook authentication, you’ll need a Facebook App ID. If you already have a Facebook app, you can verify the process once again.
+
+## Creating Facebook Application
+
+If you do not already have a Facebook app just follow these simple steps:
+
+1. First create a Facebook app. Go to [https://developers.facebook.com/apps](https://developers.facebook.com/apps) and create a new app:
+![](https://github.com/appvirality/appvirality-sdk-android/raw/master/images/FB1.jpg)
+
+2. Your newly created Facebook app will have an ID, which is the ID used in Appvirality and can be found on your Facebook Developer page:
+![](https://github.com/appvirality/appvirality-sdk-android/raw/master/images/FB2.jpg)
+
+3. Add the Android “platform”:
+![](https://github.com/appvirality/appvirality-sdk-android/raw/master/images/FB3.jpg)
+![](https://github.com/appvirality/appvirality-sdk-android/raw/master/images/FB4.jpg)
+![](https://github.com/appvirality/appvirality-sdk-android/raw/master/images/FB5.jpg)
+
+4. Export the hash key from your Android keystore. All Android apps are required to be signed prior to running on a device and you will already have created a keystore while building your Android app.
+
+Your keystore contains a public key which Facebook needs to identify your Android app.
+
+On your development machine (where you are building your Android app), run the following command to generate a key hash:
+`keytool -exportcert -alias myReleasekey -keystore “C:\Users\location-of-your-release-key\keyname” | “c:\openssl\bin\openssl” sha1 -binary | “c:\openssl\bin\openssl” base64`
