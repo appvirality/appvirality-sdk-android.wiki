@@ -45,4 +45,4 @@ graph.facebook.com.consumer_key = 296405310528001
 
 ##Finished
 
-You've successfully completed the setup for Facebook 
+You've successfully completed the setup for Facebook. 
