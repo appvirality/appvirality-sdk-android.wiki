@@ -1,5 +1,3 @@
-## Facebook Integration with Appvirality
-
 Integrating Facebook with Appvirality helps to maximize the exposure and promotion of your app.
 
 To add Facebook authentication, you’ll need a Facebook App ID. If you already have a Facebook app, you can verify the process once again.
