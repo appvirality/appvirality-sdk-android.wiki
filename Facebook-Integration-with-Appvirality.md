@@ -33,3 +33,5 @@ Paste your key into the “key hash” section of your Facebook app.
 ![](https://github.com/appvirality/appvirality-sdk-android/raw/master/images/FB6.jpg)
 
 **NOTE:** Ensure Android Native Deep Linking is **DISABLED** and Enable **Single Sign On**.
+
+Generally it makes sense to add BOTH your debug and your release keys to Facebook to avoid problems during development and testing.
