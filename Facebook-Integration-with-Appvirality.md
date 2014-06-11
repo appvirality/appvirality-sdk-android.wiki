@@ -24,7 +24,7 @@ Your keystore contains a public key which Facebook needs to identify your Androi
 <b>Make sure you use the correct key store to generate the hash.</b> 
 For more help visit [How to Get Android Hash Key?](http://techpep.com/2014/04/facebook-release-key-hashes-for-android-app/)
 
-5. Next add your key hash to your Facebook app.
+Next add your key hash to your Facebook app.
 
 Paste your key into the “key hash” section of your Facebook app.
 ![](https://github.com/appvirality/appvirality-sdk-android/raw/master/images/FB6.jpg)
