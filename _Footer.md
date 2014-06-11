@@ -1,1 +1,1 @@
-copyright@2014 Appvirality.com
+@ 2014 Appvirality.com
