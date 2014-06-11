@@ -17,10 +17,8 @@ If you do not already have a Facebook app just follow these simple steps:
 ![](https://github.com/appvirality/appvirality-sdk-android/raw/master/images/FB4.jpg)
 ![](https://github.com/appvirality/appvirality-sdk-android/raw/master/images/FB5.jpg)
 
-4. Export the hash key from your Android keystore. All Android apps are required to be signed prior to running on a device and you will already have created a keystore while building your Android app.
-
-Your keystore contains a public key which Facebook needs to identify your Android app.
-
+4. Export the hash key from your Android keystore. All Android apps are required to be signed prior to running on a device and you will already have created a keystore while building your Android app.<br/>
+Your keystore contains a public key which Facebook needs to identify your Android app.<br/>
 On your development machine (where you are building your Android app), run the following command to generate a key hash:
 <pre>keytool -exportcert -alias myReleasekey -keystore “C:\Users\location-of-your-release-key\keyname” | “c:\openssl\bin\openssl” sha1 -binary | “c:\openssl\bin\openssl” base64</pre>
 
