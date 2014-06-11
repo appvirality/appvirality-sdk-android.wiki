@@ -22,4 +22,4 @@ If you do not already have a Facebook app just follow these simple steps:
 Your keystore contains a public key which Facebook needs to identify your Android app.
 
 On your development machine (where you are building your Android app), run the following command to generate a key hash:
-`keytool -exportcert -alias myReleasekey -keystore “C:\Users\location-of-your-release-key\keyname” | “c:\openssl\bin\openssl” sha1 -binary | “c:\openssl\bin\openssl” base64`
+<pre>`keytool -exportcert -alias myReleasekey -keystore “C:\Users\location-of-your-release-key\keyname” | “c:\openssl\bin\openssl” sha1 -binary | “c:\openssl\bin\openssl” base64`</pre>
