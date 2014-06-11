@@ -34,3 +34,15 @@ Generally it makes sense to add BOTH your **debug** and your **release** keys to
 <b>Make sure you use the correct key store to generate the hash.</b> 
 For more help visit [How to Get Android Hash Key?](http://techpep.com/2014/04/facebook-release-key-hashes-for-android-app/)
 
+## Configuring Facebook in Appvirality
+
+Once you have a facebook application, simply add your Facebook app Id your **appvirality.properties** file:
+
+<pre>
+#facebook
+graph.facebook.com.consumer_key = 296405310528001
+</pre>
+
+##Finished
+
+You've successfully completed the setup for Facebook 
