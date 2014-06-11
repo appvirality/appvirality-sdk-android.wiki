@@ -1,4 +1,4 @@
-# Facebook Integration with Appvirality
+## Facebook Integration with Appvirality
 
 Integrating Facebook with Appvirality helps to maximize the exposure and promotion of your app.
 
