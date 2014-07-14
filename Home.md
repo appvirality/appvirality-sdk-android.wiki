@@ -8,3 +8,4 @@ Welcome to the Appvirality Android SDK wiki!
 6. [Optional] [Growth Hacks on Custom Events](https://github.com/appvirality/appvirality-sdk-android#optionallaunch-growth-hack-screen-on-custom-event)
 7. [Optional] [Getting Launch Message from Dashboard](https://github.com/appvirality/appvirality-sdk-android#getting-launch-message-from-dashboard)
 8. [Optional] [Exclude Premium Users](https://github.com/appvirality/appvirality-sdk-android#optionalexclude-premium-users)
+9. [Optional] [Custom Fonts](https://github.com/appvirality/appvirality-sdk-android#optionalcustom-fonts)
