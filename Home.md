@@ -9,3 +9,4 @@ Welcome to the Appvirality Android SDK wiki!
 7. [Optional] [Event Listener on Campaign Availability](https://github.com/appvirality/appvirality-sdk-android#optionalevent-listener-on-campaign-availability)
 8. [Optional] [Exclude Premium Users](https://github.com/appvirality/appvirality-sdk-android#optionalexclude-premium-users)
 9. [Optional] [Custom Fonts](https://github.com/appvirality/appvirality-sdk-android#optionalcustom-fonts)
+10. [Optional] [Campaign Controls](https://github.com/appvirality/appvirality-sdk-android#optionalcampaign-controls)
