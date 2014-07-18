@@ -6,7 +6,6 @@ Welcome to the Appvirality Android SDK wiki!
 4. [Proguard Configuration](https://github.com/appvirality/appvirality-sdk-android#proguard-configuration)
 5. [Optional] Twitter Integration with Appvirality
 6. [Optional] [Custom UI & Growth Hacks on Custom Events](https://github.com/appvirality/appvirality-sdk-android#optionalcustom-ui--launch-growth-hack-on-custom-event)
-7. [Optional] [Event Listener on Campaign Availability](https://github.com/appvirality/appvirality-sdk-android#optionalevent-listener-on-campaign-availability)
-8. [Optional] [Exclude Premium Users](https://github.com/appvirality/appvirality-sdk-android#optionalexclude-premium-users)
-9. [Optional] [Custom Fonts](https://github.com/appvirality/appvirality-sdk-android#optionalcustom-fonts)
-10. [Optional] [Campaign Controls](https://github.com/appvirality/appvirality-sdk-android#optionalcampaign-controls)
+7. [Optional] [Exclude Premium Users](https://github.com/appvirality/appvirality-sdk-android#optionalexclude-premium-users)
+8. [Optional] [Custom Fonts](https://github.com/appvirality/appvirality-sdk-android#optionalcustom-fonts)
+9. [Optional] [Campaign Controls](https://github.com/appvirality/appvirality-sdk-android#optionalcampaign-controls)
