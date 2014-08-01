@@ -1,0 +1,26 @@
+In case of M-Commerce Apps , Dynamic share message is much required to compel all the people who are following the person tweets/shares about their just bought product.
+
+User Replacement Token in your Tweet or Share Message/Title while you are creating the Campaign at Appvirality Dashboard.
+
+**Replacement Tokens :** #ProductName# , #StoreName#.
+
+**For Example :** If you want your Campaign Share message to be post on users time line as <b>"Just bought awesome **Flora Bangles** at **XYZ** Store, you must have a look" </b>
+
+Your Campaign Share message Should be some thing like <b>"Just bought awesome #ProductName# at #StoreName# Store, you must have a look"</b>
+
+# What you should do to Make this Happen?
+
+To make this happen, 
+1. Just configure your campaign Share message as stated above.
+2. Let us know the product name that the user just bought from your store. Use **AppviralityAPI.productName** to set the product name.
+3. Use **AppviralityAPI.productImageURL** to set the Product Image URL, which will go along with shared message.
+
+Example:
+
+<code>
+AppviralityAPI.productName = "Your Product Name";
+AppviralityAPI.productImageURL = "http://www.mywebsite.com/images/shareimage.jpg";
+AppviralityAPI.productURL = "http://www.mywebsite.com/products/10";
+AppviralityAPI.storeName = "Your Store Name";
+</code>
+
