@@ -8,14 +8,14 @@ User Replacement Token in your Tweet or Share Message/Title while you are creati
 
 Your Campaign Share message Should be some thing like <b>"Just bought awesome #ProductName# at #StoreName# Store, you must have a look"</b>
 
-# What you should do to Make this Happen?
+### What you should do to Make this Happen?
 
 To make this happen, 
 1. Just configure your campaign Share message as stated above.
 2. Let us know the product name that the user just bought from your store. Use **AppviralityAPI.productName** to set the product name.
 3. Use **AppviralityAPI.productImageURL** to set the Product Image URL, which will go along with shared message.
 
-Example:
+**Example:**
 
 <code>
 AppviralityAPI.productName = "Your Product Name";
