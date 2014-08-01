@@ -11,7 +11,7 @@ Your Campaign Share message should be something like <b>"Just bought awesome #Pr
 ### What you should do to Make this Happen?
 
 1. Just configure your campaign Share message as stated above.
-2. Just let our SDK know the **product name** that the user just bought from your store before calling <code>showLaunchBar</code>. Use **AppviralityAPI.productName** to set the product name.
+2. Just let our SDK know the **product name** that your customer just bought from your store.Do this before calling <code>showLaunchBar</code> by using **AppviralityAPI.productName** property.
 3. Use **AppviralityAPI.productImageURL** to set the Product Image URL, which will go along with shared message.
 
 **Example:**
