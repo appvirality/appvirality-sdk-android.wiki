@@ -6,7 +6,7 @@ User Replacement Token in your Tweet or Share Message/Title while you are creati
 
 **For Example :** If you want your Campaign Share message to be post on users time line as <b>"Just bought awesome **Flora Bangles** at **XYZ** Store, you must have a look" </b>
 
-Your Campaign Share message Should be some thing like <b>"Just bought awesome #ProductName# at #StoreName# Store, you must have a look"</b>
+Your Campaign Share message should be something like <b>"Just bought awesome #ProductName# at #StoreName# Store, you must have a look"</b>
 
 ### What you should do to Make this Happen?
 
@@ -17,10 +17,10 @@ To make this happen,
 
 **Example:**
 
-<code>
+<pre><code>
 AppviralityAPI.productName = "Your Product Name";
 AppviralityAPI.productImageURL = "http://www.mywebsite.com/images/shareimage.jpg";
 AppviralityAPI.productURL = "http://www.mywebsite.com/products/10";
 AppviralityAPI.storeName = "Your Store Name";
-</code>
+</code></pre>
 
