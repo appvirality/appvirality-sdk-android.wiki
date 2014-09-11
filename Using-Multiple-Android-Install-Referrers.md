@@ -16,12 +16,12 @@ public class ManyInstallReferrerReceiver extends BroadcastReceiver {
 Then, in your AndroidManifest.xml, you can refer to this class instead of Appvirality:
 
 <pre><code>
-<receiver
+&lt;receiver
   android:name="YourPackageName.ManyInstallReferrerReceiver"
-  android:exported="true">
-  <intent-filter>
-    <action
-     android:name="com.android.vending.INSTALL_REFERRER" />
-  </intent-filter>
-</receiver>
+  android:exported="true"&gt;
+  &lt;intent-filter&gt;
+    &lt;action
+     android:name="com.android.vending.INSTALL_REFERRER" /&gt;
+  &lt;/intent-filter&gt;
+&lt;/receiver&gt;
 </code></pre>
