@@ -1,4 +1,4 @@
-Google Play Store will only deliver referrer information to a single receiver. If your app has multiple install referrer in AndroidManifest.xml file it is very likely that your referrer won’t get called upon app installation. This is a known issue with multiple install referrers, but there is a nice workaround - you can call all of your trackers individually using your own "parent" tracker. 
+Google Play Store will only deliver referrer information to a single receiver. If your app has multiple install referrer in AndroidManifest.xml file, it is very likely that your referrer won’t get called upon app installation. This is a known issue with multiple install referrers, but there is a nice workaround - you can call all of your trackers individually using your own "parent" tracker. 
 
 You'll want to include a class like this in your application
 <pre><code>
@@ -13,7 +13,7 @@ public class ManyInstallReferrerReceiver extends BroadcastReceiver {
 }
 </code></pre>
 
-Then, in your AndroidManifest.xml, you can refer to this class instead of Appvirality:
+Then, in your AndroidManifest.xml, you can refer to this class instead of Appvirality install referrer:
 
 <pre><code>
 &lt;receiver
