@@ -10,3 +10,7 @@ Welcome to the Appvirality Android SDK wiki!
 8. [Optional] [Custom Fonts](https://github.com/appvirality/appvirality-sdk-android/wiki/Using-Custom-Fonts)
 9. [Optional] [Campaign Controls](https://github.com/appvirality/appvirality-sdk-android#optionalcampaign-controls)
 10. [Optional] [Dynamic Share Message](https://github.com/appvirality/appvirality-sdk-android/wiki/Dynamic-Share-Message)
+11. [Optional] [Remind Later Settings](https://github.com/appvirality/appvirality-sdk-android/wiki/Remind-Later-Settings)
+12. [Optional] [Using Custom Domain for Landing Page](https://github.com/appvirality/appvirality-sdk-android/wiki/Using-Custom-Domain-for-Landing-Page)
+13. [Optional] [Using Multiple Android Install Referrers](https://github.com/appvirality/appvirality-sdk-android/wiki/Using-Multiple-Android-Install-Referrers)
+14. [Optional] [To Whom and When to Show Growth Hack](https://github.com/appvirality/appvirality-sdk-android/wiki/To-Whom-and-When-to-Show-Growth-Hack)
