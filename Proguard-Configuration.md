@@ -1,4 +1,3 @@
-### Proguard Configuration with Appvirality SDK
 
 <H3>Proguard Configuration</H3>
 
