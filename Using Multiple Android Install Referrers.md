@@ -12,7 +12,7 @@ public class ManyInstallReferrerReceiver extends BroadcastReceiver {
    }
 }
 </code></pre>
-
+<script src="https://gist.github.com/RamPapineni/eeffa414f39323ce7180.js"></script>
 Then, in your AndroidManifest.xml, you can refer to this class instead of Appvirality install referrer:
 
 <pre><code>
