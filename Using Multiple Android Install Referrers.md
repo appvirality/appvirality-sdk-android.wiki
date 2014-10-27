@@ -5,10 +5,10 @@ You'll want to include a class like this in your application
 public class ManyInstallReferrerReceiver extends BroadcastReceiver {
   @Override
    public void onReceive(Context context, Intent intent) {
-     AppviralityInstallReferrerReceiver avInstallReferrer = new AppviralityInstallReferrerReceiver();
-     avInstallReferrer.onReceive(context, intent);
-     // Now you can pass the same intent on to other services,
-     // or process it yourself
+
+     new com.appvirality.android.AppviralityInstallReferrerReceiver().onReceive(context, intent);
+     // Now you can pass the same intent on to other services
+     new com.google.analytics.tracking.android.CampaignTrackingReceiver().onReceive(context, intent);
    }
 }
 </code></pre>
