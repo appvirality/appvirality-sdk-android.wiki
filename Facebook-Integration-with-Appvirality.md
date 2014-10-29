@@ -50,7 +50,7 @@ graph.facebook.com.consumer_key = 296405310528001
 
 You've successfully completed the setup for Facebook. 
 
-<b>NOTE :+1: 1)  Sometimes you may get error "Facebook key hash does not match any stored key hashes" while posting on Facebook.</b> There are many reasons for this issue please go through the following link
+<b>NOTE: :+1: 1)  Sometimes you may get error "Facebook key hash does not match any stored key hashes" while posting on Facebook.</b> There are many reasons for this issue please go through the following link
 http://stackoverflow.com/questions/20506658/android-facebook-sdk-key-hash-does-not-match-any-stored-key-hashes-when-uploadi/23753734#23753734 
 <br/><br/> 
 2) Executing this line Log.d("KeyHash:", Base64.encodeToString(md.digest(), Base64.DEFAULT)); more than once will give you different keys, only consider first key.
