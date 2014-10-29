@@ -49,3 +49,6 @@ graph.facebook.com.consumer_key = 296405310528001
 ##Finished
 
 You've successfully completed the setup for Facebook. 
+
+NOTE : <b>Sometimes you may get error "Facebook key hash does not match any stored key hashes" while posting on Facebook.</b> There are many reasons for this issue please go through the following link
+http://stackoverflow.com/questions/20506658/android-facebook-sdk-key-hash-does-not-match-any-stored-key-hashes-when-uploadi/23753734#23753734
