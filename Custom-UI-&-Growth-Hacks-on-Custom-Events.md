@@ -20,7 +20,7 @@ AppviralityAPI.setHandlerListener(new AppviralityAPI.CampaignHandlerInterface() 
         });
 </code></pre>
  
-Let's say you want to Launch GrowthHack screen on button click , use following code
+After completing the above step, you have to launch the Growth Hack. Let's say, if you want to Launch GrowthHack screen on button click , use following code
 
 <pre><code>
 // Handle onClick event of your custom UI to launch the Growth Hack screen       
