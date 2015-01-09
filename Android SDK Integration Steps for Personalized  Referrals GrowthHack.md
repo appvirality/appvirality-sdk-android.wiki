@@ -11,7 +11,7 @@ Appvirality Android SDK supports from Android (API level 8) and higher.
 Integrating Appvirality into your App
 -------------------------------------
 
-<H3>Getting Started:</H3>
+<H4>STEP 1</H4><H3>Getting Started:</H3>
 
 1) Download the latest App Virality SDK from http://www.appvirality.com and unzip the archive into your workspace.<br/>
 
