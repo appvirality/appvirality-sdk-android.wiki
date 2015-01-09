@@ -28,7 +28,18 @@ NOTE: If your IDE complains that the project already exists, select the 'Copy pr
 2) Add the <b>AppViralityUI</b> Android library project to your application project.
 
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/pr_Addreference.jpg?raw=true "Add AppViralityUI Library Project to your Application")
-<H4>Set up your Appvirality Keys</H4>
+
+<H4>STEP 3 - Configure Your Application Project Properties</H4>
+
+1) Open the file named project.properties under your application project.
+
+![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/pr-ProjectProperties1_with_border.jpg?raw=true "Add AppViralityUI Library Project to your Application")
+
+2) Add the property manifestmerger.enabled=true
+
+![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/pr-ProjectProperties2_with_border.jpg?raw=true "Add AppViralityUI Library Project to your Application")
+
+<H4>STEP 4 - Set up your Appvirality Keys</H4>
 
 3) Once you have registered on Appvirality.com website and added a new app, you will be given an App key.
 
