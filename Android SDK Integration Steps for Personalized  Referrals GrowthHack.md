@@ -58,7 +58,7 @@ appvirality.appkey = 02e1r5e99b94f56t69f42a32a00d2e7ff
 
 NOTE: Don't forget to replace the key "02e1r5e99b94f56t69f42a32a00d2e7ff" with your App Key.
 
-<H4>STEP 4 - Configure your AndroidManifest.xml</H4>
+<H4>STEP 5 - Configure your AndroidManifest.xml</H4>
 
 Add the following lines to your AndroidManifest.xml within the 
 <code>&lt;manifest...&gt;</code>
@@ -80,9 +80,9 @@ Add the following lines to your AndroidManifest.xml within the
 &lt;/manifest&gt;
 </code></pre>
 
-<H4>STEP 5 - Initializing the Appvirality SDK</H4>
+<H4>STEP 6 - Initializing the Appvirality SDK</H4>
 
-1) To use the Appvirality SDK , you must first initialize it by calling <b>AppviralityAPI.init</b> with your application context. This method in Appvirality must be called before you use other features. Please call this method on the <b>onCreate()</b> method of your Activity class.(preferably in your main application activity). 
+1) To use the Appvirality SDK , you must first initialize it by calling <b>AppviralityAPI.init</b> with your application context. This method in Appvirality must be called before you use other features. Please call this method on the <b>onCreate()</b> method of your Activity class.(preferably in your Splash Screen, so that your campaigns will get ready in background without effecting your user experience). 
 <pre><code>
 AppviralityAPI.init(getApplicationContext());
 </code></pre>
