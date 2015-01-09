@@ -146,7 +146,8 @@ Extend the <b>Application</b> class in your App and Add the following lines in s
 				Log.d("", "user checkReferrerReward result : " + postdata);				
 			}
 		});
-
+</code></pre>
+<pre><code>
         // if you have FriendReward in the rewards list call this in your global class
         AppviralityAPI.checkFriendReward(getApplicationContext(), new AppviralityAPI.FriendRewardListner() {			
 			@Override
@@ -157,6 +158,8 @@ Extend the <b>Application</b> class in your App and Add the following lines in s
 				Log.d("", "user checkFriendReward result : " + postdata);				
 			}
 		});
+</code></pre>
+<pre><code>
         
         // if you have reward type as Transaction or custom event in rewards list call this in your global class
         AppviralityAPI.onSuccessfullConversion(getApplicationContext(), new ConversionEventListner() {			
