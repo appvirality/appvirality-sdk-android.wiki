@@ -21,11 +21,11 @@ Integrating Appvirality into your App
 
 NOTE: If your IDE complains that the project already exists, select the 'Copy projects into workspace' option while importing the library.
 
-<H4>Adding AppVirality Library Project Reference to your application project</H4>
+<H4>STEP 2 - Adding AppVirality Library Project Reference to your application project</H4>
 
-3) Right click on your project and select Properties.
+1) Right click on your project and select Properties.
 
-4) Add the <b>AppViralityUI</b> Android library project to your application project.
+2) Add the <b>AppViralityUI</b> Android library project to your application project.
 
 <H4>Set up your Appvirality Keys</H4>
 
