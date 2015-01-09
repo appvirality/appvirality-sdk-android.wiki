@@ -129,6 +129,10 @@ You can launch the GrowthHack from popup dialog. You can configure the popup dia
 AppviralityUI.showLaunchPopup(this, AppviralityUI.GH.Word_of_Mouth);
 </code></pre>
 
+<H4>STEP 9 - Check for Referrer/Friend Rewards and Conversion Notifications</H4>
+
+Campaign Rewards can be configured in the AppVirality Dashboard to be reported as either a client-side or server-side callbacks. If configured for client-side callbacks, code similar to the following can be added in your Application.
+
 <H4>Finished Integration</H4>
 
 Congratulations!
@@ -136,7 +140,7 @@ You have successfully completed the "Personalized-Referral" GrowthHack integrati
 
 <H4>Whats Next</H4>
 
-Sitback and witch Appvirality in action by creating the campaigns from <a href="http://www.appvirality.com/DashBoard">Appvirality Dashboard.</a>
+Sitback and watch Appvirality in action by creating the campaigns from <a href="http://www.appvirality.com/DashBoard">Appvirality Dashboard.</a>
 
 <H3>Need more Customization:</H3>
 
