@@ -15,7 +15,7 @@ Integrating Appvirality into your App
 
 1) Download the latest App Virality SDK from http://www.appvirality.com and unzip the archive.<br/>
 
-![Alt text](images/download-SDK.jpg?raw=true "You can see this in AppVirality Dashboard")
+![Alt text](https://github.com/github/training-kit/blob/master/images/download-SDK.jpg?raw=true "You can see this in AppVirality Dashboard")
 
 2) We are providing SDK in the form of <b>jar</b> file. Simply copy the <b>AppviralitySDK.jar</b> into your <b>libs</b> folder of Android eclipse project.
 
