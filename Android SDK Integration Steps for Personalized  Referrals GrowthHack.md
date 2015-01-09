@@ -99,7 +99,17 @@ NOTE: Replace "MyActivity" with your Activity Class Name.
 
 <H4>STEP 8 - Show Personalized Referral Growth Hack</H4>
 
-Now, time has come. You can launch the <b>Personalized Referral GrowthHack</b> .
+Now, time has come. You can launch the <b>Personalized Referral GrowthHack</b> in 3 different ways. You can use any of these 3 options to launch the growthhack.
+
+<h3>Option 1 - Launch from custom button i.e from App menu</h3>
+
+AppviralityUI.showGrowthHack(MainActivity.this, AppviralityUI.GH.Word_of_Mouth);
+
+![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/personalized-referrals.jpg?raw=true)
+<h3>Option 2 - Mini notification</h3>
+AppviralityUI.showLaunchBar(this, AppviralityUI.GH.Word_of_Mouth);
+<h3>Option 3 - Launch GrowthHack from Popup</h3>
+AppviralityUI.showLaunchPopup(this, AppviralityUI.GH.Word_of_Mouth);
   
 Now , Little clean up. Call <b>AppviralityAPI.onStop()</b> in your Activity <b>onStop()</b> method.
 <pre><code>
