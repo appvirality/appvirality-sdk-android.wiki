@@ -89,7 +89,7 @@ AppviralityAPI.init(getApplicationContext());
 </code></pre>
 <H4>STEP 7 - Personalized Welcome Screen</H4>
 
-Personalized welcome screen will be shown to new users(Friend/receiver). Friend reward will be shown in this welcome screen along with reward claim options(such as SignUp or Email Gating..etc).By default welcome message will be generated according to referral campaign created in Dashboard. You can change the default message from Dashboard itself.
+Personalized welcome screen will be shown to new users(Friend/receiver). Friend reward will be shown in this welcome screen along with reward claim options(such as SignUp or Email Gating..etc).By default welcome message will be generated according to your referral campaign, which you have created from Dashboard. You can change this default welcome message from Dashboard itself.
 
 <pre><code>
 AppviralityUI.showWelcomeScreen(MyActivity.this);
@@ -97,6 +97,10 @@ AppviralityUI.showWelcomeScreen(MyActivity.this);
 
 NOTE: Replace "MyActivity" with your Activity Class Name.
 
+<H4>STEP 8 - Show Personalized Referral Growth Hack</H4>
+
+Now, time has come. You can launch the <b>Personalized Referral GrowthHack</b> .
+  
 Now , Little clean up. Call <b>AppviralityAPI.onStop()</b> in your Activity <b>onStop()</b> method.
 <pre><code>
 @Override
