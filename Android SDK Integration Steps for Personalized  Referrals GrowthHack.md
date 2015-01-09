@@ -1,4 +1,4 @@
-SDK Integration Steps for Customer Retention
+Personalized  Referrals - SDK Integration Steps
 =======================
 
 <H3>Introduction:</H3>
