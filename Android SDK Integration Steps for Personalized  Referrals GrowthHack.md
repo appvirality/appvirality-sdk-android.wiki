@@ -23,8 +23,8 @@ NOTE: If your IDE complains that the project already exists, select the 'Copy pr
 
 <H4>Adding AppVirality Library Project Reference to your application project</H4>
 
-1) Right click on your project and select Properties.
-2) Add the <b>AppViralityUI</b> Android library project to your application project.
+3) Right click on your project and select Properties.
+4) Add the <b>AppViralityUI</b> Android library project to your application project.
 
 <H4>Set up your Appvirality Keys</H4>
 
