@@ -104,37 +104,35 @@ NOTE: Replace "MyActivity" with your Activity Class Name.
 
 Now, time has come. You can launch the <b>Personalized-Referral GrowthHack</b> in 3 different ways. You can use any of these 3 options to launch the growthhack.
 
-<h3>Option 1 - Launch from custom button i.e from App menu</h3>
+<h6>Option 1 - Launch from custom button i.e from "Invite Friends" or "Refer & Earn" button from your App menu</h6>
 
-Add following line in your custom button click
+Add the following line in your custom button click to launch the GrowthHack.
 <pre><code>
 AppviralityUI.showGrowthHack(MainActivity.this, AppviralityUI.GH.Word_of_Mouth);
 </code></pre>
+<b>Example:</b>
+
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/personalized-referrals.jpg?raw=true)
-<h3>Option 2 - Mini notification</h3>
+
+<h6>Option 2 - Mini notification</h6>
+
+You can launch the GrowthHack from Mini notification. Just add the following line in the activity in which you want to show the mini notification. You can configure the Mini notification message and style from AppVirality Dashboard and you need not update your app every time you make the modifications.
 
 <pre><code>
 AppviralityUI.showLaunchBar(this, AppviralityUI.GH.Word_of_Mouth);
 </code></pre>
-<h3>Option 3 - Launch GrowthHack from Popup</h3>
 
+<h6>Option 3 - Launch GrowthHack from Popup</h6>
+
+You can launch the GrowthHack from popup dialog. You can configure the popup dialog message and style from AppVirality Dashboard and you need not update your app every time you make the modifications. 
 <pre><code>
 AppviralityUI.showLaunchPopup(this, AppviralityUI.GH.Word_of_Mouth);
-</code></pre>
-  
-Now , Little clean up. Call <b>AppviralityAPI.onStop()</b> in your Activity <b>onStop()</b> method.
-<pre><code>
-@Override
-	protected void onStop() {
-		super.onStop();
-		AppviralityAPI.onStop();
-	}
 </code></pre>
 
 <H4>Finished Integration</H4>
 
 Congratulations!
-You have successfully completed the integration process. 
+You have successfully completed the "Personalized-Referral" GrowthHack integration process. 
 
 <H4>Whats Next</H4>
 
