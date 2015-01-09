@@ -19,17 +19,17 @@ Integrating Appvirality into your App
 
 2) We are providing SDK in the form of <b>jar</b> file. Simply copy the <b>AppviralitySDK.jar</b> into your <b>libs</b> folder of Android eclipse project.
 
-![Alt text](images/Add-Appvirality-SDK-to-libs.jpg?raw=true)
+![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/Add-Appvirality-SDK-to-libs.jpg?raw=true)
 
 <H4>Set up your Appvirality Keys</H4>
 
 3) Once you have registered on Appvirality.com website and added a new app, you will be given an App key.
 
-![Alt text](images/App-key-obtaining.jpg?raw=true)
+![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/App-key-obtaining.jpg?raw=true)
 
 4) Create a configuration file in the <b>assets</b> path of your project called <b>appvirality.properties</b>
 
-![Alt text](images/setup-av-keys.jpg?raw=true)
+![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/setup-av-keys.jpg?raw=true)
 
    Within this file, enter your AppVirality App key:
    
