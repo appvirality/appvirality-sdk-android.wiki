@@ -133,6 +133,40 @@ AppviralityUI.showLaunchPopup(this, AppviralityUI.GH.Word_of_Mouth);
 
 Campaign Rewards can be configured in the AppVirality Dashboard to be reported as either a client-side or server-side callbacks. If configured for client-side callbacks, code similar to the following can be added in your Application.
 
+Extend the <b>Application</b> class in your App and Add the following lines in side onCreate method.
+ 
+<pre><code>
+// if you have ReferrerReward in the rewards list call this in your global class
+        AppviralityAPI.checkReferrerReward(getApplicationContext(), new AppviralityAPI.ReferrerRewardListner() {			
+			@Override
+			public void onReferrerReward(JSONObject postdata) {
+				
+				// add this call after accepting of reward to confirm.
+				AppviralityAPI.acceptReward(postdata);
+				Log.d("", "user checkReferrerReward result : " + postdata);				
+			}
+		});
+
+        // if you have FriendReward in the rewards list call this in your global class
+        AppviralityAPI.checkFriendReward(getApplicationContext(), new AppviralityAPI.FriendRewardListner() {			
+			@Override
+			public void onFriendReward(JSONObject postdata) {
+				
+				// add this call after accepting of reward to confirm.
+				AppviralityAPI.acceptReward(postdata);
+				Log.d("", "user checkFriendReward result : " + postdata);				
+			}
+		});
+        
+        // if you have reward type as Transaction or custom event in rewards list call this in your global class
+        AppviralityAPI.onSuccessfullConversion(getApplicationContext(), new ConversionEventListner() {			
+			@Override
+			public void onConversionEventSuccess(String eventName, String transactionValue, String transactionUnit, JSONObject postdata) {
+				Log.d("", "user SaveConversionEvent result : " + postdata);				
+			}
+		});
+
+</code></pre>
 <H4>Finished Integration</H4>
 
 Congratulations!
