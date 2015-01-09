@@ -27,6 +27,7 @@ NOTE: If your IDE complains that the project already exists, select the 'Copy pr
 
 2) Add the <b>AppViralityUI</b> Android library project to your application project.
 
+![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/pr_Addreference.jpg?raw=true "Add AppViralityUI Library Project to your Application")
 <H4>Set up your Appvirality Keys</H4>
 
 3) Once you have registered on Appvirality.com website and added a new app, you will be given an App key.
