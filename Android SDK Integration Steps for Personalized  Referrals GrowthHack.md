@@ -98,6 +98,7 @@ AppviralityUI.showWelcomeScreen(MyActivity.this);
 NOTE: Replace "MyActivity" with your Activity Class Name.
 
 <b>Example:</b>
+
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/welcome-activity.jpg?raw=true)
 <H4>STEP 8 - Show Personalized-Referral GrowthHack</H4>
 
