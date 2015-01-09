@@ -17,9 +17,7 @@ Integrating Appvirality into your App
 
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/download-SDK.jpg?raw=true "You can see this in AppVirality Dashboard")
 
-2) We are providing SDK in the form of <b>Library Project</b> file. Simply copy the <b>AppviralitySDK.jar</b> into your <b>libs</b> folder of Android eclipse project.
-
-3) Import the project using the option <b>File -> Import -> Existing Android Code into Workspace</b>.
+2) We are providing SDK in the form of <b>Library Project</b>. Simply import the project <b>AppViralityUI</b> using the option <b>File -> Import -> Existing Android Code into Workspace</b>
 
 NOTE: If your IDE complains that the project already exists, select the 'Copy projects into workspace' option while importing the library.
 
