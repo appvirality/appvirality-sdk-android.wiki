@@ -168,7 +168,7 @@ Here is the example Rewards object format that you have to send in the method <b
  {"rewards":[{"rewardid":"3239","reward_type":"Coupon"},{"rewardid":"3239","reward_type":"Coupon"}]}
 </code></pre>
 
-<b>RewardDetails JSON Object Parameters</b>
+<b>RewardDetails JSON Object Parameters:</b>
 
 * <b>success</b> —  This will be true, If there is a reward
 * <b>emailid</b> — Email of the User
