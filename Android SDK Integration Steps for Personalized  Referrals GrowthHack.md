@@ -117,7 +117,7 @@ AppviralityUI.showGrowthHack(MainActivity.this, AppviralityUI.GH.Word_of_Mouth);
 
 <h5>Option 2 - Mini notification</h5>
 
-You can launch the GrowthHack from Mini notification. Just add the following line in the activity in which you want to show the mini notification. You can configure the Mini notification message and style from AppVirality Dashboard and you need not update your app every time you make the modifications.
+You can launch the GrowthHack from Mini notification. Just add the following line in the activity in which you want to show the mini notification. You can configure the Mini notification style and message on your AppVirality Dashboard itself. You don't need to update your app every time you make modifications.
 
 <pre><code>
 AppviralityUI.showLaunchBar(this, AppviralityUI.GH.Word_of_Mouth);
