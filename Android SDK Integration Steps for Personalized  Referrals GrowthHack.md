@@ -6,9 +6,9 @@ AppVirality is a Plug and Play Growth Hacking Toolkit for Mobile Apps.
 
 It helps to identify and implement the right growth hacks, within seconds. No Coding Required. We are providing easy to integrate SDK's for Android, iOS(coming soon) and Windows Phone(coming soon) Platforms.
 
-Appvirality Android SDK supports from Android (API level 8) and higher.
+AppVirality Android SDK supports from Android (API level 8) and higher.
 
-Integrating Appvirality into your App
+Integrating AppVirality into your App
 -------------------------------------
 
 <H4>STEP 1 - Getting Started:</H4>
@@ -39,9 +39,9 @@ NOTE: If your IDE complains that the project already exists, select the 'Copy pr
 
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/pr-ProjectProperties2_with_border.jpg?raw=true "Add AppViralityUI Library Project to your Application")
 
-<H4>STEP 4 - Set up your Appvirality Keys</H4>
+<H4>STEP 4 - Set up your AppVirality Keys</H4>
 
-1) Once you have registered on Appvirality.com website and added a new app, you will be given an App key.
+1) Once you've registered with Appvirality.com and add a new app, you will be given an App key.
 
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/App-key-obtaining.jpg?raw=true)
 
