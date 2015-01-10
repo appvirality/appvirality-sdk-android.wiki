@@ -135,6 +135,9 @@ AppviralityUI.showLaunchPopup(this, AppviralityUI.GH.Word_of_Mouth);
 Campaign Rewards can be configured in the AppVirality Dashboard to be reported as either a client-side or server-side callbacks. If configured for client-side callbacks, code similar to the following can be added in your Application.
 
 This is typically done by extending Android’s Application class.Please extend the <b>Application</b> class in your App.
+
+<b>Example:</b>
+
 <pre><code>
 public class MyApplication extends Application {
     @Override
