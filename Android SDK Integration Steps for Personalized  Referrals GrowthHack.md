@@ -31,11 +31,11 @@ NOTE: If your IDE complains that the project already exists, select the 'Copy pr
 
 <H4>STEP 3 - Configure Your Application Project Properties</H4>
 
-1) Open the file named project.properties under your application project.
+1) Open the file named <b>project.properties</b> under your application project.
 
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/pr-ProjectProperties1_with_border.jpg?raw=true "Add AppViralityUI Library Project to your Application")
 
-2) Add the property manifestmerger.enabled=true
+2) Add the property <b>manifestmerger.enabled=true</b>
 
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/pr-ProjectProperties2_with_border.jpg?raw=true "Add AppViralityUI Library Project to your Application")
 
@@ -144,9 +144,9 @@ public class MyApplication extends Application {
 
 <b>NOTE:</b> Make sure to add the fully qualified name of the Application sub-class to the android:name attribute in the applications manifest.
 
- 1) Check for Referrer Reward : Add the following code block in your Application class <code>onCreate()</code> method. 
+ 1) <b>Check for Referrer Reward :</b> Add the following code block in your Application class <code>onCreate()</code> method. 
 <pre><code>
-// Check for Referrer Reward and accept the reward 
+        // Check for Referrer Reward and accept the reward 
         AppviralityAPI.checkReferrerReward(getApplicationContext(), new AppviralityAPI.ReferrerRewardListner() {			
 			@Override
 			public void onReferrerReward(JSONObject RewardDetails) {
@@ -159,6 +159,8 @@ public class MyApplication extends Application {
 </code></pre>
 
 On <b>onReferrerReward</b> you will receive the RewardDetails JSON object.
+
+ 2) <b>Check for Friend Reward :</b> Add the following code block in your Application class <code>onCreate()</code> method. 
 <pre><code>
         // if you have FriendReward in the rewards list call this in your global class
         AppviralityAPI.checkFriendReward(getApplicationContext(), new AppviralityAPI.FriendRewardListner() {			
@@ -171,6 +173,8 @@ On <b>onReferrerReward</b> you will receive the RewardDetails JSON object.
 			}
 		});
 </code></pre>
+
+ 3) <b>Conversion Success Notification :</b> Add the following code block in your Application class <code>onCreate()</code> method. 
 <pre><code>
         
         // if you have reward type as Transaction or custom event in rewards list call this in your global class
@@ -182,6 +186,7 @@ On <b>onReferrerReward</b> you will receive the RewardDetails JSON object.
 		});
 
 </code></pre>
+
 <H4>Finished Integration</H4>
 
 Congratulations!
