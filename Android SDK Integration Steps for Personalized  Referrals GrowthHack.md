@@ -210,6 +210,10 @@ Here is the example Rewards object format that you have to send in the method <b
 }<br/>
 ]}
 
+<b>Reward Types: </b>
+
+reward_type</b> — Type of Reward (Coupon, InstoreCredits, Other)
+
  2) <b>Check for Friend Reward :</b> Add the following code block in your Application class <code>onCreate()</code> method. 
 <pre><code>
         // if you have FriendReward in the rewards list call this in your global class
