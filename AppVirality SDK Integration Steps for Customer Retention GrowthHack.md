@@ -1,4 +1,4 @@
-SDK Integration Steps for Customer Retention
+AppVirality SDK for Android Integration Steps for Customer Retention
 =======================
 
 <H3>Introduction:</H3>
