@@ -187,7 +187,7 @@ Here is the example Rewards object format that you have to send in the method <b
   * <b>couponcode</b> — Coupon code received by Referrer as a reward. Only in case when Reward equals to coupon.
   * <b>expires</b> — Coupon expiry date.
 
-<b>Sample Referrer Reward Payload</b>
+<b>Sample Referrer Reward Payload:</b>
 
 {<br/>
 "success": true,<br/>
