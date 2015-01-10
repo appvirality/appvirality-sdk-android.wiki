@@ -190,23 +190,23 @@ Here is the example Rewards object format that you have to send in the method <b
 <b>Sample Referrer Reward Payload</b>
 
 {<br/>
-"success":true,<br/>
-"emailid":null,<br/>
-"name":null,<br/>
-"storeuserid":null,<br/>
-"rewards":[<br/>
+"success": true,<br/>
+"emailid": null,<br/>
+"name": null,<br/>
+"storeuserid": null,<br/>
+"rewards": [<br/>
 {<br/>
-"campaignid":"64",<br/>
-"campaignname":"campaign"<br/>
-"participantid":"76607",<br/>
-"rewardid":"3239",<br/>
-"reward_type":"Coupon",<br/>
-"rewarded_date":"10-Jan-2015",<br/>
-"amount":"50",<br/>
-"reward_unit":"Rs",<br/>
-"reward_description":null,<br/>
-"couponcode":"frdesfced",<br/>
-"expires":"5-Mar-2015",<br/>
+"campaignid": "64",<br/>
+"campaignname": "campaign"<br/>
+"participantid": "76607",<br/>
+"rewardid": "3239",<br/>
+"reward_type": "Coupon",<br/>
+"rewarded_date": "10-Jan-2015",<br/>
+"amount": "50",<br/>
+"reward_unit": "Rs",<br/>
+"reward_description": null,<br/>
+"couponcode": "frdesfced",<br/>
+"expires": "5-Mar-2015",<br/>
 }<br/>
 ]}
 
