@@ -170,23 +170,23 @@ Here is the example Rewards object format that you have to send in the method <b
 
 <b>RewardDetails JSON Object Parameters</b>
 
-*<b>success - </b>This will be true, If there is a reward
-*<b>emailid - </b>Email of the User
-*<b>name - </b>Name of the User
-*<b>storeuserid - </b>This is the ID with which you recognize the user uniquely in your store.
-*<b>rewards - </b>Rewards Array
+* <b>success - </b>This will be true, If there is a reward
+* <b>emailid - </b>Email of the User
+* <b>name - </b>Name of the User
+* <b>storeuserid - </b>This is the ID with which you recognize the user uniquely in your store.
+* <b>rewards - </b>Rewards Array
 
-&nbsp;&nbsp;&nbsp;&nbsp;*<b>campaignid - </b>Unique Campaign ID
-*<b>campaignname – </b>Name of the Campaign
-*<b>participantid - </b>Campaign Participant ID
-*<b>rewardid - </b>Reward ID , to Track the Reward and Distribution
-*<b>reward_type - </b>Type of Reward (Coupon, InstoreCredits,Other)
-*<b>rewarded_date - </b>Reward Initiated Date
-*<b>amount - </b>amount of money to reward (null when non-monetary incentive is used)
-*<b>reward_unit - </b>Currency Unit of the Reward
-*<b>reward_description - </b>Verbal Reward description in the case of Reward type – Other.
-*<b>couponcode - </b>Coupon code received by Referrer as a reward. Only in case when Reward equals to coupon.
-*<b>expires - </b>Coupon expiry date.
+&nbsp;&nbsp;&nbsp;&nbsp;* <b>campaignid - </b>Unique Campaign ID
+* <b>campaignname – </b>Name of the Campaign
+* <b>participantid - </b>Campaign Participant ID
+* <b>rewardid - </b>Reward ID , to Track the Reward and Distribution
+* <b>reward_type - </b>Type of Reward (Coupon, InstoreCredits,Other)
+* <b>rewarded_date - </b>Reward Initiated Date
+* <b>amount - </b>amount of money to reward (null when non-monetary incentive is used)
+* <b>reward_unit - </b>Currency Unit of the Reward
+* <b>reward_description - </b>Verbal Reward description in the case of Reward type – Other.
+* <b>couponcode - </b>Coupon code received by Referrer as a reward. Only in case when Reward equals to coupon.
+* <b>expires - </b>Coupon expiry date.
 
  2) <b>Check for Friend Reward :</b> Add the following code block in your Application class <code>onCreate()</code> method. 
 <pre><code>
