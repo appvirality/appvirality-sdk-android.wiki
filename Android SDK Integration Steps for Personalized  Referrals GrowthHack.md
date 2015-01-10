@@ -176,7 +176,7 @@ Here is the example Rewards object format that you have to send in the method <b
 * <b>storeuserid - </b>This is the ID with which you recognize the user uniquely in your store.
 * <b>rewards - </b>Rewards Array
 
-&nbsp;&nbsp;&nbsp;&nbsp;* <b>campaignid - </b>Unique Campaign ID
+&nbsp;&nbsp;&nbsp;&nbsp; * <b>campaignid - </b>Unique Campaign ID
 * <b>campaignname – </b>Name of the Campaign
 * <b>participantid - </b>Campaign Participant ID
 * <b>rewardid - </b>Reward ID , to Track the Reward and Distribution
