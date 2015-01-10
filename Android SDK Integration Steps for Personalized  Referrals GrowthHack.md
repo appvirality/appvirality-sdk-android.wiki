@@ -189,7 +189,7 @@ Here is the example Rewards object format that you have to send in the method <b
 
 <b>Sample Referrer Reward Payload</b>
 
-{
+{<br/>
 "success":true,<br/>
 "emailid":null,<br/>
 "name":null,<br/>
