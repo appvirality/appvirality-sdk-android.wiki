@@ -82,7 +82,8 @@ Add the following lines to your AndroidManifest.xml within the
 
 <H4>STEP 6 - Initializing the Appvirality SDK</H4>
 
-1) Initialize the AppVirality SDK by calling <b>AppviralityAPI.init</b>, before start using the AppVirality features. Please call this method on the <b>onCreate()</b> method of your application Splash Activity class.(preferably in your Splash Activity or Main Activity, so that your campaigns will get ready in background by the time you use them, without effecting the user experience). 
+1) IMP: Before start using AppVirality features, Initialize the AppVirality SDK by calling <b>AppviralityAPI.init</b> in <b>onCreate()</b> method of your application Splash Activity class.  
+  (preferably in your Splash Activity or Main Activity, so that your campaigns will be ready in the background by the time your app loads, without effecting the user experience).
 
 <pre><code>
 AppviralityAPI.init(getApplicationContext());
