@@ -89,7 +89,7 @@ AppviralityAPI.init(getApplicationContext());
 </code></pre>
 <H4>STEP 7 - Personalized Welcome Screen</H4>
 
-Personalized welcome screen will be shown to new users(Friend/receiver). Friend reward will be shown in this welcome screen along with reward claim options(such as SignUp or Email Gating..etc).By default welcome message will be generated according to your referral campaign, which you have created from Dashboard. You can change this default welcome message from Dashboard itself.
+Personalized welcome screen will be shown to new users (Friend / receive). You can have a welcome message that includes referrer photograph, reward amount and claim options (such as SignUp or Email Gating etc). By default AppVirality generates a compelling welcome message, based on your campaign configuration settings on Dashboard. You can change this default welcome message anytime from your AppVirality dashboard.
 
 <pre><code>
 AppviralityUI.showWelcomeScreen(MyActivity.this);
