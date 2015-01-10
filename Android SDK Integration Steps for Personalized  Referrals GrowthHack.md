@@ -103,9 +103,9 @@ NOTE: Replace "MyActivity" with your Activity Class Name.
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/welcome-activity.jpg?raw=true)
 <H4>STEP 8 - Show Personalized-Referral GrowthHack</H4>
 
-Now, time has come. You can launch the <b>Personalized-Referral GrowthHack</b> in 3 different ways. You can use any of these 3 options to launch the growthhack.
+Now, time has come. You can launch the <b>Personalized-Referral GrowthHack</b> in 3 different ways. You can use any / all of these 3 options to launch the growthhack.
 
-<h5>Option 1 - Launch from custom button i.e from "Invite Friends" or "Refer & Earn" button from your App menu</h5>
+<h5>Option 1 - Launch from custom button i.e from "Invite Friends" or "Refer & Earn" button on your App menu</h5>
 
 Add the following line in your custom button click to launch the GrowthHack.
 <pre><code>
