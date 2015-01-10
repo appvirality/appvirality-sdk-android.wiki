@@ -144,21 +144,21 @@ public class MyApplication extends Application {
 
 <b>NOTE:</b> Make sure to add the fully qualified name of the Application sub-class to the android:name attribute in the applications manifest.
 
- 1) <b>Check for Referrer Reward :</b> Add the following code block in your Application class <code>onCreate()</code> method. 
+ 1) <b>Check for Referrer Reward :</b> Add the following code block in your Application class <b>onCreate()</b> method. 
 <pre><code>
         // Check for Referrer Reward and accept the reward 
         AppviralityAPI.checkReferrerReward(getApplicationContext(), new AppviralityAPI.ReferrerRewardListner() {			
 			@Override
-			public void onReferrerReward(JSONObject RewardDetails) {
+			public void onReferrerReward(JSONObject referrerRewardDetails) {
 				
 				// add this call after accepting of reward to confirm.
-				AppviralityAPI.acceptReward(postdata);
+				AppviralityAPI.acceptReward(referrerRewardDetails);
 				Log.d("", "user checkReferrerReward result : " + postdata);				
 			}
 		});
 </code></pre>
 
-On <b>onReferrerReward</b> you will receive the RewardDetails JSON object.
+If the referrer reward is available, you will receive the RewardDetails JSON Object. Based on the Referrer Reward details, you have to reward the user and let the AppVirality know that you have rewarded the user by calling <code>AppviralityAPI.acceptReward</code>.
 
  2) <b>Check for Friend Reward :</b> Add the following code block in your Application class <code>onCreate()</code> method. 
 <pre><code>
