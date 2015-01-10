@@ -191,9 +191,7 @@ Here is the example Rewards object format that you have to send in the method <b
 
 {
 "success":true,
-
 "emailid":null,
-
 "name":null,
 
 "storeuserid":null,
