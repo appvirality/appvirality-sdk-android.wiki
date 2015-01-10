@@ -133,13 +133,20 @@ AppviralityUI.showLaunchPopup(this, AppviralityUI.GH.Word_of_Mouth);
 
 Campaign Rewards can be configured in the AppVirality Dashboard to be reported as either a client-side or server-side callbacks. If configured for client-side callbacks, code similar to the following can be added in your Application.
 
-Extend the <b>Application</b> class in your App and Add the following lines in side onCreate method.
- 
+This is typically done by extending Android’s Application class.Please extend the <b>Application</b> class in your App and Add the following lines inside onCreate method.
 <pre><code>
-// if you have ReferrerReward in the rewards list call this in your global class
+public class MyApplication extends Application {
+    @Override
+    public void onCreate() {
+        super.onCreate();
+    //Add Referrer/Friend Rewards Notifications logic here
+</code></pre>
+ 1) Check for Referrer Reward : Add the following code block in your Application class <code>onCreate()</code> method. 
+<pre><code>
+// Check for Referrer Reward and accept the reward 
         AppviralityAPI.checkReferrerReward(getApplicationContext(), new AppviralityAPI.ReferrerRewardListner() {			
 			@Override
-			public void onReferrerReward(JSONObject postdata) {
+			public void onReferrerReward(JSONObject RewardDetails) {
 				
 				// add this call after accepting of reward to confirm.
 				AppviralityAPI.acceptReward(postdata);
@@ -147,6 +154,8 @@ Extend the <b>Application</b> class in your App and Add the following lines in s
 			}
 		});
 </code></pre>
+
+On <b>onReferrerReward</b> you will receive the RewardDetails JSON object.
 <pre><code>
         // if you have FriendReward in the rewards list call this in your global class
         AppviralityAPI.checkFriendReward(getApplicationContext(), new AppviralityAPI.FriendRewardListner() {			
