@@ -162,7 +162,11 @@ public class MyApplication extends Application {
 		});
 </code></pre>
 
-If the referrer reward is available, you will receive the RewardDetails JSON Object. Based on the Referrer Reward details, you have to reward the user and let the AppVirality know that you have rewarded the user by calling <code>AppviralityAPI.acceptReward</code>.
+If the referrer rewards are available, you will receive the RewardDetails JSON Object with Array Rewards. Based on the Referrer Reward details, you have to reward the referrer and let the AppVirality know that you have rewarded the referrer by calling <code>AppviralityAPI.acceptReward</code> method with the Rewards Array.
+Example Rewards JSON object format that you have pass in <code>AppviralityAPI.acceptReward</code> : 
+<pre><code>
+ {"rewards":[{"rewardid":"3239","reward_type":"Coupon"},{"rewardid":"3239","reward_type":"Coupon"}]}
+</code></pre>
 
  2) <b>Check for Friend Reward :</b> Add the following code block in your Application class <code>onCreate()</code> method. 
 <pre><code>
