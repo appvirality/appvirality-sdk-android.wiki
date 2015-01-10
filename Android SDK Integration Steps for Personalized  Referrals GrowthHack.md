@@ -104,7 +104,7 @@ NOTE: Replace "MyActivity" with your Activity Class Name.
 
 Now, time has come. You can launch the <b>Personalized-Referral GrowthHack</b> in 3 different ways. You can use any of these 3 options to launch the growthhack.
 
-<h6>Option 1 - Launch from custom button i.e from "Invite Friends" or "Refer & Earn" button from your App menu</h6>
+<h5>Option 1 - Launch from custom button i.e from "Invite Friends" or "Refer & Earn" button from your App menu</h5>
 
 Add the following line in your custom button click to launch the GrowthHack.
 <pre><code>
@@ -114,7 +114,7 @@ AppviralityUI.showGrowthHack(MainActivity.this, AppviralityUI.GH.Word_of_Mouth);
 
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/personalized-referrals.jpg?raw=true)
 
-<h6>Option 2 - Mini notification</h6>
+<h5>Option 2 - Mini notification</h5>
 
 You can launch the GrowthHack from Mini notification. Just add the following line in the activity in which you want to show the mini notification. You can configure the Mini notification message and style from AppVirality Dashboard and you need not update your app every time you make the modifications.
 
@@ -122,7 +122,7 @@ You can launch the GrowthHack from Mini notification. Just add the following lin
 AppviralityUI.showLaunchBar(this, AppviralityUI.GH.Word_of_Mouth);
 </code></pre>
 
-<h6>Option 3 - Launch GrowthHack from Popup</h6>
+<h5>Option 3 - Launch GrowthHack from Popup</h5>
 
 You can launch the GrowthHack from popup dialog. You can configure the popup dialog message and style from AppVirality Dashboard and you need not update your app every time you make the modifications. 
 <pre><code>
