@@ -143,7 +143,7 @@ public class MyApplication extends Application {
     //Add Referrer/Friend Rewards Notifications logic here
 </code></pre>
 
-<b>NOTE:</b> Make sure to add the fully qualified name of the Application sub-class to the android:name attribute in the applications manifest.
+<b>NOTE:</b> Make sure to add the fully qualified name of the Application sub-class to the <b>android:name</b> attribute in the applications manifest.
 
  1) <b>Check for Referrer Reward :</b> Add the following code block in your Application class <b>onCreate()</b> method. 
 <pre><code>
