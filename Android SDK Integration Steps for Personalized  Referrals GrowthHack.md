@@ -148,7 +148,7 @@ public class MyApplication extends Application {
 
 <b>NOTE:</b> Make sure to add the fully qualified name of the Application sub-class to the <b>android:name</b> attribute in the applications manifest.
 
- 1) <b>Check for Referrer Reward :</b> Add the following code block in your Application class <b>onCreate()</b> method. 
+ 1) <H5>Check for Referrer Reward :</H5> Add the following code block in your Application class <b>onCreate()</b> method. 
 <pre><code>
         // Check for Referrer Reward and accept the reward 
         AppviralityAPI.checkReferrerReward(getApplicationContext(), new AppviralityAPI.ReferrerRewardListner() {			
@@ -218,7 +218,7 @@ Here is the example Rewards object format that you have to send in the method <b
 
 <b>Other</b> — used when a campaign has a non-monetary reward like “Free T-shirt” or “One Month Free”. This should be handled on the merchant’s side. More information on the reward is specified in reward_description.
 
- 2) <b>Check for Friend Reward :</b> Add the following code block in your Application class <code>onCreate()</code> method. 
+ 2) <H5>Check for Friend Reward :</H5> Add the following code block in your Application class <code>onCreate()</code> method. 
 <pre><code>
         // if you have FriendReward in the rewards list call this in your global class
         AppviralityAPI.checkFriendReward(getApplicationContext(), new AppviralityAPI.FriendRewardListner() {			
@@ -232,7 +232,7 @@ Here is the example Rewards object format that you have to send in the method <b
 		});
 </code></pre>
 
- 3) <b>Conversion Success Notification :</b> Add the following code block in your Application class <code>onCreate()</code> method. 
+ 3) <H5>Conversion Success Notification :</H5> Add the following code block in your Application class <code>onCreate()</code> method. 
 <pre><code>
         
         // if you have reward type as Transaction or custom event in rewards list call this in your global class
