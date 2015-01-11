@@ -150,7 +150,7 @@ public class MyApplication extends Application {
 
  1) <b>Check for Referrer Reward :</b> Add the following code block in your Application class <b>onCreate()</b> method to get notified as on when a Referrer is eligible for reward disbursement(i.e if the referrer reward balance is equal to "Redemption Cap" limit.)
 
-NOTE: <b>Redemption Cap</b> - Minimum balance that Referrer should have to redeem his Credits.
+<b>Redemption Cap</b> - Minimum balance that Referrer should have to redeem his Credits.
 <pre><code>
         // Check for Referrer Reward and accept the reward 
         AppviralityAPI.checkReferrerReward(getApplicationContext(), new AppviralityAPI.ReferrerRewardListner() {			
@@ -164,7 +164,8 @@ NOTE: <b>Redemption Cap</b> - Minimum balance that Referrer should have to redee
 		});
 </code></pre>
 
-If the referrer rewards are available, you will receive the RewardDetails JSON Object with Array of Rewards. Based on the Reward type, you have to reward the referrer and let the AppVirality know that you have rewarded successfully by calling <code>AppviralityAPI.acceptReward</code> method by sending the list of Rewards JSON object.
+If the referrer rewards are available, you will receive the RewardDetails JSON Object with Array of Rewards. Based on the Reward type, merchant have to reward the referrer and let the AppVirality know that you have rewarded the referrer successfully by calling <code>AppviralityAPI.acceptReward</code> method by sending the list of Rewards JSON object.
+
 Here is the example Rewards object format that you have to send in the method <b>acceptReward</b> : 
 <pre><code>
  {"rewards":[{"rewardid":"3239","reward_type":"Coupon"},{"rewardid":"3239","reward_type":"Coupon"}]}
