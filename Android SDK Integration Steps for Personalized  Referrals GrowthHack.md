@@ -212,7 +212,11 @@ Here is the example Rewards object format that you have to send in the method <b
 
 <b>Reward Types: </b>
 
-reward_type</b> — Type of Reward (Coupon, InstoreCredits, Other)
+<b>InstoreCredits</b> — monetary reward, certain amount of money will be added to customers account. Payment should be handled by the merchants’ payment systems.
+
+<b>Coupon</b> — discount coupon is issued to customer. This type of incentives is handled by AppVirality.
+
+<b>Other</b> — used when a campaign has a non-monetary reward like “Free T-shirt” or “One Month Free”. This should be handled on the merchant’s side. More information on the reward is specified in reward_description.
 
  2) <b>Check for Friend Reward :</b> Add the following code block in your Application class <code>onCreate()</code> method. 
 <pre><code>
