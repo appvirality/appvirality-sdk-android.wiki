@@ -252,7 +252,7 @@ Here is the example Rewards object format that you have to send in the method <b
 
 <b>Clean Up:</b>
 
-Now , Little clean up. Call <b>AppviralityAPI.onStop()</b> in your Activity <b>onStop()</b> method.
+Now , Little clean up. Call <b>AppviralityAPI.onStop()</b> in your Activity <b>onStop()</b> method. this is required only if you are using "Option-2" or "Option-3" in<b> STEP-8</b>
 <pre><code>
 @Override
 	protected void onStop() {
