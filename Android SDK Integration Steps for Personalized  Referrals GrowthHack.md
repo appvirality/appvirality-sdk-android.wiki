@@ -166,6 +166,8 @@ public class MyApplication extends Application {
 
 If the referrer rewards are available, you will receive the RewardDetails JSON Object with Array of Rewards. Based on the Reward type, merchant have to reward the referrer and let the AppVirality know that you have rewarded the referrer successfully by calling <code>AppviralityAPI.acceptReward</code> method by sending the list of Rewards JSON object.
 
+NOTE: AppVirality will handle the reward distribution if the "reward_type" is "Coupon". Other than Coupon type, merchant has to reward the user.
+
 Here is the example Rewards object format that you have to send in the method <b>acceptReward</b> : 
 <pre><code>
  {"rewards":[{"rewardid":"3239","reward_type":"Coupon"},{"rewardid":"3239","reward_type":"Coupon"}]}
