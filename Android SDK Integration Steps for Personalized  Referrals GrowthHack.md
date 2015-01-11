@@ -253,19 +253,30 @@ Here is the example Rewards object format that you have to send in the method <b
 		});
 </code></pre>
 
- 3) <b>Conversion Success Notification :</b> Add the following code block in your Application class <code>onCreate()</code> method to get notified when a reward rule . 
+<b>Sample Payload:</b>
+<pre><code>
+{"participantid":"76608","rewardid":"3238","emailid":"user@email.com","name":null,"storeuserid":null,"reward_type":"Coupon","rewarded_date":"10-Jan-2015","amount":"50","reward_unit":"Rs","reward_description":null,"couponcode":"XRVC45T","expires":"14-May-2015"}
+</code></pre>
+
+ 3) <b>Conversion Success Notification :</b> Add the following code block in your Application class <code>onCreate()</code> method to get notified on reward conversion event success.
+
 <pre><code>
         
         // if you have reward type as Transaction or custom event in rewards list call this in your global class
         AppviralityAPI.onSuccessfullConversion(getApplicationContext(), new ConversionEventListner() {			
 			@Override
-			public void onConversionEventSuccess(String eventName, String transactionValue, String transactionUnit, JSONObject postdata) {
+			public void onConversionEventSuccess(JSONObject postdata) {
 				Log.d("", "user SaveConversionEvent result : " + postdata);				
 			}
 		});
 
 </code></pre>
 
+<b>Sample Payload:</b>
+<pre><code>
+{"success":true,"campaignid":"64","campaignname":"campaign","eventname":"Install",
+"friend":{"participantid":"76608","rewardid":"3238","emailid":"ardd@dfxf.com","name":null,"storeuserid":null,"reward_type":"Coupon","rewarded_date":"10-Jan-2015","amount":"50","reward_unit":"Rs","reward_description":null,"couponcode":"rvfdsfc","expires":"14-May-2015"},"referrer":{"participantid":"76607","emailid":null,"name":null,"storeuserid":null,"rewarded_date":"10-Jan-2015","amount":"50","reward_unit":"Rs","reward_description":null,"reviewperiod":"0"}}
+</code></pre>
 <b>Clean Up:</b>
 
 Now , Little clean up. Call <b>AppviralityAPI.onStop()</b> in your Activity <b>onStop()</b> method. this is required only if you are using "Option-2" or "Option-3" in<b> STEP-8</b>
