@@ -250,6 +250,17 @@ Here is the example Rewards object format that you have to send in the method <b
 
 </code></pre>
 
+<b>Clean Up:</b>
+
+Now , Little clean up. Call <b>AppviralityAPI.onStop()</b> in your Activity <b>onStop()</b> method.
+<pre><code>
+@Override
+	protected void onStop() {
+		super.onStop();
+		AppviralityAPI.onStop();
+	}
+</code></pre>
+
 <H4>Finished Integration</H4>
 
 Congratulations!
