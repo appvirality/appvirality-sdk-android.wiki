@@ -148,7 +148,9 @@ public class MyApplication extends Application {
 
 <b>NOTE:</b> Make sure to add the fully qualified name of the Application sub-class to the <b>android:name</b> attribute in the applications manifest.
 
- 1) <b>Check for Referrer Reward :</b> Add the following code block in your Application class <b>onCreate()</b> method. 
+ 1) <b>Check for Referrer Reward :</b> Add the following code block in your Application class <b>onCreate()</b> method to get notified as on when a Referrer is eligible for reward disbursement(i.e if the referrer reward balance is equal to "Redemption Cap" limit.)
+
+NOTE: <b>Redemption Cap</b> - Minimum balance that Referrer should have to redeem his Credits.
 <pre><code>
         // Check for Referrer Reward and accept the reward 
         AppviralityAPI.checkReferrerReward(getApplicationContext(), new AppviralityAPI.ReferrerRewardListner() {			
@@ -218,7 +220,7 @@ Here is the example Rewards object format that you have to send in the method <b
 
 <b>Other</b> — used when a campaign has a non-monetary reward like “Free T-shirt” or “One Month Free”. This should be handled on the merchant’s side. More information on the reward is specified in reward_description.
 
- 2) <b>Check for Friend Reward :</b> Add the following code block in your Application class <code>onCreate()</code> method. 
+ 2) <b>Check for Friend Reward :</b> Add the following code block in your Application class <code>onCreate()</code> method to get notified when a friend converts (Conversion could be Install / Signup / Purchase etc according to reward rules configured in your campaign).
 <pre><code>
         // if you have FriendReward in the rewards list call this in your global class
         AppviralityAPI.checkFriendReward(getApplicationContext(), new AppviralityAPI.FriendRewardListner() {			
@@ -232,7 +234,7 @@ Here is the example Rewards object format that you have to send in the method <b
 		});
 </code></pre>
 
- 3) <b>Conversion Success Notification :</b> Add the following code block in your Application class <code>onCreate()</code> method. 
+ 3) <b>Conversion Success Notification :</b> Add the following code block in your Application class <code>onCreate()</code> method to get notified when a reward rule . 
 <pre><code>
         
         // if you have reward type as Transaction or custom event in rewards list call this in your global class
