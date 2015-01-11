@@ -88,6 +88,22 @@ Add the following lines to your AndroidManifest.xml within the
 <pre><code>
 AppviralityAPI.init(getApplicationContext());
 </code></pre>
+
+2) <b>Identify User:</b>
+
+Pass the user identify to AppVirlity, to be able to identify users on dashboard (As you do in your app). It also helps you personalize the referral messages (Friends shall be able to see referrer name and pic, which increases conversions).
+
+AppviralityAPI.UserDetails.setUserEmail("email")
+          .setUserName("name")
+          .setStoreId("storeId")
+          .setProfileImage("userProfileUrl")
+          .Update();
+
+* <b>setUserEmail</b> —  email of the user.
+* <b>setUserName</b> — First Name of the user, required to personalize the referral messages.
+* <b>setStoreId</b> — ID of the user in your App(helps to identify users on dashboard as you do in your app).
+* <b>setProfileImage</b> — This is the ID with which you recognize the user uniquely in your store.
+
 <H4>STEP 7 - Personalized Welcome Screen</H4>
 
 Personalized welcome screen will be shown to new users (Friend / receive). You can have a welcome message that includes referrer photograph, reward amount and claim options (such as SignUp or Email Gating etc). By default AppVirality generates a compelling welcome message, based on your campaign configuration settings on Dashboard. You can change this default welcome message anytime from your AppVirality dashboard.
