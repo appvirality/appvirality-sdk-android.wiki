@@ -173,7 +173,7 @@ public class MyApplication extends Application {
 			@Override
 			public void onReferrerReward(JSONObject referrerRewardDetails) {
 				
-				// add this call after accepting of reward to confirm.
+				// Accept referrer reward
 				AppviralityAPI.acceptReward(referrerRewardDetails);
 				Log.d("", "user checkReferrerReward result : " + postdata);				
 			}
@@ -241,12 +241,11 @@ Here is the example Rewards object format that you have to send in the method <b
 
  2) <b>Check for Friend Reward :</b> Add the following code block in your Application class <code>onCreate()</code> method to get notified when a friend converts (Conversion could be Install / Signup / Purchase etc according to reward rules configured in your campaign).
 <pre><code>
-        // if you have FriendReward in the rewards list call this in your global class
+        
         AppviralityAPI.checkFriendReward(getApplicationContext(), new AppviralityAPI.FriendRewardListner() {			
 			@Override
 			public void onFriendReward(JSONObject postdata) {
-				
-				// add this call after accepting of reward to confirm.
+                               //Accept Friend Reward
 				AppviralityAPI.acceptReward(postdata);
 				Log.d("", "user checkFriendReward result : " + postdata);				
 			}
@@ -262,7 +261,6 @@ Here is the example Rewards object format that you have to send in the method <b
 
 <pre><code>
         
-        // if you have reward type as Transaction or custom event in rewards list call this in your global class
         AppviralityAPI.onSuccessfullConversion(getApplicationContext(), new ConversionEventListner() {			
 			@Override
 			public void onConversionEventSuccess(JSONObject postdata) {
@@ -273,10 +271,12 @@ Here is the example Rewards object format that you have to send in the method <b
 </code></pre>
 
 <b>Sample Payload:</b>
+
 <pre><code>
 {"success":true,"campaignid":"64","campaignname":"campaign","eventname":"Install",
-"friend":{"participantid":"76608","rewardid":"3238","emailid":"ardd@dfxf.com","name":null,"storeuserid":null,"reward_type":"Coupon","rewarded_date":"10-Jan-2015","amount":"50","reward_unit":"Rs","reward_description":null,"couponcode":"rvfdsfc","expires":"14-May-2015"},"referrer":{"participantid":"76607","emailid":null,"name":null,"storeuserid":null,"rewarded_date":"10-Jan-2015","amount":"50","reward_unit":"Rs","reward_description":null,"reviewperiod":"0"}}
+"friend":{"participantid":"76608","rewardid":"3238","emailid":"friend@email.com","name":null,"storeuserid":null,"reward_type":"Coupon","rewarded_date":"10-Jan-2015","amount":"50","reward_unit":"Rs","reward_description":null,"couponcode":"RXVYZYT","expires":"14-May-2015"},"referrer":{"rewardid":"3238","participantid":"76607","emailid":"referrer@email.com","name":"referrer name","storeuserid":null,"rewarded_date":"10-Jan-2015","amount":"50","reward_unit":"Rs","reward_description":null,"reviewperiod":"0"}}
 </code></pre>
+
 <b>Clean Up:</b>
 
 Now , Little clean up. Call <b>AppviralityAPI.onStop()</b> in your Activity <b>onStop()</b> method. this is required only if you are using "Option-2" or "Option-3" in<b> STEP-8</b>
