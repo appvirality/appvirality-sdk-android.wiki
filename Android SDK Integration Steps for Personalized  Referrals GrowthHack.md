@@ -102,7 +102,7 @@ AppviralityAPI.UserDetails.setUserEmail("email")
 * <b>setUserEmail</b> —  email of the user.
 * <b>setUserName</b> — First Name of the user, required to personalize the referral messages.
 * <b>setStoreId</b> — ID of the user in your App(helps to identify users on dashboard as you do in your app).
-* <b>setProfileImage</b> — This is the ID with which you recognize the user uniquely in your store.
+* <b>setProfileImage</b> — User profile picture, required to personalize the referral messages. 
 
 <H4>STEP 7 - Personalized Welcome Screen</H4>
 
