@@ -276,7 +276,8 @@ Here is the example Rewards object format that you have to send in the method <b
 {"success":true,"campaignid":"64","campaignname":"campaign","eventname":"Install",
 "friend":{"participantid":"76608","rewardid":"3238","emailid":"friend@email.com","name":null,"storeuserid":null,"reward_type":"Coupon","rewarded_date":"10-Jan-2015","amount":"50","reward_unit":"Rs","reward_description":null,"couponcode":"RXVYZYT","expires":"14-May-2015"},"referrer":{"rewardid":"3238","participantid":"76607","emailid":"referrer@email.com","name":"referrer name","storeuserid":null,"rewarded_date":"10-Jan-2015","amount":"50","reward_unit":"Rs","reward_description":null,"reviewperiod":"0"}}
 </code></pre>
-<H4>Register Events :</H4>
+
+<H4>STEP 10 - Register Events</H4>
 
 Registering Events are very important to reward your participants (Referrer/Friend) in case a successful event. Also to calculate the LTV of a particular participant (Referrer/Friend), Tip: Identify top influencer's and make most of their network.
 
