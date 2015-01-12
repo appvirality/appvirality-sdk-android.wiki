@@ -146,6 +146,17 @@ You can launch the GrowthHack from popup dialog. You can configure the popup dia
 AppviralityUI.showLaunchPopup(this, AppviralityUI.GH.Word_of_Mouth);
 </code></pre>
 
+<b>Clean Up:</b>
+
+Now , Little clean up. Call <b>AppviralityAPI.onStop()</b> in your Activity <b>onStop()</b> method. this is required only if you are using "Option-2" or "Option-3" in<b> STEP-8</b>
+<pre><code>
+@Override
+	protected void onStop() {
+		super.onStop();
+		AppviralityAPI.onStop();
+	}
+</code></pre>
+
 <H4>STEP 9 - Check for Referrer/Friend Rewards and Conversion Notifications</H4>
 
 Campaign Rewards can be configured in the AppVirality Dashboard to be reported as either a client-side or server-side callbacks. If configured for client-side callbacks, code similar to the following can be added in your Application.
@@ -312,17 +323,6 @@ Some example event that you want to track and reward users are:
 "Clicked_Reorder"<br>
 "Completed_Purchase"
 
-
-<b>Clean Up:</b>
-
-Now , Little clean up. Call <b>AppviralityAPI.onStop()</b> in your Activity <b>onStop()</b> method. this is required only if you are using "Option-2" or "Option-3" in<b> STEP-8</b>
-<pre><code>
-@Override
-	protected void onStop() {
-		super.onStop();
-		AppviralityAPI.onStop();
-	}
-</code></pre>
 
 <b>Proguard Configuration:</b>
 If you use proguard with your application, there are a set of rules that you will need to include to get Appvirality to work. Appvirality will not function correctly if proguard obfuscates its classes.
