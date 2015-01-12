@@ -312,13 +312,13 @@ AppviralityAPI.saveConversionEvent("Transaction", "40","$");
 </code></pre>
 
 <H5>Custom Event: </H5>
-Please add the following code block after successful Signup i.e. in your Singup button click event
-
+Please add the following code block after successful completion of your Custom Event
 <pre><code>
 AppviralityAPI.saveConversionEvent("YOUR-CUSTOM-EVENT-NAME", null, null);
 </code></pre>
 
 Some example event that you want to track and reward users are:
+
 "Finished_Level_5"<br>
 "Clicked_Reorder"<br>
 "Completed_Purchase"
