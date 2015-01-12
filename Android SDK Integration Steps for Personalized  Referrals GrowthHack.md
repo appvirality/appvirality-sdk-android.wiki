@@ -4,20 +4,20 @@ Personalized  Referrals - SDK Integration Steps
 <H3>Introduction:</H3>
 AppVirality is a Plug and Play Growth Hacking Toolkit for Mobile Apps.
 
-It helps to identify and implement the right growth hacks, within seconds. No Coding Required. We are providing easy to integrate SDK's for Android, iOS(coming soon) and Windows Phone(coming soon) Platforms.
+It helps app developers to identify and implement the right growth hacks, within seconds, without any coding. We provide easy to integrate SDK's for various platforms that include Android, iOS (coming soon) and Windows Phone (coming soon).
 
 AppVirality Android SDK supports from Android (API level 8) and higher.
 
-Integrating AppVirality into your App
+Integrating AppVirality with your App
 -------------------------------------
 
 <H4>STEP 1 - Getting Started:</H4>
 
-1) Download the latest App Virality SDK from http://www.appvirality.com and unzip the archive into your workspace.<br/>
+1) Download the latest AppVirality SDK from http://www.appvirality.com and unzip the archive into your workspace.<br/>
 
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/download-SDK.jpg?raw=true "You can see this in AppVirality Dashboard")
 
-2) We are providing SDK in the form of <b>Library Project</b>. Simply import the project <b>AppViralityUI</b> using the option <br><b>File -> Import -> Existing Android Code into Workspace</b>
+2) We have provided the SDK in the form of a <b>Library Project</b>. Simply import the project <b>AppViralityUI</b> using the option <br><b>File -> Import -> Existing Android Code into Workspace</b>
 
 NOTE: If your IDE complains that the project already exists, select the 'Copy projects into workspace' option while importing the library.
 
@@ -83,7 +83,7 @@ Add the following lines to your AndroidManifest.xml within the
 <H4>STEP 6 - Initializing the Appvirality SDK</H4>
 
 1) IMP: Before start using AppVirality features, Initialize the AppVirality SDK by calling <b>AppviralityAPI.init</b> in <b>onCreate()</b> method of your application Splash Activity class.  
-  (preferably in your Splash Activity or Main Activity, so that your campaigns will be ready in the background by the time your app loads, without effecting the user experience).
+  (preferably in your Splash Activity or Main Activity, so that your campaigns will be ready in the background by the time your app gets loads, without effecting the user experience).
 
 <pre><code>
 AppviralityAPI.init(getApplicationContext());
@@ -91,7 +91,7 @@ AppviralityAPI.init(getApplicationContext());
 
 2) <b>Identify User:</b>
 
-Pass the user identify to AppVirlity, to be able to identify users on dashboard (As you do in your app). It also helps you personalize the referral messages (Friends shall be able to see referrer name and pic, which increases conversions).
+Pass the user identify to AppVirlity, to be able to identify users on dashboard (As you do in your app). It also helps you to personalize the referral messages (Friends shall be able to see the referrer's name and profile picture, which increases conversions).
 
 AppviralityAPI.UserDetails.setUserEmail("email")
           .setUserName("name")
