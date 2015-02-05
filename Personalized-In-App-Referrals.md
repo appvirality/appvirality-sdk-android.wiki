@@ -21,7 +21,7 @@ Integrating AppVirality with your App
 
 2) We have provided the SDK in the form of a <b>Library Project</b>. Simply import the project <b>AppViralityUI</b> using the option 
 
-<br><b>File -> Import -> Existing Android Code into Workspace</b>
+<b>File -> Import -> Existing Android Code into Workspace</b>
 
 NOTE: If your IDE complains that the project already exists, select the 'Copy projects into workspace' option while importing the library.
 
