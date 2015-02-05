@@ -262,3 +262,5 @@ Please have a look at our [Wiki page](https://github.com/appvirality/appvirality
 4. [Optional] [Remind Later Settings](https://github.com/appvirality/appvirality-sdk-android/wiki/Remind-Later-Settings)
 5. [Optional] [Using Custom Domain for Landing Page](https://github.com/appvirality/appvirality-sdk-android/wiki/Using-Custom-Domain-for-Landing-Page)
 6. [Optional] [To Whom and When to Show Growth Hack](https://github.com/appvirality/appvirality-sdk-android/wiki/To-Whom-and-When-to-Show-Growth-Hack)
+7. [Optional] [Reward Notifications or Callbacks](https://github.com/appvirality/appvirality-sdk-android/wiki/Reward-Notifications)
+
