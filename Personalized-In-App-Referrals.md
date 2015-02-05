@@ -87,7 +87,7 @@ Add the following lines to your AndroidManifest.xml within the
 <H4>STEP 6 - Initializing the Appvirality SDK</H4>
 
 1) IMP: Before start using AppVirality features, Initialize the AppVirality SDK by calling <b>AppviralityAPI.init</b> in <b>onCreate()</b> method of your application Splash Activity class.  
-  (preferably in your Splash Activity or Main Activity, so that your campaigns will be ready in the background by the time your app gets loaded. This ensures smooth user experience).
+  (preferably in your Splash Activity or Main Activity, so that your campaigns will be ready in the background by the time your app gets loaded. This ensures smooth user experience). This method will initialize the process of getting campaigns from server asynchronously, without effecting the user experience.
 
 <pre><code>
 AppviralityAPI.init(getApplicationContext());
@@ -123,7 +123,7 @@ NOTE: Replace "MyActivity" with your Activity Class Name.
 <b>Example:</b>
 
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/welcome-activity.jpg?raw=true)
-<H4>STEP 8 - Launch Growth Hack</H4>
+<H4>STEP 8 - Launching Growth Hack</H4>
 
 In-App referral growth hack can be launched in 3 different ways. You can use any / all of these 3 options to launch the growth hack.
 
@@ -134,11 +134,31 @@ Add the following line in your custom button click to launch the GrowthHack.
 AppviralityUI.showGrowthHack(MainActivity.this, AppviralityUI.GH.Word_of_Mouth);
 </code></pre>
 
+NOTE: This method will check for growth hack campaigns and launches the selected growth hack.
+
 [OR]
 
+You can use the following method if you want to show some label or message bar, only if there is any campaign available for that user. Since we have user targetting , "CampaignReadyListner" will only be called if the user is eligible to see the campaign. This is mainly useful when you want to have some control over the "Invite" or "Share" button visibility.
+
 <pre><code>
-AppviralityUI.showGrowthHack(MainActivity.this, AppviralityUI.GH.Word_of_Mouth);
+AppviralityAPI.setCampaignHandler(this, AppviralityAPI.GH.Word_of_Mouth, new AppviralityAPI.CampaignReadyListner() {
+				@Override
+				public void onCampaignReady(CampaignDetails campaignDetails) {
+					
+					//Here you can set your custom button/label visibility
+                                        //findViewById(R.id.btnInviteFriend).setVisibility(View.VISIBLE);
+
+                                        // Now campaign details are ready, pass details to the handler
+					CampaignHandler.setCampaignDetails(campaignDetails);
+
+                                        // Launch the Growth Hack  
+                                        CampaignHandler.showGrowthHack(Home.this, CampaignHandler.getCampiagnDetails());
+				}
+			});
 </code></pre>
+
+Tip: Showing labels with good message will improve the conversion rather than adding "Refer" button in menu.
+
 <b>Example:</b>
 
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/personalized-referrals.jpg?raw=true)
