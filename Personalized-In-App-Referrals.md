@@ -93,7 +93,7 @@ Add the following lines to your AndroidManifest.xml within the
 AppviralityAPI.init(getApplicationContext());
 </code></pre>
 
-NOTE: Please call this method in very first page i.e before showing your app initial screen for better user experience. This will not effect your app launch time since the initialization process takes place in the background.
+NOTE: For better user experience, please call this method in very first page i.e. before showing your app initial screen. This will not effect your app launch time since the initialization process takes place in background.
 
 2) <b>Identify User:</b>
 
