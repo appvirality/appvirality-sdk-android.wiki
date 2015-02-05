@@ -141,9 +141,11 @@ NOTE: This method will check for growth hack campaigns and launches the selected
 You can use the following method if you want to show some label or message bar, only if there is any campaign available for that user. Since we have user targetting , "CampaignReadyListner" will only be called if the user is eligible to see the campaign. This is mainly useful when you want to have some control over the "Invite" or "Share" button visibility.
 
 <pre><code>
-AppviralityAPI.setCampaignHandler(this, AppviralityAPI.GH.Word_of_Mouth, new AppviralityAPI.CampaignReadyListner() {
+AppviralityAPI.setCampaignHandler(this, AppviralityAPI.GH.Word_of_Mouth,
+ new AppviralityAPI.CampaignReadyListner() {
 @Override
 public void onCampaignReady(CampaignDetails campaignDetails) {
+
 //Here you can set your custom button/label visibility
 //findViewById(R.id.btnInviteFriend).setVisibility(View.VISIBLE);
 
