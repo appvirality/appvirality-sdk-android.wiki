@@ -250,7 +250,7 @@ You have successfully completed the "Personalized-Referral" GrowthHack integrati
 
 <H4>Whats Next</H4>
 
-Sitback and watch Appvirality in action by creating the campaigns from <a href="http://www.appvirality.com/DashBoard">Appvirality Dashboard.</a>
+Sitback and watch Appvirality in action by creating the campaigns from <a href="http://growth.appvirality.com/dashboard">Appvirality Dashboard.</a>
 
 <H3>Need more Customization:</H3>
 
