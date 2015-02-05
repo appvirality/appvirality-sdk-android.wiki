@@ -194,7 +194,7 @@ Now , Little clean up. Call <b>AppviralityAPI.onStop()</b> in your Activity <b>o
 
 Campaign Rewards can be configured in the AppVirality Dashboard to be reported as either a client-side or server-side callbacks. If configured for client-side callbacks, code similar to the following can be added in your Application.
 
-<h5>Option 1 - client-side callbacks</h5>
+<h5>Option 1 - client-side callbacks(In App Notification)</h5>
 
 This is typically done by extending Android’s Application class.Please extend the <b>Application</b> class in your App.
 
