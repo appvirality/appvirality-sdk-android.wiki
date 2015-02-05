@@ -93,9 +93,11 @@ Add the following lines to your AndroidManifest.xml within the
 AppviralityAPI.init(getApplicationContext());
 </code></pre>
 
+NOTE: Please call this method in very first page i.e before showing your app initial screen for better user experience. This will not effect your app launch time since the initialization process takes place in the background.
+
 2) <b>Identify User:</b>
 
-Set user identity to recognize the user same as your back end system. It is required to personalize the referral messages and welcome screen, which will be shown to new users upon app installation. (Friends shall be able to see the referrer's name and profile picture, which increases conversions).
+Set user identity to recognize the user same as your back end system. It is required to personalize the referral messages and welcome screen, which will be shown to new users upon app installation. (Friends shall be able to see the referrer's name and profile picture, which increases conversions). We will also pass these user details through web-hooks to notify you on successful referral or conversion(install,signup or transaction..etc.)
 
 AppviralityAPI.UserDetails.setUserEmail("email")
           .setUserName("name")
