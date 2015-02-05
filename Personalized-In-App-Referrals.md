@@ -196,7 +196,7 @@ You will receive call backs on successful conversion(i.e. on successful referral
 
 This is required if you want to reward the users with in-store credits or Custom Reward.(AppVirality will only handle the coupon distribution if you want to reward the users with coupons. other than coupons, you need to handle the reward distribution).
 
-[Referrer/Friend Rewards and Conversion Notifications](https://github.com/appvirality/appvirality-sdk-android/wiki/Reward-Notifications)
+[Referrer/Friend Rewards and Conversion Notifications](https://github.com/appvirality/appvirality-sdk-android/wiki/Reward-Notifications){:target="_blank"}
 
 
 <H4>STEP 10 - Register Events</H4>
@@ -263,4 +263,3 @@ Please have a look at our [Wiki page](https://github.com/appvirality/appvirality
 5. [Optional] [Using Custom Domain for Landing Page](https://github.com/appvirality/appvirality-sdk-android/wiki/Using-Custom-Domain-for-Landing-Page)
 6. [Optional] [To Whom and When to Show Growth Hack](https://github.com/appvirality/appvirality-sdk-android/wiki/To-Whom-and-When-to-Show-Growth-Hack)
 7. [Optional] [Reward Notifications or Callbacks](https://github.com/appvirality/appvirality-sdk-android/wiki/Reward-Notifications)
-
