@@ -142,19 +142,18 @@ You can use the following method if you want to show some label or message bar, 
 
 <pre><code>
 AppviralityAPI.setCampaignHandler(this, AppviralityAPI.GH.Word_of_Mouth, new AppviralityAPI.CampaignReadyListner() {
-				@Override
-				public void onCampaignReady(CampaignDetails campaignDetails) {
-					
-					//Here you can set your custom button/label visibility
-                                        //findViewById(R.id.btnInviteFriend).setVisibility(View.VISIBLE);
+@Override
+public void onCampaignReady(CampaignDetails campaignDetails) {
+//Here you can set your custom button/label visibility
+//findViewById(R.id.btnInviteFriend).setVisibility(View.VISIBLE);
 
-                                        // Now campaign details are ready, pass details to the handler
-					CampaignHandler.setCampaignDetails(campaignDetails);
+// Now campaign details are ready, pass details to the handler
+CampaignHandler.setCampaignDetails(campaignDetails);
 
-                                        // Launch the Growth Hack  
-                                        CampaignHandler.showGrowthHack(Home.this, CampaignHandler.getCampiagnDetails());
-				}
-			});
+// Launch the Growth Hack
+CampaignHandler.showGrowthHack(Home.this, CampaignHandler.getCampiagnDetails());
+}
+});
 </code></pre>
 
 Tip: Showing labels with good message will improve the conversion rather than adding "Refer" button in menu.
