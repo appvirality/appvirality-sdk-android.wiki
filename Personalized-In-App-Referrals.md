@@ -1,4 +1,4 @@
-In App Referrals - SDK Integration Steps
+AppVirality SDK Integration Steps
 =======================
 
 <H3>Introduction:</H3>
