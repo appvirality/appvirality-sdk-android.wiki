@@ -34,6 +34,8 @@ public class MyApplication extends Application {
 		});
 </code></pre>
 
+NOTE: You must implement "AppviralityAPI.ReferrerRewardListner" to reward referrer, if you are not using web-hooks to receive referrer reward notification(this is required to ensure that you will receive the reward notifications). Referrer reward will not be dispatched if you fail to implement this listener. if you have configured web-hook to receive referral reward notification then you need not implement this listener.
+  
 If the referrer rewards are available, you will receive the RewardDetails JSON Object with Array of Rewards. Based on the Reward type, merchant have to reward the referrer and let the AppVirality know that you have rewarded the referrer successfully by calling <code>AppviralityAPI.acceptReward</code> method by sending the list of Rewards JSON object.
 
 NOTE: AppVirality will handle the reward distribution if the "reward_type" is "Coupon". Other than Coupon type, merchant has to reward the user.
