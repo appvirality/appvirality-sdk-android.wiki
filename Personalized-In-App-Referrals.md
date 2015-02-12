@@ -145,7 +145,7 @@ AppviralityAPI.setCampaignHandler(this, AppviralityAPI.GH.Word_of_Mouth,
  new AppviralityAPI.CampaignReadyListner() {
 @Override
 public void onCampaignReady(CampaignDetails campaignDetails) {
-
+if(campaignDetails != null) {
 //Here you can set your custom button/label visibility
 //findViewById(R.id.btnInviteFriend).setVisibility(View.VISIBLE);
 
@@ -154,6 +154,7 @@ CampaignHandler.setCampaignDetails(campaignDetails);
 
 // Launch the Growth Hack
 CampaignHandler.showGrowthHack(Home.this, CampaignHandler.getCampiagnDetails());
+}
 }
 });
 </code></pre>
