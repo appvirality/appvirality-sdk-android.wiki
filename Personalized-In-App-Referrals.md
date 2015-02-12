@@ -145,6 +145,7 @@ AppviralityAPI.setCampaignHandler(this, AppviralityAPI.GH.Word_of_Mouth,
  new AppviralityAPI.CampaignReadyListner() {
 @Override
 public void onCampaignReady(CampaignDetails campaignDetails) {
+//campaignDetails will be null if there is no active campaigns.
 if(campaignDetails != null) {
 //Here you can set your custom button/label visibility
 //findViewById(R.id.btnInviteFriend).setVisibility(View.VISIBLE);
