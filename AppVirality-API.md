@@ -7,7 +7,7 @@ Get Referrer Rewards
 
 <b>Route</b>
 <pre><code>
-POST /v1/getfriendrewards
+POST /v1/getreferrerrewards
 </code></pre>
 
 #####<b>Input Parameters:</b>
@@ -131,7 +131,7 @@ Get Friend Rewards
 
 <b>Route</b>
 <pre><code>
-POST /v1/getreferrerrewards
+POST /v1/getfriendrewards
 </code></pre>
 
 #####<b>Input Parameters:</b>
