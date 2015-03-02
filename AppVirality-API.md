@@ -374,6 +374,20 @@ POST /v1/getuserdata
 "privatekey":"d1e881dc60fa4856be34a44f00d96c9a",<br/>
 }<br/>
 
+#####<b>Response Parameters:</b>
+
+* <b>success</b> —  Response status
+* <b>message</b> — message if there is any for that referrer
+* <b>userpoints</b> — List of points
+ * <b>campaignid</b> — Unique Campaign ID
+ * <b>participantid</b> — Campaign Participant ID
+ * <b>total</b> — Total Rewards for that Campaign
+ * <b>claimed</b> — Rewards claimed for that Campaign
+ * <b>redeemable_balance</b> — Redeemable Balance i.e. rewards which met the review period and redemption cap. 
+ * <b>underreview</b> — Rewards under review for that Campaign
+ * <b>rewardunit</b> — Reward unit
+ * <b>redemptionthreshold</b> — Redemption cap, it helps to let you know when to distribute the referrer reward.
+
 #####<b>Sample Response:</b>
 
 {<br/>
@@ -381,7 +395,7 @@ POST /v1/getuserdata
 "message":null,<br/>
 "userpoints":[<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"campaignid":null,<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"campaignid":34,<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"participantid":"93719",<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"total":"10",<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"claimed":"10",<br/>
