@@ -309,3 +309,43 @@ POST /v1/changerewardstatus
 "success":true,<br/>
 "message":""<br/>
 }
+
+Approve Reward
+----------------------
+
+a) Use this call to approve Dynamic coupon.
+ (or) 
+b) Use this call to approve Friend rewards in case of In-Store credits.
+
+<b>Route</b>
+<pre><code>
+POST /v1/approvereward
+</code></pre>
+
+#####<b>Input Parameters:</b>
+
+* <b>apikey</b> —  API Key of the App, get this from Dashboard > App Details
+* <b>privatekey</b> — Private key for API requests, get this from Dashboard > App Details > Change Settings > Advanced Settings
+* <b>rewards</b> — Rewards List
+ * <b>rewardid</b> — Reward Detail ID.
+ * <b>reward_type</b> — Reward type can be <b>Coupon/InstoreCredits/Other</b>.
+
+#####<b>Sample Input:</b>
+
+{<br/>
+"apikey":"7ffdda00fd5c4338a9c1a44e00663648",<br/>
+"privatekey":"d1e881dc60fa4856be34a44f00d96c9a",<br/>
+"rewards":[<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"rewardid":"797",<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"reward_type":"Coupon"<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br/>
+]<br/>
+}<br/>
+
+#####<b>Sample Response:</b>
+
+{<br/>
+"success":true,<br/>
+"message":""<br/>
+}
