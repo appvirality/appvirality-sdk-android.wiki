@@ -349,3 +349,46 @@ POST /v1/approvereward
 "success":true,<br/>
 "message":""<br/>
 }
+
+Check Referrer Balance
+----------------------
+
+Use this call to check the referrer available balance and under review credits.
+
+<b>Route</b>
+<pre><code>
+POST /v1/getuserdata
+</code></pre>
+
+#####<b>Input Parameters:</b>
+
+* <b>userkey</b> —  User key for the App
+* <b>apikey</b> —  API Key of the App, get this from Dashboard > App Details
+* <b>privatekey</b> — Private key for API requests, get this from Dashboard > App Details > Change Settings > Advanced Settings
+
+#####<b>Sample Input:</b>
+
+{<br/>
+"userkey":"588d87d8d9e89ac5d710caf68910ac5d",<br/>
+"apikey":"7ffdda00fd5c4338a9c1a44e00663648",<br/>
+"privatekey":"d1e881dc60fa4856be34a44f00d96c9a",<br/>
+}<br/>
+
+#####<b>Sample Response:</b>
+
+{<br/>
+"success":true,<br/>
+"message":null,<br/>
+"userpoints":[<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"campaignid":null,<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"participantid":"93719",<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"total":"10",<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"claimed":"10",<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"redeemable_balance":"0",<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"underreview":"0",<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"rewardunit":"$",<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"redemptionthreshold":"0"<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br/>
+]<br/>
+}<br/>
