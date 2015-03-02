@@ -4,6 +4,7 @@ Check Referrer Rewards
 ----------------------
 
  Get the list of referrer rewards
+
 <b>Route</b>
 <pre><code>
 POST /v1/getreferrerrewards
