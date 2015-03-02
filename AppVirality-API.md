@@ -21,8 +21,6 @@ POST /v1/getreferrerrewards
 "status":"EligibleForReward"<br/>
 }<br/>
 
-#####<b>Input parameter description:</b>
-
 #####<b>Input Parameters:</b>
 
 * <b>apikey</b> —  This will be true, If there is a reward
