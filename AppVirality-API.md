@@ -6,7 +6,7 @@ Check Referrer Rewards
  Get the list of referrer rewards
 <b>Route</b>
 <pre><code>
-GET /v1/getreferrerrewards
+POST /v1/getreferrerrewards
 </code></pre>
 
 #####<b>Sample Input:</b>
