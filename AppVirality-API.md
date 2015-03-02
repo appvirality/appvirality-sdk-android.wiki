@@ -61,8 +61,8 @@ status:
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"rewarded_date":"1-Jan-2015",<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"eventname":"Signup"<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br/>
-]}<br/>
-]
+]<br/>
+}]
 
 #####<b>RewardDetails JSON Object Parameters:</b>
 
