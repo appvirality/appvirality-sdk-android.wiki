@@ -40,41 +40,66 @@ POST /v1/getreferrerrewards
 
 #####<b>Sample Response:</b>
 
-[{<br/>
-"participantid":"76608",<br/>
-"emailid":"referrer@email.com",<br/>
-"name":"referrer name",<br/>
+{<br/>
+"rewards":[<br/>
+{<br/>
+"participantid":"93700",<br/>
+"emailid":"frnd4@gmail.com",<br/>
+"name":"frnd4name",<br/>
 "storeuserid":null,<br/>
-"campaignid":"64",<br/>
-"campaignname":"MyTest Campaign",<br/>
-"rewardid":"3238",<br/>
+"campaignid":"216",<br/>
+"campaignname":"MySample",<br/>
+"eventname":null,<br/>
+"rewardid":"3325",<br/>
 "reward_type":"Coupon",<br/>
-"rewarded_date":"1-Jan-2015",<br/>
-"amount":"60",<br/>
-"reward_unit":"$",<br/>
-"couponcode":"RXVYZYT",<br/>
-"expires":"14-May-2015",<br/>
+"rewarded_date":"2-Mar-2015 0:2:29",<br/>
+"amount":"20",<br/>
+"reward_unit":"%24",<br/>
+"couponcode":"REFERRER10",<br/>
+"expires":"31-Mar-2015",<br/>
 "rewarddetails":[<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"rewarddtlid":"87887",<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"amount":"20",<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"rewarded_date":"1-Jan-2015",<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"eventname":"Signup"<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;},<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"rewarddtlid":"87897",<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"amount":"20",<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"rewarded_date":"1-Jan-2015",<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"eventname":"Signup"<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;},<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"rewarddtlid":"87877",<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"amount":"20",<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"rewarded_date":"1-Jan-2015",<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"eventname":"Signup"<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br/>
-]<br/>
-}]
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"rewarddtlid":"790",<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"amount":"10",<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"rewarded_date":"1-Mar-2015 10:25:13",<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"eventname":"Install"<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;},<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"rewarddtlid":"788",<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"amount":"10",<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"rewarded_date":"1-Mar-2015 8:13:34",<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"eventname":"Install"<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;]<br/>
+},<br/>
+{<br/>
+"participantid":"93701",<br/>
+"emailid":"frnd4@gmail.com",<br/>
+"name":"frnd4name",<br/>
+"storeuserid":null,<br/>
+"campaignid":"216",<br/>
+"campaignname":"MySample",<br/>
+"eventname":null,<br/>
+"rewardid":"0",<br/>
+"reward_type":"Coupon",<br/>
+"rewarded_date":null,<br/>
+"amount":"10",<br/>
+"reward_unit":"%24",<br/>
+"couponcode":null,<br/>
+"expires":null,<br/>
+"rewarddetails":[<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"rewarddtlid":"789",<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"amount":"10",<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"rewarded_date":"1-Mar-2015 10:18:49",<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"eventname":"Install"<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;]<br/>
+}<br/>
+],<br/>
+"totalrecords":"3",<br/>
+"pagenum":"1"<br/>
+}<br/>
 
 #####<b>Response Parameters:</b>
 
