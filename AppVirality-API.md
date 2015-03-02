@@ -1,6 +1,6 @@
 AppVirality providing API feature to pull the reward details and redeem the rewards. AppVirality will take care of reward distribution in case if the reward type as coupons(provided coupon availability in AppVirality Dashboard), other than coupon case( i.e In-store Credits or Other) App owner has to take care of reward distribution and AppVirality will provide the reward details and available balance.
 
-Get Referrer Rewards
+1. Get Referrer Rewards
 ----------------------
 
  Get the list of Referrer rewards
@@ -124,7 +124,7 @@ POST /v1/getreferrerrewards
 }<br/>
 
 
-Get Friend Rewards
+2. Get Friend Rewards
 ----------------------
 
  Get the list of Friend rewards
@@ -214,7 +214,7 @@ POST /v1/getfriendrewards
 }<br/>
 
 
-Redeem Rewards
+3. Redeem Rewards
 ----------------------
 
 This service call helps to redeem the referrer rewards in case of "In-store Credits" or "Other" type of rewards. No need to call this method if the reward type is coupon since AppVirality system will be distributing the coupons automatically. 
@@ -272,7 +272,7 @@ POST /v1/redeemrewards
 "message":""<br/>
 }
 
-Change Reward Status
+4. Change Reward Status
 ----------------------
 
 Status of the reward can be changed from server side by calling the end point "changerewardstatus".
@@ -310,7 +310,7 @@ POST /v1/changerewardstatus
 "message":""<br/>
 }
 
-Approve Reward
+5. Approve Reward
 ----------------------
 
 a) Use this call to approve Dynamic coupon.
@@ -350,7 +350,7 @@ POST /v1/approvereward
 "message":""<br/>
 }
 
-Check Referrer Balance
+6. Get Referrer Balance
 ----------------------
 
 Use this call to check the referrer available balance and under review credits. If the referrer participated in multiple campaigns, it returns multiple records with reward details for that campaign.
@@ -406,3 +406,37 @@ POST /v1/getuserdata
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br/>
 ]<br/>
 }<br/>
+
+7. Register Conversion Event
+----------------------
+
+Conversion events can also be registered from server side. This helps if you don't want to send the conversion event from your App. You have to use the private key and App userkey to make this call. 
+
+<b>Route</b>
+<pre><code>
+POST /v1/registerconversionevent
+</code></pre>
+
+#####<b>Input Parameters:</b>
+
+* <b>userkey</b> —  User key for the App
+* <b>apikey</b> —  API Key of the App, get this from Dashboard > App Details
+* <b>privatekey</b> — Private key for API requests, get this from Dashboard > App Details > Change Settings > Advanced Settings
+* <b>eventName</b> —   Install, Signup, Transaction & Any defined Custom Events
+* <b>transactionValue</b> —  Transaction amount
+* <b>transactionUnit</b> —  Transaction currency unit
+
+#####<b>Sample Input:</b>
+
+{<br/>
+"userkey":"588d87d8d9e89ac5d710caf68910ac5d",<br/>
+"apikey":"7ffdda00fd5c4338a9c1a44e00663648",<br/>
+"privatekey":"d1e881dc60fa4856be34a44f00d96c9a",<br/>
+"eventName":"Transaction",<br/>
+"transactionValue":"250.00",<br/>
+"transactionUnit":"$"<br/>
+}<br/>
+
+#####<b>Sample Response:</b>
+
+{"success":true,"message":null}
