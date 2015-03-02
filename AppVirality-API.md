@@ -6,7 +6,7 @@ Check Referrer Rewards
  Get the list of referrer rewards
 http://api.appvirality.com/AVAuthService.svc/getreferrerrewards
 
-<b>Sample Input:</b>
+#####<b>Sample Input:</b>
 
 {<br/>
 "apikey":"763502957c424314b613d42400ac7a7e",<br/>
@@ -17,7 +17,7 @@ http://api.appvirality.com/AVAuthService.svc/getreferrerrewards
 "status":"EligibleForReward"<br/>
 }<br/>
 
-<b>Input parameter description:</b>
+#####<b>Input parameter description:</b>
 
 apikey: APIkey for your App, you can get this from dashboard.
 privatekey:
@@ -26,7 +26,7 @@ fromdate:
 todate:
 status:
 
-<b>Sample Response:</b>
+#####<b>Sample Response:</b>
 
 [{<br/>
 "participantid":"76608",<br/>
