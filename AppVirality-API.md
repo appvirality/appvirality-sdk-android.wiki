@@ -232,7 +232,7 @@ POST /v1/redeemrewards
 * <b>privatekey</b> — Private key for API requests, get this from Dashboard > App Details > Change Settings > Advanced Settings
 * <b>rewards</b> — Rewards List
  * <b>participantid</b> — Campaign Participant ID.
- * <b>amount</b> — amount of money to reward (null when non-monetary incentive is used).
+ * <b>amount</b> — amount of money to reward (null when non-monetary incentive is used).<br/>
 (OR)
  * <b>participantid</b> — Campaign Participant ID.
   * <b>rewarddetails</b> — List of Reward Details
