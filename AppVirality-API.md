@@ -232,8 +232,9 @@ POST /v1/redeemrewards
  * <b>participantid</b> — Campaign Participant ID.
  * <b>amount</b> — amount of money to reward (null when non-monetary incentive is used).
 
-* <b>participantid</b> — Campaign Participant ID.
- * <b>rewarddtlid</b> — Reward detail ID, this will be generated on successful conversion(Install/Singup/Transaction..etc).
+ * <b>participantid</b> — Campaign Participant ID.
+  * <b>rewarddetails</b> — List of Reward Details
+   * <b>rewarddtlid</b> — Reward detail ID, this will be generated on successful conversion(Install/Singup/Transaction..etc).
 
 #####<b>Sample Input:</b>
 
