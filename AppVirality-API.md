@@ -10,17 +10,6 @@ Check Referrer Rewards
 POST /v1/getreferrerrewards
 </code></pre>
 
-#####<b>Sample Input:</b>
-
-{<br/>
-"apikey":"763502957c434314b613d42400ac7a7f",<br/>
-"privatekey":"8a433343ee8241a10419212415496579",<br/>
-"pagenum":"1",<br/>
-"fromdate":null,<br/>
-"todate":"2-FEB-2015",<br/>
-"status":"EligibleForReward"<br/>
-}<br/>
-
 #####<b>Input Parameters:</b>
 
 * <b>apikey</b> —  API Key of the App, get this from Dashboard > App Details
@@ -36,7 +25,40 @@ POST /v1/getreferrerrewards
 
 <b>Claimed</b> — Rewards which are dispatched i.e. with the status "Rewarded".
 
-<b>All</b> — Rewards with reward status "Rejected", "Suspicious", "Under review" , "Approved" and "Rewarded".   
+<b>All</b> — Rewards with reward status "Rejected", "Suspicious", "Under review" , "Approved" and "Rewarded".
+
+#####<b>Sample Input:</b>
+
+{<br/>
+"apikey":"763502957c434314b613d42400ac7a7f",<br/>
+"privatekey":"8a433343ee8241a10419212415496579",<br/>
+"pagenum":"1",<br/>
+"fromdate":null,<br/>
+"todate":"2-FEB-2015",<br/>
+"status":"EligibleForReward"<br/>
+}<br/>
+   
+
+#####<b>Response Parameters:</b>
+
+* <b>participantid</b> —  This will be true, If there is a reward
+* <b>emailid</b> — Email of the User
+* <b>name</b> — Name of the User
+* <b>storeuserid</b> — This is the ID with which you recognize the user uniquely in your store.
+* <b>campaignid</b> — Rewards Array
+* <b>campaignname</b> — Rewards Array
+* <b>rewardid</b> — Rewards Array
+* <b>reward_type</b> — Rewards Array
+* <b>rewarded_date</b> — Rewards Array
+* <b>amount</b> — Rewards Array
+* <b>reward_unit</b> — Rewards Array
+* <b>couponcode</b> — Rewards Array
+* <b>expires</b> — Rewards Array
+* <b>rewarddetails</b> — Rewards Array
+  * <b>rewarddtlid</b> — Unique Campaign ID
+  * <b>amount</b> — Name of the Campaign
+  * <b>rewarded_date</b> — Campaign Participant ID
+  * <b>eventname</b> — Reward ID , to Track the Reward and Distribution
 
 #####<b>Sample Response:</b>
 
@@ -100,24 +122,3 @@ POST /v1/getreferrerrewards
 "totalrecords":"3",<br/>
 "pagenum":"1"<br/>
 }<br/>
-
-#####<b>Response Parameters:</b>
-
-* <b>participantid</b> —  This will be true, If there is a reward
-* <b>emailid</b> — Email of the User
-* <b>name</b> — Name of the User
-* <b>storeuserid</b> — This is the ID with which you recognize the user uniquely in your store.
-* <b>campaignid</b> — Rewards Array
-* <b>campaignname</b> — Rewards Array
-* <b>rewardid</b> — Rewards Array
-* <b>reward_type</b> — Rewards Array
-* <b>rewarded_date</b> — Rewards Array
-* <b>amount</b> — Rewards Array
-* <b>reward_unit</b> — Rewards Array
-* <b>couponcode</b> — Rewards Array
-* <b>expires</b> — Rewards Array
-* <b>rewarddetails</b> — Rewards Array
-  * <b>rewarddtlid</b> — Unique Campaign ID
-  * <b>amount</b> — Name of the Campaign
-  * <b>rewarded_date</b> — Campaign Participant ID
-  * <b>eventname</b> — Reward ID , to Track the Reward and Distribution
