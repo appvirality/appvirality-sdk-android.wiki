@@ -437,6 +437,14 @@ POST /v1/registerconversionevent
 "transactionUnit":"$"<br/>
 }<br/>
 
+#####<b>Response Parameters:</b>
+
+* <b>success</b> —  returns true on successful conversion(i.e. Referrer/Frined got rewarded).
+* <b>message</b> — Conversion event message if any.
+
 #####<b>Sample Response:</b>
 
-{"success":true,"message":null}
+{<br/>
+"success":true,<br/>
+"message":null<br/>
+}<br/>
