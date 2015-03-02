@@ -219,6 +219,8 @@ Redeem Rewards
 
 This service call helps to redeem the referrer rewards in case of "In-store Credits" or "Other" type of rewards. No need to call this method if the reward type is coupon since AppVirality system will be distributing the coupons automatically. 
 
+You can redeem the referrer reward by sending amount to be redeemed or you can send the list of "rewarddtlid" to redeem. The same amount will be deducted from referrer balance.
+
 <b>Route</b>
 <pre><code>
 POST /v1/redeemrewards
