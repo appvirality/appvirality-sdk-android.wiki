@@ -32,7 +32,7 @@ POST /v1/getreferrerrewards
 
 <b>Status:</b>
 
-<b>EligibleForReward</b> — Approved Rewards which completed the review period and met redemption cap.
+<b>EligibleForReward</b> — Approved Rewards which completed the review period and met the redemption cap.
 
 <b>Claimed</b> — Rewards which are dispatched i.e. with the status "Rewarded".
 
