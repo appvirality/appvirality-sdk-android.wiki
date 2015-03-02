@@ -95,8 +95,8 @@ status:
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"amount":"20",<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"rewarded_date":"6-Jan-2015",<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"eventname":"Transaction"<br/>
-}<br/>
-]},<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}]<br/>
+},<br/>
 {<br/>
 "participantid":"76610",<br/>
 "emailid":"referrer@email.com",<br/>
