@@ -33,7 +33,9 @@ POST /v1/getreferrerrewards
 <b>Status:</b>
 
 <b>EligibleForReward</b> — Approved Rewards which completed the review period and met redemption cap.
+
 <b>Claimed</b> — Rewards which are dispatched i.e. with the status "Rewarded".
+
 <b>All</b> — Rewards with reward status "Rejected", "Suspicious", "Under review" , "Approved" and "Rewarded".   
 
 #####<b>Sample Response:</b>
