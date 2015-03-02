@@ -4,7 +4,10 @@ Check Referrer Rewards
 ----------------------
 
  Get the list of referrer rewards
-http://api.appvirality.com/AVAuthService.svc/getreferrerrewards
+<b>Route</b>
+<pre><code>
+GET /v1/getreferrerrewards
+</code></pre>
 
 #####<b>Sample Input:</b>
 
