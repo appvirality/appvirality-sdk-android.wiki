@@ -42,7 +42,7 @@ Sample Output:
 "reward_unit":"$",
 "couponcode":"RXVYZYT",
 "expires":"14-May-2015",
-rewarddetails:[
+"rewarddetails":[
 {
 "rewarddtlid":"87887",
 "amount":"20",
@@ -77,7 +77,7 @@ rewarddetails:[
 "reward_unit":"$",
 "couponcode":null,
 "expires":null,
-rewarddetails:[
+"rewarddetails":[
 {
 "rewarddtlid":"97887",
 "amount":"10",
@@ -112,7 +112,7 @@ rewarddetails:[
 "reward_unit":"$",
 "couponcode":null,
 "expires":null,
-rewarddetails:[
+"rewarddetails":[
 {
 "rewarddtlid":"77887",
 "amount":"10",
