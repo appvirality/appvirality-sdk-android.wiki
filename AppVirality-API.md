@@ -26,9 +26,15 @@ POST /v1/getreferrerrewards
 * <b>apikey</b> —  API Key of the App, get this from Dashboard > App Details
 * <b>privatekey</b> — Private key for API requests, get this from Dashboard > App Details > Change Settings > Advanced Settings
 * <b>pagenum</b> — Number of the Page. 50 records per page.
-* <b>fromdate</b> — This is the ID with which you recognize the user uniquely in your store.
-* <b>todate</b> — This is the ID with which you recognize the user uniquely in your store.
-* <b>status</b> — This is the ID with which you recognize the user uniquely in your store.
+* <b>fromdate</b> — starting Rewarded Date .
+* <b>todate</b> — Ending Rewarded Date.
+* <b>status</b> — This is used to filter the Rewards.You can use "EligibleForReward" / "Claimed" / "All"
+
+<b>Status:</b>
+
+<b>EligibleForReward</b> — Approved Rewards which completed the review period and met redemption cap.
+<b>Claimed</b> — Rewards which are dispatched i.e. with the status "Rewarded".
+<b>All</b> — Rewards with reward status "Rejected", "Suspicious", "Under review" , "Approved" and "Rewarded".   
 
 #####<b>Sample Response:</b>
 
