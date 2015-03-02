@@ -17,6 +17,7 @@ POST /v1/getfriendrewards
 * <b>pagenum</b> — Number of the Page. 50 records per page.
 * <b>fromdate</b> — starting Rewarded Date .
 * <b>todate</b> — Ending Rewarded Date.
+* <b>status</b> — This is used to filter the Rewards.You can use "EligibleForReward" / "Claimed" / "All"
 
 <b>Status:</b>
 
@@ -140,7 +141,6 @@ POST /v1/getreferrerrewards
 * <b>pagenum</b> — Number of the Page. 50 records per page.
 * <b>fromdate</b> — starting Rewarded Date .
 * <b>todate</b> — Ending Rewarded Date.
-* <b>status</b> — This is used to filter the Rewards.You can use "EligibleForReward" / "Claimed" / "All"
 
 <b>Status:</b>
 
