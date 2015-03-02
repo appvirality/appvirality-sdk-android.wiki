@@ -6,17 +6,18 @@ Check Referrer Rewards
  Get the list of referrer rewards
 http://api.appvirality.com/AVAuthService.svc/getreferrerrewards
 
-Sample Input:
-{
-"apikey":"763502957c424314b613d42400ac7a7e",
-"privatekey":"8a433343ee6241a10419212415496559",
-"pagenum":"1",
-"fromdate":null,
-"todate":"2-FEB-2015",
-"status":"EligibleForReward"
-}
+<b>Sample Input:</b>
 
-Input parameter description:
+{<br/>
+"apikey":"763502957c424314b613d42400ac7a7e",<br/>
+"privatekey":"8a433343ee6241a10419212415496559",<br/>
+"pagenum":"1",<br/>
+"fromdate":null,<br/>
+"todate":"2-FEB-2015",<br/>
+"status":"EligibleForReward"<br/>
+}<br/>
+
+<b>Input parameter description:</b>
 
 apikey: APIkey for your App, you can get this from dashboard.
 privatekey:
@@ -25,106 +26,106 @@ fromdate:
 todate:
 status:
 
-Sample Output:
+<b>Sample Response:</b>
 
-[
-{
-"participantid":"76608",
-"emailid":"referrer@email.com",
-"name":"referrer name",
-"storeuserid":null,
-"campaignid":"64",
-"campaignname":"MyTest Campaign",
-"rewardid":"3238",
-"reward_type":"Coupon",
-"rewarded_date":"1-Jan-2015",
-"amount":"60",
-"reward_unit":"$",
-"couponcode":"RXVYZYT",
-"expires":"14-May-2015",
-"rewarddetails":[
-{
-"rewarddtlid":"87887",
-"amount":"20",
-"rewarded_date":"1-Jan-2015",
-"eventname":"Signup"
-},
-{
-"rewarddtlid":"87897",
-"amount":"20",
-"rewarded_date":"1-Jan-2015",
-"eventname":"Signup"
-},
-{
-"rewarddtlid":"87877",
-"amount":"20",
-"rewarded_date":"1-Jan-2015",
-"eventname":"Signup"
-}
-]
-},
-{
-"participantid":"76609",
-"emailid":"referrer@email.com",
-"name":"referrer name",
-"storeuserid":null,
-"campaignid":"67",
-"campaignname":"MyTest2 Campaign",
-"rewardid":"3239",
-"reward_type":"InStoreCredits",
-"rewarded_date":"10-Jan-2015",
-"amount":"50",
-"reward_unit":"$",
-"couponcode":null,
-"expires":null,
-"rewarddetails":[
-{
-"rewarddtlid":"97887",
-"amount":"10",
-"rewarded_date":"4-Jan-2015",
-"eventname":"Signup"
-},
-{
-"rewarddtlid":"97897",
-"amount":"20",
-"rewarded_date":"5-Jan-2015",
-"eventname":"Transaction"
-},
-{
-"rewarddtlid":"97877",
-"amount":"20",
-"rewarded_date":"6-Jan-2015",
-"eventname":"Transaction"
-}
-]
-},
-{
-"participantid":"76610",
-"emailid":"referrer@email.com",
-"name":"referrer name",
-"storeuserid":null,
-"campaignid":"67",
-"campaignname":"MyTest2 Campaign",
-"rewardid":null,
-"reward_type":"InStoreCredits",
-"rewarded_date":null,
-"amount":"30",
-"reward_unit":"$",
-"couponcode":null,
-"expires":null,
-"rewarddetails":[
-{
-"rewarddtlid":"77887",
-"amount":"10",
-"rewarded_date":"4-Jan-2015",
-"eventname":"Signup"
-},
-{
-"rewarddtlid":"77897",
-"amount":"20",
-"rewarded_date":"5-Jan-2015",
-"eventname":"Transaction"
-}
-]
-}
-]
+[<br/>
+{<br/>
+"participantid":"76608",<br/>
+"emailid":"referrer@email.com",<br/>
+"name":"referrer name",<br/>
+"storeuserid":null,<br/>
+"campaignid":"64",<br/>
+"campaignname":"MyTest Campaign",<br/>
+"rewardid":"3238",<br/>
+"reward_type":"Coupon",<br/>
+"rewarded_date":"1-Jan-2015",<br/>
+"amount":"60",<br/>
+"reward_unit":"$",<br/>
+"couponcode":"RXVYZYT",<br/>
+"expires":"14-May-2015",<br/>
+"rewarddetails":[<br/>
+{<br/>
+"rewarddtlid":"87887",<br/>
+"amount":"20",<br/>
+"rewarded_date":"1-Jan-2015",<br/>
+"eventname":"Signup"<br/>
+},<br/>
+{<br/>
+"rewarddtlid":"87897",<br/>
+"amount":"20",<br/>
+"rewarded_date":"1-Jan-2015",<br/>
+"eventname":"Signup"<br/>
+},<br/>
+{<br/>
+"rewarddtlid":"87877",<br/>
+"amount":"20",<br/>
+"rewarded_date":"1-Jan-2015",<br/>
+"eventname":"Signup"<br/>
+}<br/>
+]<br/>
+},<br/>
+{<br/>
+"participantid":"76609",<br/>
+"emailid":"referrer@email.com",<br/>
+"name":"referrer name",<br/>
+"storeuserid":null,<br/>
+"campaignid":"67",<br/>
+"campaignname":"MyTest2 Campaign",<br/>
+"rewardid":"3239",<br/>
+"reward_type":"InStoreCredits",<br/>
+"rewarded_date":"10-Jan-2015",<br/>
+"amount":"50",<br/>
+"reward_unit":"$",<br/>
+"couponcode":null,<br/>
+"expires":null,<br/>
+"rewarddetails":[<br/>
+{<br/>
+"rewarddtlid":"97887",<br/>
+"amount":"10",<br/>
+"rewarded_date":"4-Jan-2015",<br/>
+"eventname":"Signup"<br/>
+},<br/>
+{<br/>
+"rewarddtlid":"97897",<br/>
+"amount":"20",<br/>
+"rewarded_date":"5-Jan-2015",<br/>
+"eventname":"Transaction"<br/>
+},<br/>
+{<br/>
+"rewarddtlid":"97877",<br/>
+"amount":"20",<br/>
+"rewarded_date":"6-Jan-2015",<br/>
+"eventname":"Transaction"<br/>
+}<br/>
+]<br/>
+},<br/>
+{<br/>
+"participantid":"76610",<br/>
+"emailid":"referrer@email.com",<br/>
+"name":"referrer name",<br/>
+"storeuserid":null,<br/>
+"campaignid":"67",<br/>
+"campaignname":"MyTest2 Campaign",<br/>
+"rewardid":null,<br/>
+"reward_type":"InStoreCredits",<br/>
+"rewarded_date":null,<br/>
+"amount":"30",<br/>
+"reward_unit":"$",<br/>
+"couponcode":null,<br/>
+"expires":null,<br/>
+"rewarddetails":[<br/>
+{<br/>
+"rewarddtlid":"77887",<br/>
+"amount":"10",<br/>
+"rewarded_date":"4-Jan-2015",<br/>
+"eventname":"Signup"<br/>
+},<br/>
+{<br/>
+"rewarddtlid":"77897",<br/>
+"amount":"20",<br/>
+"rewarded_date":"5-Jan-2015",<br/>
+"eventname":"Transaction"<br/>
+}<br/>
+]<br/>
+}<br/>
+]<br/>
