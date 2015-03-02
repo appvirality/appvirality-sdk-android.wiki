@@ -41,24 +41,24 @@ POST /v1/getreferrerrewards
 
 #####<b>Response Parameters:</b>
 
-* <b>participantid</b> —  This will be true, If there is a reward
-* <b>emailid</b> — Email of the User
-* <b>name</b> — Name of the User
+* <b>participantid</b> —  Campaign Participant ID
+* <b>emailid</b> — Email of the Referrer
+* <b>name</b> — Name of the Referrer
 * <b>storeuserid</b> — This is the ID with which you recognize the user uniquely in your store.
-* <b>campaignid</b> — Rewards Array
-* <b>campaignname</b> — Rewards Array
-* <b>rewardid</b> — Rewards Array
-* <b>reward_type</b> — Rewards Array
-* <b>rewarded_date</b> — Rewards Array
-* <b>amount</b> — Rewards Array
-* <b>reward_unit</b> — Rewards Array
-* <b>couponcode</b> — Rewards Array
-* <b>expires</b> — Rewards Array
-* <b>rewarddetails</b> — Rewards Array
-  * <b>rewarddtlid</b> — Unique Campaign ID
-  * <b>amount</b> — Name of the Campaign
-  * <b>rewarded_date</b> — Campaign Participant ID
-  * <b>eventname</b> — Reward ID , to Track the Reward and Distribution
+* <b>campaignid</b> — Unique Campaign ID
+* <b>campaignname</b> — Name of the Campaign
+* <b>rewardid</b> — Reward ID , to Track the Reward and Distribution
+* <b>reward_type</b> — Type of Reward (Coupon, InstoreCredits,Other)
+* <b>rewarded_date</b> — Reward Initiated Date
+* <b>amount</b> — amount of money to reward (null when non-monetary incentive is used)
+* <b>reward_unit</b> — Currency Unit of the Reward
+* <b>couponcode</b> — Coupon code received by Referrer as a reward. Only when the Reward type is coupon.
+* <b>expires</b> — Coupon expiry date.
+* <b>rewarddetails</b> — Rewards break down 
+  * <b>rewarddtlid</b> — Reward detail ID
+  * <b>amount</b> — amount of money to reward (null when non-monetary incentive is used)
+  * <b>rewarded_date</b> — Reward Initiated Date
+  * <b>eventname</b> —  Install, Signup, Transaction & Any defined Custom Events
 
 #####<b>Sample Response:</b>
 
