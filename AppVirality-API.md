@@ -353,7 +353,7 @@ POST /v1/approvereward
 Check Referrer Balance
 ----------------------
 
-Use this call to check the referrer available balance and under review credits.
+Use this call to check the referrer available balance and under review credits. If the referrer participated in multiple campaigns, it returns multiple records with reward details for that campaign.
 
 <b>Route</b>
 <pre><code>
