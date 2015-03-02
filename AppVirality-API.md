@@ -1,13 +1,13 @@
 AppVirality providing API feature to pull the reward details and redeem the rewards. AppVirality will take care of reward distribution in case if the reward type as coupons(provided coupon availability in AppVirality Dashboard), other than coupon case( i.e In-store Credits or Other) App owner has to take care of reward distribution and AppVirality will provide the reward details and available balance.
 
-Check Referrer Rewards
+Get Referrer Rewards
 ----------------------
 
- Get the list of referrer rewards
+ Get the list of Friend rewards
 
 <b>Route</b>
 <pre><code>
-POST /v1/getreferrerrewards
+POST /v1/getfriendrewards
 </code></pre>
 
 #####<b>Input Parameters:</b>
@@ -17,7 +17,6 @@ POST /v1/getreferrerrewards
 * <b>pagenum</b> — Number of the Page. 50 records per page.
 * <b>fromdate</b> — starting Rewarded Date .
 * <b>todate</b> — Ending Rewarded Date.
-* <b>status</b> — This is used to filter the Rewards.You can use "EligibleForReward" / "Claimed" / "All"
 
 <b>Status:</b>
 
@@ -122,3 +121,103 @@ POST /v1/getreferrerrewards
 "totalrecords":"3",<br/>
 "pagenum":"1"<br/>
 }<br/>
+
+
+Get Friend Rewards
+----------------------
+
+ Get the list of referrer rewards
+
+<b>Route</b>
+<pre><code>
+POST /v1/getreferrerrewards
+</code></pre>
+
+#####<b>Input Parameters:</b>
+
+* <b>apikey</b> —  API Key of the App, get this from Dashboard > App Details
+* <b>privatekey</b> — Private key for API requests, get this from Dashboard > App Details > Change Settings > Advanced Settings
+* <b>pagenum</b> — Number of the Page. 50 records per page.
+* <b>fromdate</b> — starting Rewarded Date .
+* <b>todate</b> — Ending Rewarded Date.
+* <b>status</b> — This is used to filter the Rewards.You can use "EligibleForReward" / "Claimed" / "All"
+
+<b>Status:</b>
+
+<b>EligibleForReward</b> — Approved Rewards which completed the review period and met the redemption cap.
+
+<b>Claimed</b> — Rewards which are dispatched i.e. with the status "Rewarded".
+
+<b>All</b> — Rewards with reward status "Rejected", "Suspicious", "Under review" , "Approved" and "Rewarded".
+
+#####<b>Sample Input:</b>
+
+{<br/>
+"apikey":"763502957c434314b613d42400ac7a7f",<br/>
+"privatekey":"8a433343ee8241a10419212415496579",<br/>
+"pagenum":"1",<br/>
+"fromdate":null,<br/>
+"todate":"2-FEB-2015",<br/>
+"status":"EligibleForReward"<br/>
+}<br/>
+   
+
+#####<b>Response Parameters:</b>
+
+* <b>participantid</b> —  Campaign Participant ID
+* <b>emailid</b> — Email of the Referrer
+* <b>name</b> — Name of the Referrer
+* <b>storeuserid</b> — This is the ID with which you recognize the user uniquely in your store.
+* <b>campaignid</b> — Unique Campaign ID
+* <b>campaignname</b> — Name of the Campaign
+* <b>eventname</b> —  Install, Signup, Transaction & Any defined Custom Events
+* <b>rewardid</b> — Reward ID , to Track the Reward and Distribution
+* <b>reward_type</b> — Type of Reward (Coupon, InstoreCredits,Other)
+* <b>rewarded_date</b> — Reward Initiated Date
+* <b>amount</b> — amount of money to reward (null when non-monetary incentive is used)
+* <b>reward_unit</b> — Currency Unit of the Reward
+* <b>couponcode</b> — Coupon code received by Referrer as a reward. Only when the Reward type is coupon.
+* <b>expires</b> — Coupon expiry date.
+
+#####<b>Sample Response:</b>
+
+{
+"rewards":[
+{
+"participantid":"93705",
+"emailid":"frnd1@gmail.com",
+"name":"frnd1name",
+"storeuserid":null,
+"campaignid":"216",
+"campaignname":"MySample",
+"eventname":"Signup",
+"rewardid":"3324",
+"reward_type":"Coupon",
+"rewarded_date":"1-Mar-2015 10:25:24",
+"amount":"5",
+"reward_unit":"$",
+"couponcode":"FRIEND5",
+"expires":"31-Mar-2015",
+"rewarddetails":null
+},
+{
+"participantid":"93704",
+"emailid":"frnd1@gmail.com",
+"name":"frnd1name",
+"storeuserid":null,
+"campaignid":"216",
+"campaignname":"MySample",
+"eventname":"Signup",
+"rewardid":"3323",
+"reward_type":"Coupon",
+"rewarded_date":"1-Mar-2015 10:19:30",
+"amount":"5",
+"reward_unit":"$",
+"couponcode":"FRIEND5",
+"expires":"31-Mar-2015",
+"rewarddetails":null
+}
+],
+"totalrecords":"3",
+"pagenum":"1"
+}
