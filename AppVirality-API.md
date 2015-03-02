@@ -44,7 +44,7 @@ status:
 "couponcode":"RXVYZYT",<br/>
 "expires":"14-May-2015",<br/>
 "rewarddetails":[<br/>
-{<br/>
+&nbsp;&nbsp;&nbsp;{<br/>
 "rewarddtlid":"87887",<br/>
 "amount":"20",<br/>
 "rewarded_date":"1-Jan-2015",<br/>
