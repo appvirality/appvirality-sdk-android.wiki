@@ -28,8 +28,7 @@ status:
 
 <b>Sample Response:</b>
 
-[<br/>
-{<br/>
+[{<br/>
 "participantid":"76608",<br/>
 "emailid":"referrer@email.com",<br/>
 "name":"referrer name",<br/>
@@ -61,7 +60,7 @@ status:
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"amount":"20",<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"rewarded_date":"1-Jan-2015",<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"eventname":"Signup"<br/>
-}<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br/>
 ]},<br/>
 {<br/>
 "participantid":"76609",<br/>
@@ -123,5 +122,6 @@ status:
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"amount":"20",<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"rewarded_date":"5-Jan-2015",<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"eventname":"Transaction"<br/>
-}
-]}]
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br/>
+]<br/>
+}]
