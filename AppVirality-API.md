@@ -22,12 +22,14 @@ POST /v1/getreferrerrewards
 
 #####<b>Input parameter description:</b>
 
-apikey: APIkey for your App, you can get this from dashboard.
-privatekey:
-pagenum:
-fromdate:
-todate:
-status:
+#####<b>Input Parameters:</b>
+
+* <b>apikey</b> —  This will be true, If there is a reward
+* <b>privatekey</b> — Email of the User
+* <b>pagenum</b> — Name of the User
+* <b>fromdate</b> — This is the ID with which you recognize the user uniquely in your store.
+* <b>todate</b> — This is the ID with which you recognize the user uniquely in your store.
+* <b>status</b> — This is the ID with which you recognize the user uniquely in your store.
 
 #####<b>Sample Response:</b>
 
