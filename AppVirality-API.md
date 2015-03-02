@@ -1,4 +1,4 @@
-AppVirality providing API feature to pull the reward details and redeem the rewards. AppVirality will take care of reward distribution in case if the reward type as coupons(provided coupon availability in AppVirality Dashboard), other than coupon case( i.e In-store Credits or Other) App owner has to take care of reward distribution and AppVirality will provide the reward details and available balance.
+AppVirality provides API feature to pull the reward details and redeem the rewards. AppVirality shall take care of reward distribution in case if the reward type is coupons (provided coupon availability in AppVirality dashboard), other than coupon case (i.e In-store Credits or Other) App owner has to take care of reward distribution and in such cases AppVirality shall provide the reward details and available balance for each referrer/friend.
 
 1. Get Referrer Rewards
 ----------------------
@@ -15,13 +15,13 @@ POST /v1/getreferrerrewards
 * <b>apikey</b> —  API Key of the App, get this from Dashboard > App Details
 * <b>privatekey</b> — Private key for API requests, get this from Dashboard > App Details > Change Settings > Advanced Settings
 * <b>pagenum</b> — Number of the Page. 50 records per page.
-* <b>fromdate</b> — starting Rewarded Date .
-* <b>todate</b> — Ending Rewarded Date.
-* <b>status</b> — This is used to filter the Rewards.You can use "EligibleForReward" / "Claimed" / "All"
+* <b>fromdate</b> — Start date.
+* <b>todate</b> — End date to filter rewards.
+* <b>status</b> — This can be used to filter the Rewards. You can use "EligibleForReward" / "Claimed" / "All"
 
 <b>Status:</b>
 
-<b>EligibleForReward</b> — Approved Rewards which completed the review period and met the redemption cap.
+<b>EligibleForReward</b> — Referrers list with Approved Rewards (i.e met with review period and redemption cap).
 
 <b>Claimed</b> — Rewards which are dispatched i.e. with the status "Rewarded".
 
@@ -47,12 +47,12 @@ POST /v1/getreferrerrewards
 * <b>storeuserid</b> — This is the ID with which you recognize the user uniquely in your store.
 * <b>campaignid</b> — Unique Campaign ID
 * <b>campaignname</b> — Name of the Campaign
-* <b>rewardid</b> — Reward ID , to Track the Reward and Distribution
+* <b>rewardid</b> — Reward ID, to Track the Reward and Distribution
 * <b>reward_type</b> — Type of Reward (Coupon, InstoreCredits,Other)
 * <b>rewarded_date</b> — Reward Initiated Date
 * <b>amount</b> — amount of money to reward (null when non-monetary incentive is used)
 * <b>reward_unit</b> — Currency Unit of the Reward
-* <b>couponcode</b> — Coupon code received by Referrer as a reward. Only when the Reward type is coupon.
+* <b>couponcode</b> — Coupon code dispatched to Referrer, as a reward. Only when the Reward type is coupon.
 * <b>expires</b> — Coupon expiry date.
 * <b>rewarddetails</b> — Rewards break down 
   * <b>rewarddtlid</b> — Reward detail ID
@@ -139,8 +139,8 @@ POST /v1/getfriendrewards
 * <b>apikey</b> —  API Key of the App, get this from Dashboard > App Details
 * <b>privatekey</b> — Private key for API requests, get this from Dashboard > App Details > Change Settings > Advanced Settings
 * <b>pagenum</b> — Number of the Page. 50 records per page.
-* <b>fromdate</b> — starting Rewarded Date .
-* <b>todate</b> — Ending Rewarded Date.
+* <b>fromdate</b> — Start date.
+* <b>todate</b> — End date to filter rewards.
 
 #####<b>Sample Input:</b>
 
@@ -167,7 +167,7 @@ POST /v1/getfriendrewards
 * <b>rewarded_date</b> — Reward Initiated Date
 * <b>amount</b> — amount of money to reward (null when non-monetary incentive is used)
 * <b>reward_unit</b> — Currency Unit of the Reward
-* <b>couponcode</b> — Coupon code received by Referrer as a reward. Only when the Reward type is coupon.
+* <b>couponcode</b> — Coupon code dispatched to Friend as a reward. Only when the Reward type is coupon.
 * <b>expires</b> — Coupon expiry date.
 
 #####<b>Sample Response:</b>
@@ -353,7 +353,7 @@ POST /v1/approvereward
 6. Get Referrer Balance
 ----------------------
 
-Use this call to check the referrer available balance and under review credits. If the referrer participated in multiple campaigns, it returns multiple records with reward details for that campaign.
+Use this call to check the referrer available balance and under review credits. If the referrer participated in multiple campaigns, it returns multiple records with reward details for each campaign.
 
 <b>Route</b>
 <pre><code>
