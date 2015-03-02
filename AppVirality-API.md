@@ -289,3 +289,59 @@ POST /v1/redeemrewards
 "success":true,<br/>
 "message":""<br/>
 }
+
+Change Reward Status
+----------------------
+
+Status of the reward can be changed from server side by calling the end point "changerewardstatus".
+
+<b>Route</b>
+<pre><code>
+POST /v1/changerewardstatus
+</code></pre>
+
+#####<b>Input Parameters:</b>
+
+* <b>apikey</b> —  API Key of the App, get this from Dashboard > App Details
+* <b>privatekey</b> — Private key for API requests, get this from Dashboard > App Details > Change Settings > Advanced Settings
+* <b>rewardslist</b> — Rewards List
+ * <b>rewarddtlid</b> — Reward Detail ID.
+ * <b>reward_status</b> — Reward status can be <b>Approved/Rejected/Suspicious</b>.
+
+#####<b>Sample Input:</b>
+
+{<br/>
+"apikey":"7ffdda00fd5c4338a9c1a44e00663648",<br/>
+"privatekey":"d1e881dc60fa4856be34a44f00d96c9a",<br/>
+"rewardslist":[<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"rewarddtlid":"797",<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"reward_status":"Approved"<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br/>
+]<br/>
+}<br/>
+   
+
+#####<b>Response Parameters:</b>
+
+* <b>participantid</b> —  Campaign Participant ID
+* <b>emailid</b> — Email of the Referrer
+* <b>name</b> — Name of the Referrer
+* <b>storeuserid</b> — This is the ID with which you recognize the user uniquely in your store.
+* <b>campaignid</b> — Unique Campaign ID
+* <b>campaignname</b> — Name of the Campaign
+* <b>eventname</b> —  Install, Signup, Transaction & Any defined Custom Events
+* <b>rewardid</b> — Reward ID , to Track the Reward and Distribution
+* <b>reward_type</b> — Type of Reward (Coupon, InstoreCredits,Other)
+* <b>rewarded_date</b> — Reward Initiated Date
+* <b>amount</b> — amount of money to reward (null when non-monetary incentive is used)
+* <b>reward_unit</b> — Currency Unit of the Reward
+* <b>couponcode</b> — Coupon code received by Referrer as a reward. Only when the Reward type is coupon.
+* <b>expires</b> — Coupon expiry date.
+
+#####<b>Sample Response:</b>
+
+{<br/>
+"success":true,<br/>
+"message":""<br/>
+}
