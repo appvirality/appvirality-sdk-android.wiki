@@ -68,7 +68,7 @@ POST /v1/getreferrerrewards
 ]<br/>
 }]
 
-#####<b>RewardDetails JSON Object Parameters:</b>
+#####<b>Response Parameters:</b>
 
 * <b>participantid</b> —  This will be true, If there is a reward
 * <b>emailid</b> — Email of the User
