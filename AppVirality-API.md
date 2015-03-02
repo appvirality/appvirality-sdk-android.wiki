@@ -3,7 +3,7 @@ AppVirality providing API feature to pull the reward details and redeem the rewa
 Get Referrer Rewards
 ----------------------
 
- Get the list of Friend rewards
+ Get the list of Referrer rewards
 
 <b>Route</b>
 <pre><code>
@@ -127,7 +127,7 @@ POST /v1/getfriendrewards
 Get Friend Rewards
 ----------------------
 
- Get the list of referrer rewards
+ Get the list of Friend rewards
 
 <b>Route</b>
 <pre><code>
