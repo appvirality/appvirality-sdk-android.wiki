@@ -264,24 +264,6 @@ POST /v1/redeemrewards
 }
 ]
 }
-   
-
-#####<b>Response Parameters:</b>
-
-* <b>participantid</b> —  Campaign Participant ID
-* <b>emailid</b> — Email of the Referrer
-* <b>name</b> — Name of the Referrer
-* <b>storeuserid</b> — This is the ID with which you recognize the user uniquely in your store.
-* <b>campaignid</b> — Unique Campaign ID
-* <b>campaignname</b> — Name of the Campaign
-* <b>eventname</b> —  Install, Signup, Transaction & Any defined Custom Events
-* <b>rewardid</b> — Reward ID , to Track the Reward and Distribution
-* <b>reward_type</b> — Type of Reward (Coupon, InstoreCredits,Other)
-* <b>rewarded_date</b> — Reward Initiated Date
-* <b>amount</b> — amount of money to reward (null when non-monetary incentive is used)
-* <b>reward_unit</b> — Currency Unit of the Reward
-* <b>couponcode</b> — Coupon code received by Referrer as a reward. Only when the Reward type is coupon.
-* <b>expires</b> — Coupon expiry date.
 
 #####<b>Sample Response:</b>
 
@@ -320,24 +302,6 @@ POST /v1/changerewardstatus
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br/>
 ]<br/>
 }<br/>
-   
-
-#####<b>Response Parameters:</b>
-
-* <b>participantid</b> —  Campaign Participant ID
-* <b>emailid</b> — Email of the Referrer
-* <b>name</b> — Name of the Referrer
-* <b>storeuserid</b> — This is the ID with which you recognize the user uniquely in your store.
-* <b>campaignid</b> — Unique Campaign ID
-* <b>campaignname</b> — Name of the Campaign
-* <b>eventname</b> —  Install, Signup, Transaction & Any defined Custom Events
-* <b>rewardid</b> — Reward ID , to Track the Reward and Distribution
-* <b>reward_type</b> — Type of Reward (Coupon, InstoreCredits,Other)
-* <b>rewarded_date</b> — Reward Initiated Date
-* <b>amount</b> — amount of money to reward (null when non-monetary incentive is used)
-* <b>reward_unit</b> — Currency Unit of the Reward
-* <b>couponcode</b> — Coupon code received by Referrer as a reward. Only when the Reward type is coupon.
-* <b>expires</b> — Coupon expiry date.
 
 #####<b>Sample Response:</b>
 
