@@ -63,3 +63,24 @@ status:
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br/>
 ]}<br/>
 ]
+
+#####<b>RewardDetails JSON Object Parameters:</b>
+
+* <b>participantid</b> —  This will be true, If there is a reward
+* <b>emailid</b> — Email of the User
+* <b>name</b> — Name of the User
+* <b>storeuserid</b> — This is the ID with which you recognize the user uniquely in your store.
+* <b>campaignid</b> — Rewards Array
+* <b>campaignname</b> — Rewards Array
+* <b>rewardid</b> — Rewards Array
+* <b>reward_type</b> — Rewards Array
+* <b>rewarded_date</b> — Rewards Array
+* <b>amount</b> — Rewards Array
+* <b>reward_unit</b> — Rewards Array
+* <b>couponcode</b> — Rewards Array
+* <b>expires</b> — Rewards Array
+* <b>rewarddetails</b> — Rewards Array
+  * <b>rewarddtlid</b> — Unique Campaign ID
+  * <b>amount</b> — Name of the Campaign
+  * <b>rewarded_date</b> — Campaign Participant ID
+  * <b>eventname</b> — Reward ID , to Track the Reward and Distribution
