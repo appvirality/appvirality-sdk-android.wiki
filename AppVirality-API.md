@@ -142,14 +142,6 @@ POST /v1/getreferrerrewards
 * <b>fromdate</b> — starting Rewarded Date .
 * <b>todate</b> — Ending Rewarded Date.
 
-<b>Status:</b>
-
-<b>EligibleForReward</b> — Approved Rewards which completed the review period and met the redemption cap.
-
-<b>Claimed</b> — Rewards which are dispatched i.e. with the status "Rewarded".
-
-<b>All</b> — Rewards with reward status "Rejected", "Suspicious", "Under review" , "Approved" and "Rewarded".
-
 #####<b>Sample Input:</b>
 
 {<br/>
@@ -158,7 +150,6 @@ POST /v1/getreferrerrewards
 "pagenum":"1",<br/>
 "fromdate":null,<br/>
 "todate":"2-FEB-2015",<br/>
-"status":"EligibleForReward"<br/>
 }<br/>
    
 
@@ -181,43 +172,43 @@ POST /v1/getreferrerrewards
 
 #####<b>Sample Response:</b>
 
-{
-"rewards":[
-{
-"participantid":"93705",
-"emailid":"frnd1@gmail.com",
-"name":"frnd1name",
-"storeuserid":null,
-"campaignid":"216",
-"campaignname":"MySample",
-"eventname":"Signup",
-"rewardid":"3324",
-"reward_type":"Coupon",
-"rewarded_date":"1-Mar-2015 10:25:24",
-"amount":"5",
-"reward_unit":"$",
-"couponcode":"FRIEND5",
-"expires":"31-Mar-2015",
-"rewarddetails":null
-},
-{
-"participantid":"93704",
-"emailid":"frnd1@gmail.com",
-"name":"frnd1name",
-"storeuserid":null,
-"campaignid":"216",
-"campaignname":"MySample",
-"eventname":"Signup",
-"rewardid":"3323",
-"reward_type":"Coupon",
-"rewarded_date":"1-Mar-2015 10:19:30",
-"amount":"5",
-"reward_unit":"$",
-"couponcode":"FRIEND5",
-"expires":"31-Mar-2015",
-"rewarddetails":null
-}
-],
-"totalrecords":"3",
-"pagenum":"1"
-}
+{<br/>
+"rewards":[<br/>
+{<br/>
+"participantid":"93705",<br/>
+"emailid":"frnd1@gmail.com",<br/>
+"name":"frnd1name",<br/>
+"storeuserid":null,<br/>
+"campaignid":"216",<br/>
+"campaignname":"MySample",<br/>
+"eventname":"Signup",<br/>
+"rewardid":"3324",<br/>
+"reward_type":"Coupon",<br/>
+"rewarded_date":"1-Mar-2015 10:25:24",<br/>
+"amount":"5",<br/>
+"reward_unit":"$",<br/>
+"couponcode":"FRIEND5",<br/>
+"expires":"31-Mar-2015",<br/>
+"rewarddetails":null<br/>
+},<br/>
+{<br/>
+"participantid":"93704",<br/>
+"emailid":"frnd1@gmail.com",<br/>
+"name":"frnd1name",<br/>
+"storeuserid":null,<br/>
+"campaignid":"216",<br/>
+"campaignname":"MySample",<br/>
+"eventname":"Signup",<br/>
+"rewardid":"3323",<br/>
+"reward_type":"Coupon",<br/>
+"rewarded_date":"1-Mar-2015 10:19:30",<br/>
+"amount":"5",<br/>
+"reward_unit":"$",<br/>
+"couponcode":"FRIEND5",<br/>
+"expires":"31-Mar-2015",<br/>
+"rewarddetails":null<br/>
+}<br/>
+],<br/>
+"totalrecords":"3",<br/>
+"pagenum":"1"<br/>
+}<br/>
