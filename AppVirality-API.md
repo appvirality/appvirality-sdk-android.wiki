@@ -16,7 +16,7 @@ Content-Type application/json
 * <b>apikey</b> —  API Key of the App, get this from Dashboard > App Details
 * <b>privatekey</b> — Private key for API requests, get this from Dashboard > App Details > Change Settings > Advanced Settings
 * <b>pagenum</b> — Number of the Page. 50 records per page.
-* <b>fromdate</b> — Start date (Eg. 2-Feb-2015 2:13).
+* <b>fromdate</b> — Start date. Date format should be <b>d-MMM-yyyy H:m</b>, Timezone UTC±00 (Eg. 2-Feb-2015 2:13).
 * <b>todate</b> — End date to filter rewards (Eg. 2-Feb-2015 14:3).
 * <b>status</b> — This can be used to filter the Rewards. You can use "EligibleForReward" / "Claimed" / "All"
 
