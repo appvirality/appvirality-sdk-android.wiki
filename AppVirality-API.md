@@ -6,8 +6,7 @@ AppVirality provides API feature to pull the reward details and redeem the rewar
  Get the list of Referrer rewards
 
 <b>Route</b>
-<pre><code>
-POST /v1/getreferrerrewards
+<pre><code>POST /v1/getreferrerrewards
 Content-Type application/json
 </code></pre>
 
@@ -131,8 +130,7 @@ Content-Type application/json
  Get the list of Friend rewards
 
 <b>Route</b>
-<pre><code>
-POST /v1/getfriendrewards
+<pre><code>POST /v1/getfriendrewards
 Content-Type application/json
 </code></pre>
 
@@ -224,8 +222,7 @@ This service call helps to redeem the referrer rewards in case of "In-store Cred
 You can redeem the referrer reward by sending amount to be redeemed or you can send the list of "rewarddtlid" to redeem. The same amount will be deducted from referrer balance.
 
 <b>Route</b>
-<pre><code>
-POST /v1/redeemrewards
+<pre><code>POST /v1/redeemrewards
 Content-Type application/json
 </code></pre>
 
