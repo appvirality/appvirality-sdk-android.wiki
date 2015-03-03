@@ -139,8 +139,8 @@ POST /v1/getfriendrewards
 * <b>apikey</b> —  API Key of the App, get this from Dashboard > App Details
 * <b>privatekey</b> — Private key for API requests, get this from Dashboard > App Details > Change Settings > Advanced Settings
 * <b>pagenum</b> — Number of the Page. 50 records per page.
-* <b>fromdate</b> — Start date.
-* <b>todate</b> — End date to filter rewards.
+* <b>fromdate</b> — Start date (Eg. 2-Feb-2015 2:13).
+* <b>todate</b> — End date to filter rewards (Eg. 2-Feb-2015 14:3).
 
 #####<b>Sample Input:</b>
 
@@ -149,7 +149,7 @@ POST /v1/getfriendrewards
 "privatekey":"8a433343ee8241a10419212415496579",<br/>
 "pagenum":"1",<br/>
 "fromdate":null,<br/>
-"todate":"2-FEB-2015",<br/>
+"todate":"2-Feb-2015 2:13",<br/>
 }<br/>
    
 
