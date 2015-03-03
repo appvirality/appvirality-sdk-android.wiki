@@ -278,8 +278,7 @@ Content-Type application/json
 Status of the reward can be changed from server side by calling the end point "changerewardstatus".
 
 <b>Route</b>
-<pre><code>
-POST /v1/changerewardstatus
+<pre><code>POST /v1/changerewardstatus
 Content-Type application/json
 </code></pre>
 
@@ -319,8 +318,7 @@ a) Use this call to approve Dynamic coupon.
 b) Use this call to approve Friend rewards in case of In-Store credits.
 
 <b>Route</b>
-<pre><code>
-POST /v1/approvereward
+<pre><code>POST /v1/approvereward
 Content-Type application/json
 </code></pre>
 
@@ -358,8 +356,7 @@ Content-Type application/json
 Use this call to check the referrer available balance and under review credits. If the referrer participated in multiple campaigns, it returns multiple records with reward details for each campaign.
 
 <b>Route</b>
-<pre><code>
-POST /v1/getuserdata
+<pre><code>POST /v1/getuserdata
 Content-Type application/json
 </code></pre>
 
@@ -416,8 +413,7 @@ Content-Type application/json
 Conversion events can also be registered from server side. This helps if you don't want to send the conversion event from your App. You have to use the private key and App userkey to make this call. 
 
 <b>Route</b>
-<pre><code>
-POST /v1/registerconversionevent
+<pre><code>POST /v1/registerconversionevent
 Content-Type application/json
 </code></pre>
 
