@@ -8,6 +8,7 @@ AppVirality provides API feature to pull the reward details and redeem the rewar
 <b>Route</b>
 <pre><code>
 POST /v1/getreferrerrewards
+Content-Type application/json
 </code></pre>
 
 #####<b>Input Parameters:</b>
@@ -132,6 +133,7 @@ POST /v1/getreferrerrewards
 <b>Route</b>
 <pre><code>
 POST /v1/getfriendrewards
+Content-Type application/json
 </code></pre>
 
 #####<b>Input Parameters:</b>
@@ -224,6 +226,7 @@ You can redeem the referrer reward by sending amount to be redeemed or you can s
 <b>Route</b>
 <pre><code>
 POST /v1/redeemrewards
+Content-Type application/json
 </code></pre>
 
 #####<b>Input Parameters:</b>
@@ -280,6 +283,7 @@ Status of the reward can be changed from server side by calling the end point "c
 <b>Route</b>
 <pre><code>
 POST /v1/changerewardstatus
+Content-Type application/json
 </code></pre>
 
 #####<b>Input Parameters:</b>
@@ -320,6 +324,7 @@ b) Use this call to approve Friend rewards in case of In-Store credits.
 <b>Route</b>
 <pre><code>
 POST /v1/approvereward
+Content-Type application/json
 </code></pre>
 
 #####<b>Input Parameters:</b>
@@ -358,6 +363,7 @@ Use this call to check the referrer available balance and under review credits. 
 <b>Route</b>
 <pre><code>
 POST /v1/getuserdata
+Content-Type application/json
 </code></pre>
 
 #####<b>Input Parameters:</b>
@@ -415,6 +421,7 @@ Conversion events can also be registered from server side. This helps if you don
 <b>Route</b>
 <pre><code>
 POST /v1/registerconversionevent
+Content-Type application/json
 </code></pre>
 
 #####<b>Input Parameters:</b>
