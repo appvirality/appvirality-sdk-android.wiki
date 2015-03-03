@@ -7,6 +7,7 @@ AppVirality provides API feature to pull the reward details and redeem the rewar
 
 <b>Route</b>
 <pre><code>POST /v1/getreferrerrewards
+
 Content-Type application/json
 </code></pre>
 
