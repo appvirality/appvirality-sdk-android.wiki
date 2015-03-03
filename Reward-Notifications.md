@@ -22,16 +22,44 @@ public class MyApplication extends Application {
 
 <b>Redemption Cap</b> - Minimum balance that Referrer should have to redeem his Credits.
 <pre><code>
-        // Check for Referrer Reward and accept the reward 
-        AppviralityAPI.checkReferrerReward(getApplicationContext(), new AppviralityAPI.ReferrerRewardListner() {			
+//Check for Referrer Reward, listner gets called only if the Referrer reward balance is greater than Redemption cap
+		AppviralityAPI.checkReferrerReward(getApplicationContext(), new AppviralityAPI.ReferrerRewardListner() {			
 			@Override
-			public void onReferrerReward(JSONObject referrerRewardDetails) {
-				
-				// Accept referrer reward
-				AppviralityAPI.acceptReward(referrerRewardDetails);
-				Log.d("", "user checkReferrerReward result : " + postdata);				
+			public void onReferrerReward(JSONObject referrerReward) {
+				try {
+					JSONArray rewards = referrerReward.getJSONArray("userpoints");
+					JSONArray acceptedList = new JSONArray();
+					for(int i = 0; i < rewards.length(); i++)
+					{
+						long redeemable_balance = Long.parseLong(rewards.getJSONObject(i).getString("redeemable_balance"));
+						long redemptionThreshold = Long.parseLong(rewards.getJSONObject(i).getString("redemptionthreshold"));
+						
+						if(redeemable_balance != 0 && redeemable_balance >= redemptionThreshold)
+						{
+							JSONObject reward = new JSONObject();
+							reward.put("participantid", rewards.getJSONObject(i).getString("participantid"));
+							reward.put("amount", rewards.getJSONObject(i).getString("redeemable_balance"));
+							acceptedList.put(reward);	
+						}
+					}
+					JSONObject redeemRewards = new JSONObject();
+					redeemRewards.put("rewards",acceptedList);
+					
+					// add this call to redeem user points
+					AppviralityAPI.Redeem(redeemRewards, new RedeemListner() {						
+						@Override
+						public void onRedeemResponse(boolean isSuccess) {
+							Log.d("AppviralityAPI", "reedemption status " + isSuccess);
+						}
+					});
+					Log.d("AppviralityAPI", "user checkReferrerReward result : " + referrerReward);
+				}
+				catch(Exception e) {
+					e.printStackTrace();
+				}			
 			}
 		});
+
 </code></pre>
 
 NOTE: You must implement "AppviralityAPI.ReferrerRewardListner" to reward referrer, if you are not using web-hooks to receive referrer reward notification(this is required to ensure that you will receive the reward notifications). Referrer reward will not be dispatched if you fail to implement this listener. if you have configured web-hook to receive referral reward notification then you need not implement this listener.
