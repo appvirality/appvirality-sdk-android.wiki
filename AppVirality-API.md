@@ -47,6 +47,7 @@ Content-Type application/json
 * <b>participantid</b> —  Campaign Participant ID
 * <b>emailid</b> — Email of the Referrer
 * <b>name</b> — Name of the Referrer
+* <b>userkey</b> — Unique key to identify App User
 * <b>storeuserid</b> — This is the ID with which you recognize the user uniquely in your store.
 * <b>campaignid</b> — Unique Campaign ID
 * <b>campaignname</b> — Name of the Campaign
@@ -62,6 +63,9 @@ Content-Type application/json
   * <b>amount</b> — amount of money to reward (null when non-monetary incentive is used)
   * <b>rewarded_date</b> — Reward Initiated Date
   * <b>eventname</b> —  Install, Signup, Transaction & Any defined Custom Events
+  * <b>friendEmail</b> —  Friend Email 
+  * <b>friendStoreId</b> —  This is unique store user ID ID of friend
+  * <b>extraInfo</b> —  This is info provided during the Conversion Event.
 
 #####<b>Sample Response:</b>
 
