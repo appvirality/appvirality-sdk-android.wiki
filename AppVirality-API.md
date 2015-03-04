@@ -65,7 +65,7 @@ Content-Type application/json
   * <b>eventname</b> —  Install, Signup, Transaction & Any defined Custom Events
   * <b>friendEmail</b> —  Friend Email 
   * <b>friendStoreId</b> —  This is unique store user ID ID of friend
-  * <b>extraInfo</b> —  This is info provided during the Conversion Event.
+  * <b>extraInfo</b> —  Info provided during the Conversion Event.
 
 #####<b>Sample Response:</b>
 
