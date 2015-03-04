@@ -112,6 +112,7 @@ Content-Type application/json
 "participantid":"93701",<br/>
 "emailid":"frnd4@gmail.com",<br/>
 "name":"frnd4name",<br/>
+"userkey":"114589373a2f458198bc617fc3d1f434",<br/>
 "storeuserid":null,<br/>
 "campaignid":"216",<br/>
 "campaignname":"MySample",<br/>
@@ -176,6 +177,7 @@ Content-Type application/json
 * <b>participantid</b> —  Campaign Participant ID
 * <b>emailid</b> — Email of the Friend
 * <b>name</b> — Name of the Frined
+* <b>userkey</b> — Unique key to identify App User
 * <b>storeuserid</b> — This is the ID with which you recognize the user uniquely in your store.
 * <b>campaignid</b> — Unique Campaign ID
 * <b>campaignname</b> — Name of the Campaign
@@ -196,6 +198,7 @@ Content-Type application/json
 "participantid":"93705",<br/>
 "emailid":"frnd1@gmail.com",<br/>
 "name":"frnd1name",<br/>
+"userkey":"114589373a2f458198bc617fc3d1f434",<br/>
 "storeuserid":null,<br/>
 "campaignid":"216",<br/>
 "campaignname":"MySample",<br/>
@@ -213,6 +216,7 @@ Content-Type application/json
 "participantid":"93704",<br/>
 "emailid":"frnd1@gmail.com",<br/>
 "name":"frnd1name",<br/>
+"userkey":"6eee2f4a10204423ac940f3e20b4f7db",<br/>
 "storeuserid":null,<br/>
 "campaignid":"216",<br/>
 "campaignname":"MySample",<br/>
