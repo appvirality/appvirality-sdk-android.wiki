@@ -64,7 +64,7 @@ Content-Type application/json
   * <b>rewarded_date</b> — Reward Initiated Date
   * <b>eventname</b> —  Install, Signup, Transaction & Any defined Custom Events
   * <b>friendEmail</b> —  Friend Email 
-  * <b>friendStoreId</b> —  This is unique store user ID ID of friend
+  * <b>friendStoreId</b> —  This is unique store user ID of friend
   * <b>extraInfo</b> —  Info provided during the Conversion Event.
 
 #####<b>Sample Response:</b>
@@ -73,8 +73,8 @@ Content-Type application/json
 "rewards":[<br/>
 {<br/>
 "participantid":"93700",<br/>
-"emailid":"frnd4@gmail.com",<br/>
-"name":"frnd4name",<br/>
+"emailid":"refr4@gmail.com",<br/>
+"name":"refr4name",<br/>
 "userkey":"a4953b1e65744732b999d1af1815bf7e",<br/>
 "storeuserid":null,<br/>
 "campaignid":"216",<br/>
@@ -110,8 +110,8 @@ Content-Type application/json
 },<br/>
 {<br/>
 "participantid":"93701",<br/>
-"emailid":"frnd4@gmail.com",<br/>
-"name":"frnd4name",<br/>
+"emailid":"refr2@gmail.com",<br/>
+"name":"refr2name",<br/>
 "userkey":"114589373a2f458198bc617fc3d1f434",<br/>
 "storeuserid":null,<br/>
 "campaignid":"216",<br/>
