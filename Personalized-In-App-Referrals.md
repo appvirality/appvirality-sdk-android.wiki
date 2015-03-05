@@ -222,12 +222,15 @@ AppviralityAPI.saveConversionEvent("Signup", null, null);
 Please add the following code block after successful transaction
 
 <pre><code>
-AppviralityAPI.saveConversionEvent("Transaction", String transactionValue, String transactionUnit);
+AppviralityAPI.saveConversionEvent("Transaction", String transactionValue, String transactionUnit, JSONObject extraInfo);
 </code></pre>
 
 <b>Example: </b>
 <pre><code>
-AppviralityAPI.saveConversionEvent("Transaction", "40","$");
+                        JSONObject extraInfo = new JSONObject();
+                        extraInfo.put("OrderID", "465");
+                        extraInfo.put("Ordernote", "CashonDelivery");
+                        AppviralityAPI.saveConversionEvent("Transaction", "40", "$", extraInfo);
 </code></pre>
 
 <H5>Custom Event: </H5>
