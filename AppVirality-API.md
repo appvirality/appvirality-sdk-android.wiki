@@ -20,7 +20,7 @@ Content-Type application/json
 * <b>pagenum</b> — Number of the Page. 50 records per page.
 * <b>fromdate</b> — Start date. Date format should be <b>d-MMM-yyyy H:m</b>, Timezone UTC±00 (Eg. 2-Feb-2015 2:13).
 * <b>todate</b> — End date to filter rewards (Eg. 2-Feb-2015 14:3).
-* <b>status</b> — This can be used to filter the Rewards. You can use "EligibleForReward" / "Claimed" / "All"
+* <b>status</b> — This can be used to filter the Rewards. You can use "EligibleForReward" / "Claimed" / "All" / "Suspicious" / "Rejected" / "Approved" / "UnderReview".
 
 <b>Status:</b>
 
@@ -28,7 +28,7 @@ Content-Type application/json
 
 <b>Claimed</b> — Rewards which are dispatched i.e. with the status "Rewarded".
 
-<b>All</b> — Rewards with reward status "Rejected", "Suspicious", "Under review" , "Approved" and "Rewarded".
+<b>All</b> — Rewards with reward status "Rejected", "Suspicious", "UnderReview" , "Approved" and "Rewarded".
 
 #####<b>Sample Input:</b>
 
@@ -66,6 +66,7 @@ Content-Type application/json
   * <b>friendEmail</b> —  Friend Email 
   * <b>friendStoreId</b> —  This is unique store user ID of friend
   * <b>extraInfo</b> —  Info provided during the Conversion Event.
+  * <b>status</b> —  Status of the reward.
 
 #####<b>Sample Response:</b>
 
@@ -105,6 +106,7 @@ Content-Type application/json
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"friendEmail":"frnd2@gmail.com"<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"friendStoreId":null<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"extraInfo":null<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"status":"UnderReview"<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;]<br/>
 },<br/>
@@ -133,6 +135,7 @@ Content-Type application/json
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"friendEmail":"frnd3@gmail.com"<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"friendStoreId":null<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"extraInfo":null<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"status":"UnderReview"<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;]<br/>
 }<br/>
