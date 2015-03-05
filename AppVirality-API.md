@@ -200,6 +200,7 @@ Content-Type application/json
 * <b>rewardid</b> — Reward ID , to Track the Reward and Distribution
 * <b>reward_type</b> — Type of Reward (Coupon, InstoreCredits,Other)
 * <b>rewarded_date</b> — Reward Initiated Date
+* <b>status</b> — Reward Status, lets you know whether the reward is Approved at your end.
 * <b>amount</b> — amount of money to reward (null when non-monetary incentive is used)
 * <b>reward_unit</b> — Currency Unit of the Reward
 * <b>couponcode</b> — Coupon code dispatched to Friend as a reward. Only when the Reward type is coupon.
@@ -221,6 +222,7 @@ Content-Type application/json
 "rewardid":"3324",<br/>
 "reward_type":"Coupon",<br/>
 "rewarded_date":"1-Mar-2015 10:25:24",<br/>
+"status":"Approved",<br/>
 "amount":"5",<br/>
 "reward_unit":"$",<br/>
 "couponcode":"FRIEND5",<br/>
@@ -239,6 +241,7 @@ Content-Type application/json
 "rewardid":"3323",<br/>
 "reward_type":"Coupon",<br/>
 "rewarded_date":"1-Mar-2015 10:19:30",<br/>
+"status":"Pending",<br/>
 "amount":"5",<br/>
 "reward_unit":"$",<br/>
 "couponcode":"FRIEND5",<br/>
