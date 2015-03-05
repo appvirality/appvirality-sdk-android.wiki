@@ -1,6 +1,6 @@
 AppVirality provides API feature to pull the reward details and redeem the rewards. AppVirality shall take care of reward distribution in case if the reward type is coupons (provided coupon availability in AppVirality dashboard), other than coupon case (i.e In-store Credits or Other) App owner has to take care of reward distribution and in such cases AppVirality shall provide the reward details and available balance for each referrer/friend.
 <br/><br/>
-NOTE: All dates provided in API calls are in UTC±00 Timezone.
+NOTE: All dates provided in API calls are in UTC±00 Time zone.
 
 1. Get Referrer Rewards
 ----------------------
@@ -20,15 +20,23 @@ Content-Type application/json
 * <b>pagenum</b> — Number of the Page. 50 records per page.
 * <b>fromdate</b> — Start date. Date format should be <b>d-MMM-yyyy H:m</b>, Timezone UTC±00 (Eg. 2-Feb-2015 2:13).
 * <b>todate</b> — End date to filter rewards (Eg. 2-Feb-2015 14:3).
-* <b>status</b> — This can be used to filter the Rewards. You can use "EligibleForReward" / "Claimed" / "All" / "Suspicious" / "Rejected" / "Approved" / "UnderReview".
+* <b>status</b> — This can be used to filter the Rewards. You can use "EligibleForReward" / "Rewarded" / "All" / "Suspicious" / "Rejected" / "Approved" / "UnderReview".
 
 <b>Status:</b>
 
+<b>UnderReview</b> — Rewards which does not met the review period.
+
 <b>EligibleForReward</b> — Referrers list with Approved Rewards (i.e met with review period and redemption cap).
 
-<b>Claimed</b> — Rewards which are dispatched i.e. with the status "Rewarded".
+<b>Rewarded</b> — Rewards which are dispatched i.e. with the status "Rewarded".
 
-<b>All</b> — Rewards with reward status "Rejected", "Suspicious", "UnderReview" , "Approved" and "Rewarded".
+<b>Suspicious</b> — Rewards marked as Suspicious i.e detected by fraud detection system.
+
+<b>Rejected</b> — Rejected rewards i.e Suspicious rewards can be rejected.
+
+<b>Approved</b> — Rewards Approved but not yet Rewarded.
+
+<b>All</b> — Rewards with all the above status.
 
 #####<b>Sample Input:</b>
 
