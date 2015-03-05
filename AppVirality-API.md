@@ -70,6 +70,7 @@ Content-Type application/json
   * <b>rewarddtlid</b> — Reward detail ID
   * <b>amount</b> — amount of money to reward (null when non-monetary incentive is used)
   * <b>rewarded_date</b> — Reward Initiated Date
+  * <b>status</b> — Status mentioned in the Query
   * <b>eventname</b> —  Install, Signup, Transaction & Any defined Custom Events
   * <b>friendEmail</b> —  Friend Email 
   * <b>friendStoreId</b> —  This is unique store user ID of friend
@@ -92,6 +93,7 @@ Content-Type application/json
 "rewardid":"3325",<br/>
 "reward_type":"Coupon",<br/>
 "rewarded_date":"2-Mar-2015 0:2:29",<br/>
+"status":"All",<br/>
 "amount":"20",<br/>
 "reward_unit":"%24",<br/>
 "couponcode":"REFERRER10",<br/>
@@ -131,6 +133,7 @@ Content-Type application/json
 "rewardid":"0",<br/>
 "reward_type":"Coupon",<br/>
 "rewarded_date":null,<br/>
+"status":"All",<br/>
 "amount":"10",<br/>
 "reward_unit":"%24",<br/>
 "couponcode":null,<br/>
