@@ -74,7 +74,7 @@ Content-Type application/json
   * <b>eventname</b> —  Install, Signup, Transaction & Any defined Custom Events
   * <b>friendEmail</b> —  Friend Email 
   * <b>friendStoreId</b> —  This is unique store user ID of friend
-  * <b>extrainfo</b> —  Info provided during the Conversion Event.
+  * <b>extrainfo</b> —  Info provided during the Conversion Event. Data will be Uri encoded.
   * <b>status</b> —  Status of the reward.
 
 #####<b>Sample Response:</b>
@@ -467,7 +467,7 @@ Content-Type application/json
 * <b>eventName</b> —   Install, Signup, Transaction & Any defined Custom Events
 * <b>transactionValue</b> —  Transaction amount
 * <b>transactionUnit</b> —  Transaction currency unit
-* <b>extrainfo</b> —  Custom Info which is stored across the event and will be provided on query of rewards. It is generally used to save transaction information which can be used to cross check later while rewarding.
+* <b>extrainfo</b> —  Custom Info which is stored across the event and will be provided on query of rewards. It is generally used to save transaction information which can be used to cross check later while rewarding. Extra Info is expected in encoded Uri format.
 
 #####<b>Sample Input:</b>
 
@@ -478,7 +478,7 @@ Content-Type application/json
 "eventName":"Transaction",<br/>
 "transactionValue":"250.00",<br/>
 "transactionUnit":"$"<br/>
-"extrainfo":"{\"orderid\":\"2015MH7776\",\"ordernote\":\"cashondelivery\"}"<br/>
+"extrainfo":"%7B%22OrderID%22%3A%22465%22%2C%22Ordernote%22%3A%22CashonDelivery%22%7D"<br/>
 }<br/>
 
 #####<b>Response Parameters:</b>
