@@ -315,7 +315,7 @@ Content-Type application/json
 * <b>privatekey</b> — Private key for API requests, get this from Dashboard > App Details > Change Settings > Advanced Settings
 * <b>rewardslist</b> — Rewards List
  * <b>rewarddtlid</b> — Reward Detail ID.
- * <b>reward_status</b> — Reward status can be <b>Approved/Rejected/Suspicious</b>.
+ * <b>reward_status</b> — Reward status can be <b>Approved/Rejected/Suspicious/UnderReview</b>.
 
 #####<b>Sample Input:</b>
 
