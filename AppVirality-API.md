@@ -76,6 +76,7 @@ Content-Type application/json
   * <b>friendStoreId</b> —  This is unique store user ID of friend
   * <b>extrainfo</b> —  Info provided during the Conversion Event. Data will be Uri encoded.
   * <b>status</b> —  Status of the reward.
+* <b>totalrecords</b> —  The total number of records(individual rewards) available in the given date time range.
 
 #####<b>Sample Response:</b>
 
@@ -205,6 +206,7 @@ Content-Type application/json
 * <b>reward_unit</b> — Currency Unit of the Reward
 * <b>couponcode</b> — Coupon code dispatched to Friend as a reward. Only when the Reward type is coupon.
 * <b>expires</b> — Coupon expiry date.
+* <b>totalrecords</b> —  The total number of records(individual rewards) available in the given date time range.
 
 #####<b>Sample Response:</b>
 
