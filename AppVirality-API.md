@@ -176,7 +176,15 @@ Content-Type application/json
 * <b>pagenum</b> — Number of the Page. 50 records per page.
 * <b>fromdate</b> — Start date. Date format should be <b>d-MMM-yyyy H:m</b>, Timezone UTC±00 (Eg. 2-Feb-2015 2:13).
 * <b>todate</b> — End date to filter rewards (Eg. 2-Feb-2015 14:3).
+* <b>status</b> — This can be used to filter the Rewards. You can use "Distributed" / "Pending" / "All".
 
+<b>Status:</b>
+
+<b>Distributed</b> — Rewards which are dispatched to the end users.
+
+<b>Pending</b> — Rewards which are not yet distributed.
+
+<b>All</b> — Rewards with all the above status.
 #####<b>Sample Input:</b>
 
 {<br/>
@@ -185,6 +193,7 @@ Content-Type application/json
 "pagenum":"1",<br/>
 "fromdate":null,<br/>
 "todate":"2-Feb-2015 2:13",<br/>
+"status":"Pending"<br/>
 }<br/>
    
 
