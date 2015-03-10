@@ -95,7 +95,7 @@ AppviralityAPI.init(getApplicationContext());
 
 NOTE: For better user experience, please call this method in very first page i.e. before showing your app initial screen. This will not effect your app launch time since the initialization process takes place in background.
 
-2) <b>Identify User:</b>
+## 2) <b>Identify User:</b>
 
 Set user identity to recognize the user same as your back end system. It is required to personalize the referral messages and welcome screen, which will be shown to new users upon app installation. (Friends shall be able to see the referrer's name and profile picture, which increases conversions). We will also pass these user details through web-hooks to notify you on successful referral or conversion(install,signup or transaction..etc.)
 
