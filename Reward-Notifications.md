@@ -2,23 +2,9 @@
 
 Campaign Rewards can be configured in the AppVirality Dashboard to be reported as either a client-side or server-side callbacks. If configured for client-side callbacks, code similar to the following can be added in your Application.
 
-<h5>Option 1 - client-side callbacks(In App Notification)</h5>
+## Get Referrer Reward Balance and Redeem:
 
-This is typically done by extending Android’s Application class.Please extend the <b>Application</b> class in your App.
-
-<b>Example:</b>
-
-<pre><code>
-public class MyApplication extends Application {
-    @Override
-    public void onCreate() {
-        super.onCreate();
-    //Add Referrer/Friend Rewards Notifications logic here
-</code></pre>
-
-<b>NOTE:</b> Make sure to add the fully qualified name of the Application sub-class to the <b>android:name</b> attribute in the applications manifest.
-
- 1) <b>Get Referrer Reward Balance and Redeem:</b> Use "checkReferrerReward" to get the Referrer Reward balance. if the referrer reward balance is eligible for redemption then distribute the reward and call redeem method to reduce the referrer balance.(i.e if the referrer reward balance is equal to "Redemption Cap" limit.)
+ Use "checkReferrerReward" to get the Referrer Reward balance. if the referrer reward balance is eligible for redemption then distribute the reward and call redeem method to reduce the referrer balance.(i.e if the referrer reward balance is equal to "Redemption Cap" limit.)
 
 You need to do this in case if you are rewarding users with other than coupons i.e In-store credits or other. Coupons distribution will be handled by AppVirality and other than coupons you have to handle the reward distrution and call the Redeem to reduce the referrer balance.
 
@@ -62,7 +48,61 @@ You need to do this in case if you are rewarding users with other than coupons i
 			}
 		});
 </code></pre>
+
+<h5>Option 1 - client-side callbacks(In App Notification)</h5>
+
+This is typically done by extending Android’s Application class.Please extend the <b>Application</b> class in your App.
+
+<b>Example:</b>
+
+<pre><code>
+public class MyApplication extends Application {
+    @Override
+    public void onCreate() {
+        super.onCreate();
+    //Add Referrer/Friend Rewards Notifications logic here
+</code></pre>
+
+<b>NOTE:</b> Make sure to add the fully qualified name of the Application sub-class to the <b>android:name</b> attribute in the applications manifest.
+
+
   
+
+#### 2) <b>Check for Friend Reward :</b> 
+
+Add the following code block in your Application class <code>onCreate()</code> method to get notified when a friend converts (Conversion could be Install / Signup / Purchase etc according to reward rules configured in your campaign).
+<pre><code>
+        
+        AppviralityAPI.checkFriendReward(getApplicationContext(), new AppviralityAPI.FriendRewardListner() {			
+			@Override
+			public void onFriendReward(JSONObject postdata) {
+                               //Accept Friend Reward
+				AppviralityAPI.acceptReward(postdata);
+				Log.d("", "user checkFriendReward result : " + postdata);				
+			}
+		});
+</code></pre>
+
+#####<b>Sample Payload:</b>
+<pre><code>
+{"participantid":"76608","rewardid":"3238","emailid":"user@email.com","name":null,"storeuserid":null,"reward_type":"Coupon","rewarded_date":"10-Jan-2015","amount":"50","reward_unit":"Rs","reward_description":null,"couponcode":"XRVC45T","expires":"14-May-2015"}
+</code></pre>
+
+#### 3) <b>Conversion Success Notification :</b>
+
+ Add the following code block in your Application class <code>onCreate()</code> method to get notified on reward conversion event success.
+
+<pre><code>
+        
+        AppviralityAPI.onSuccessfullConversion(getApplicationContext(), new ConversionEventListner() {			
+			@Override
+			public void onConversionEventSuccess(JSONObject postdata) {
+				Log.d("", "user SaveConversionEvent result : " + postdata);				
+			}
+		});
+
+</code></pre>
+
 #####<b>RewardDetails JSON Object Parameters:</b>
 
 * <b>success</b> —  This will be true, If there is a reward
@@ -113,40 +153,6 @@ You need to do this in case if you are rewarding users with other than coupons i
 
 <b>Other</b> — used when a campaign has a non-monetary reward like “Free T-shirt” or “One Month Free”. This should be handled on the merchant’s side. More information on the reward is specified in reward_description.
 
-#### 2) <b>Check for Friend Reward :</b> 
-
-Add the following code block in your Application class <code>onCreate()</code> method to get notified when a friend converts (Conversion could be Install / Signup / Purchase etc according to reward rules configured in your campaign).
-<pre><code>
-        
-        AppviralityAPI.checkFriendReward(getApplicationContext(), new AppviralityAPI.FriendRewardListner() {			
-			@Override
-			public void onFriendReward(JSONObject postdata) {
-                               //Accept Friend Reward
-				AppviralityAPI.acceptReward(postdata);
-				Log.d("", "user checkFriendReward result : " + postdata);				
-			}
-		});
-</code></pre>
-
-#####<b>Sample Payload:</b>
-<pre><code>
-{"participantid":"76608","rewardid":"3238","emailid":"user@email.com","name":null,"storeuserid":null,"reward_type":"Coupon","rewarded_date":"10-Jan-2015","amount":"50","reward_unit":"Rs","reward_description":null,"couponcode":"XRVC45T","expires":"14-May-2015"}
-</code></pre>
-
-#### 3) <b>Conversion Success Notification :</b>
-
- Add the following code block in your Application class <code>onCreate()</code> method to get notified on reward conversion event success.
-
-<pre><code>
-        
-        AppviralityAPI.onSuccessfullConversion(getApplicationContext(), new ConversionEventListner() {			
-			@Override
-			public void onConversionEventSuccess(JSONObject postdata) {
-				Log.d("", "user SaveConversionEvent result : " + postdata);				
-			}
-		});
-
-</code></pre>
 
 #####<b>Sample Payload:</b>
 
