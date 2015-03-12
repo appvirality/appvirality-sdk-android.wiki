@@ -383,6 +383,7 @@ Content-Type application/json
 * <b>rewards</b> — Rewards List
  * <b>rewardid</b> — Reward Detail ID.
  * <b>reward_type</b> — Reward type can be <b>Coupon/InstoreCredits/Other</b>.
+ * <b>status</b> — Status can be <b>Distribute/Reject</b>.
 
 #####<b>Sample Input:</b>
 
@@ -393,6 +394,7 @@ Content-Type application/json
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"rewardid":"797",<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"reward_type":"Coupon"<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"status":"Distribute"<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br/>
 ]<br/>
 }<br/>
