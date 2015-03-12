@@ -82,8 +82,8 @@ Add the following code block in your Application class <code>onCreate()</code> m
 					acceptedList.put("rewardid", friendRewardListner.getString("rewardid"));
 					acceptedList.put("reward_type", friendRewardListner.getString("reward_type"));					
 					// add this call after accepting the reward to confirm.
-					AppviralityAPI.acceptReward(new JSONObject().put("rewards", new JSONArray().put(acceptedList)));
-					Log.d("", "user checkFriendReward result : " + friendRewardListner);
+					//AppviralityAPI.acceptReward(new JSONObject().put("rewards", new JSONArray().put(acceptedList)));
+					Log.d("", "check FriendReward result : " + friendRewardListner);
 				}
 				catch(Exception e) {
 					e.printStackTrace();
