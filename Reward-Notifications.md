@@ -2,7 +2,7 @@
 
 Campaign Rewards can be configured in the AppVirality Dashboard to be reported as either a client-side or server-side callbacks. If configured for client-side callbacks, code similar to the following can be added in your Application.
 
-## Get Referrer Reward Balance and Redeem:
+#### Get Referrer Reward Balance and Redeem:
 
  Use "checkReferrerReward" to get the Referrer Reward balance. if the referrer reward balance is eligible for redemption then distribute the reward and call redeem method to reduce the referrer balance.(i.e if the referrer reward balance is equal to "Redemption Cap" limit.)
 
