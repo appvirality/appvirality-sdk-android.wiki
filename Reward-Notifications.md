@@ -73,12 +73,21 @@ public class MyApplication extends Application {
 Add the following code block in your Application class <code>onCreate()</code> method to get notified when a friend converts (Conversion could be Install / Signup / Purchase etc according to reward rules configured in your campaign).
 <pre><code>
         
-        AppviralityAPI.checkFriendReward(getApplicationContext(), new AppviralityAPI.FriendRewardListner() {			
+       //Check for FriendReward, Listner will get called if there is any Friend Reward.
+		AppviralityAPI.checkFriendReward(getApplicationContext(), new AppviralityAPI.FriendRewardListner() {			
 			@Override
-			public void onFriendReward(JSONObject postdata) {
-                               //Accept Friend Reward
-				AppviralityAPI.acceptReward(postdata);
-				Log.d("", "user checkFriendReward result : " + postdata);				
+			public void onFriendReward(JSONObject friendRewardListner) {
+				try {
+					JSONObject acceptedList = new JSONObject();
+					acceptedList.put("rewardid", friendRewardListner.getString("rewardid"));
+					acceptedList.put("reward_type", friendRewardListner.getString("reward_type"));					
+					// add this call after accepting the reward to confirm.
+					AppviralityAPI.acceptReward(new JSONObject().put("rewards", new JSONArray().put(acceptedList)));
+					Log.d("", "user checkFriendReward result : " + friendRewardListner);
+				}
+				catch(Exception e) {
+					e.printStackTrace();
+				}					
 			}
 		});
 </code></pre>
