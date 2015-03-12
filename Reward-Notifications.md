@@ -121,7 +121,7 @@ Here is the example Rewards object format that you have to send in the method <b
 
 <b>Other</b> — used when a campaign has a non-monetary reward like “Free T-shirt” or “One Month Free”. This should be handled on the merchant’s side. More information on the reward is specified in reward_description.
 
- 2) <b>Check for Friend Reward :</b> Add the following code block in your Application class <code>onCreate()</code> method to get notified when a friend converts (Conversion could be Install / Signup / Purchase etc according to reward rules configured in your campaign).
+### 2) <b>Check for Friend Reward :</b> Add the following code block in your Application class <code>onCreate()</code> method to get notified when a friend converts (Conversion could be Install / Signup / Purchase etc according to reward rules configured in your campaign).
 <pre><code>
         
         AppviralityAPI.checkFriendReward(getApplicationContext(), new AppviralityAPI.FriendRewardListner() {			
@@ -139,7 +139,7 @@ Here is the example Rewards object format that you have to send in the method <b
 {"participantid":"76608","rewardid":"3238","emailid":"user@email.com","name":null,"storeuserid":null,"reward_type":"Coupon","rewarded_date":"10-Jan-2015","amount":"50","reward_unit":"Rs","reward_description":null,"couponcode":"XRVC45T","expires":"14-May-2015"}
 </code></pre>
 
- 3) <b>Conversion Success Notification :</b> Add the following code block in your Application class <code>onCreate()</code> method to get notified on reward conversion event success.
+### 3) <b>Conversion Success Notification :</b> Add the following code block in your Application class <code>onCreate()</code> method to get notified on reward conversion event success.
 
 <pre><code>
         
