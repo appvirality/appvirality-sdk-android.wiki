@@ -120,7 +120,7 @@ AppviralityAPI.UserDetails.setInstance(getApplicationContext())
 
 <H4>STEP 7 - [Optional] Personalized Welcome Screen</H4>
 
-Personalized welcome screen will be shown to new users (Friend / receiver). You can have a welcome message that includes referrer photograph, reward amount and claim options (such as SignUp or Email Gating etc). By default AppVirality generates a compelling welcome message, based on your campaign configuration settings on Dashboard. You can change this default welcome message any time in your AppVirality dashboard(i.e Left side menu --> Landing Pages-->textbox under the label "Welcome Intent Configuration Message").
+Personalized welcome screen will be shown to new users (Friend / receiver). You can have a welcome message that includes referrer photograph, reward amount and claim options (such as SignUp or Email Gating etc). By default AppVirality generates a compelling welcome message, based on your campaign configuration settings on Dashboard. You can change this default welcome message any time in your AppVirality dashboard(i.e Left side menu > Landing Pages > textbox under the label "Welcome Intent Configuration Message").
 
 <pre><code>
 AppviralityUI.showWelcomeScreen(MyActivity.this);
@@ -161,14 +161,14 @@ if(campaignDetails != null) {
 // Now campaign details are ready, pass details to the handler
 CampaignHandler.setCampaignDetails(campaignDetails);
 
-// Launch the Growth Hack
+// Launch the Growth Hack directly or you can launch on btnInviteFriend click event
 CampaignHandler.showGrowthHack(Home.this, CampaignHandler.getCampiagnDetails());
 }
 }
 });
 </code></pre>
 
-Tip: Let users know about referral program by showing mini notification or some banner to see great results.
+Tip: Let the App users know about referral program by showing mini notification or some banner to achieve great results.
 
 <b>Example:</b>
 
@@ -204,20 +204,41 @@ Now , Little clean up. Call <b>AppviralityAPI.onStop()</b> in your Activity <b>o
 
 You will receive call backs on successful conversion(i.e. on successful referral). please follow the integration steps given below to receive the Client-Side(In App) or Server-Side(Webhook) call backs.
 
-This is required if you want to reward the users with in-store credits or Custom Reward.(AppVirality will only handle the coupon distribution if you want to reward the users with coupons. other than coupons, you need to handle the reward distribution).
+This is required if you want to reward the users with in-store credits or Custom Reward.(AppVirality will only handle the coupon distribution and other than coupons, you need to handle the reward distribution).
 
 [Referrer/Friend Rewards and Conversion Notifications](https://github.com/appvirality/appvirality-sdk-android/wiki/Reward-Notifications)
 
 
 <H4>STEP 10 - Register Events</H4>
 
-Registering Events are very important to reward your participants (Referrer/Friend) in case a successful event. Also to calculate the LTV of a particular participant (Referrer/Friend), Tip: Identify top influencer's and make most of their network.
+Registering Events are very important to reward your participants (Referrer/Friend) in case of a successful event. Also to calculate the LTV of participant (Referrer/Friend), Tip: Identify top influencer's and make most of their network.
 
 <H5>Signup Event: </H5>
 Please add the following code block after successful Signup i.e. in your Singup button click event
 
 <pre><code>
 AppviralityAPI.saveConversionEvent("Signup", null, null);
+</code></pre>
+
+(or)
+
+If you want to show reward toast message on signup, you can send the signup conversion event as following:
+
+<pre><code>
+AppviralityAPI.claimRewardOnSignUp(getApplicationContext(), new AppviralityAPI.RewardClaimed() {    
+		     @Override
+		     public void OnResponse(boolean isRewarded, String message) {
+		    	  if(isRewarded)
+		    	  {
+		    		  Toast.makeText(getApplicationContext(), message , Toast.LENGTH_LONG).show();
+		    	  }
+		    	  else
+		    	  {
+		    		  Toast.makeText(getApplicationContext(), "Only for new users, don't come again.." , Toast.LENGTH_LONG).show();
+		    	  }
+
+		     }
+		    });
 </code></pre>
 
 <H5>Transaction Event: </H5>
