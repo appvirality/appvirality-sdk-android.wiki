@@ -230,11 +230,11 @@ AppviralityAPI.claimRewardOnSignUp(getApplicationContext(), new AppviralityAPI.R
 		     public void OnResponse(boolean isRewarded, String message) {
 		    	  if(isRewarded)
 		    	  {
-		    		  Toast.makeText(getApplicationContext(), message , Toast.LENGTH_LONG).show();
+		    		  Toast.makeText(getApplicationContext(), "You will receive the reward shortly, please check your email.", Toast.LENGTH_LONG).show();
 		    	  }
 		    	  else
 		    	  {
-		    		  Toast.makeText(getApplicationContext(), "Only for new users, don't come again.." , Toast.LENGTH_LONG).show();
+		    		  Toast.makeText(getApplicationContext(), "Sorry..! Reward is only for new users, But you can earn by referring your friends." , Toast.LENGTH_LONG).show();
 		    	  }
 
 		     }
@@ -247,6 +247,8 @@ Please add the following code block after successful transaction
 <pre><code>
 AppviralityAPI.saveConversionEvent("Transaction", String transactionValue, String transactionUnit, JSONObject extraInfo);
 </code></pre>
+
+NOTE: "extraInfo" is useful if you want to save OrderID or any other order related information.
 
 <b>Example: </b>
 <pre><code>
