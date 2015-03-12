@@ -68,7 +68,7 @@ public class MyApplication extends Application {
 
   
 
-#### 2) <b>Check for Friend Reward :</b> 
+#### 1) <b>Check for Friend Reward :</b> 
 
 Add the following code block in your Application class <code>onCreate()</code> method to get notified when a friend converts (Conversion could be Install / Signup / Purchase etc according to reward rules configured in your campaign).
 <pre><code>
@@ -88,7 +88,7 @@ Add the following code block in your Application class <code>onCreate()</code> m
 {"participantid":"76608","rewardid":"3238","emailid":"user@email.com","name":null,"storeuserid":null,"reward_type":"Coupon","rewarded_date":"10-Jan-2015","amount":"50","reward_unit":"Rs","reward_description":null,"couponcode":"XRVC45T","expires":"14-May-2015"}
 </code></pre>
 
-#### 3) <b>Conversion Success Notification :</b>
+#### 2) <b>Conversion Success Notification :</b>
 
  Add the following code block in your Application class <code>onCreate()</code> method to get notified on reward conversion event success.
 
