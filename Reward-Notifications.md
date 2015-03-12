@@ -18,7 +18,9 @@ public class MyApplication extends Application {
 
 <b>NOTE:</b> Make sure to add the fully qualified name of the Application sub-class to the <b>android:name</b> attribute in the applications manifest.
 
- 1) <b>Check for Referrer Reward :</b> Add the following code block in your Application class <b>onCreate()</b> method to get notified as on when a Referrer is eligible for reward disbursement(i.e if the referrer reward balance is equal to "Redemption Cap" limit.)
+ 1) <b>Get Referrer Reward Balance and Redeem:</b> Use "checkReferrerReward" to get the Referrer Reward balance. if the referrer reward balance is eligible for redemption then distribute the reward and call redeem method to reduce the referrer balance.(i.e if the referrer reward balance is equal to "Redemption Cap" limit.)
+
+You need to do this in case if you are rewarding users with other than coupons i.e In-store credits or other. Coupons distribution will be handled by AppVirality and other than coupons you have to handle the reward distrution and call the Redeem to reduce the referrer balance.
 
 <b>Redemption Cap</b> - Minimum balance that Referrer should have to redeem his Credits.
 <pre><code>
@@ -61,15 +63,6 @@ public class MyApplication extends Application {
 		});
 </code></pre>
   
-If the referrer rewards are available, you will receive the RewardDetails JSON Object with Array of Rewards. Based on the Reward type, merchant have to reward the referrer and let the AppVirality know that you have rewarded the referrer successfully by calling <code>AppviralityAPI.acceptReward</code> method by sending the list of Rewards JSON object.
-
-NOTE: AppVirality will handle the reward distribution if the "reward_type" is "Coupon". Other than Coupon type, merchant has to reward the user.
-
-Here is the example Rewards object format that you have to send in the method <b>acceptReward</b> : 
-<pre><code>
- {"rewards":[{"rewardid":"3239","reward_type":"Coupon"},{"rewardid":"3239","reward_type":"Coupon"}]}
-</code></pre>
-
 #####<b>RewardDetails JSON Object Parameters:</b>
 
 * <b>success</b> —  This will be true, If there is a reward
