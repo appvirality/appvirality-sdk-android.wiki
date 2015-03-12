@@ -22,7 +22,7 @@ public class MyApplication extends Application {
 
 <b>Redemption Cap</b> - Minimum balance that Referrer should have to redeem his Credits.
 <pre><code>
-//Check for Referrer Reward, listner gets called only if the Referrer reward balance is greater than Redemption cap
+//Check for Referrer Reward
 		AppviralityAPI.checkReferrerReward(getApplicationContext(), new AppviralityAPI.ReferrerRewardListner() {			
 			@Override
 			public void onReferrerReward(JSONObject referrerReward) {
@@ -52,14 +52,13 @@ public class MyApplication extends Application {
 							Log.d("AppviralityAPI", "reedemption status " + isSuccess);
 						}
 					});
-					Log.d("AppviralityAPI", "user checkReferrerReward result : " + referrerReward);
+					Log.d("AppviralityAPI", "ReferrerReward result : " + referrerReward);
 				}
 				catch(Exception e) {
 					e.printStackTrace();
 				}			
 			}
 		});
-
 </code></pre>
   
 If the referrer rewards are available, you will receive the RewardDetails JSON Object with Array of Rewards. Based on the Reward type, merchant have to reward the referrer and let the AppVirality know that you have rewarded the referrer successfully by calling <code>AppviralityAPI.acceptReward</code> method by sending the list of Rewards JSON object.
