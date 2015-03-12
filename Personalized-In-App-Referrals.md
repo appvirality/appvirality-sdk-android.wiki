@@ -142,11 +142,11 @@ Add the following line in your custom button click to launch the GrowthHack.
 AppviralityUI.showGrowthHack(MainActivity.this, AppviralityUI.GH.Word_of_Mouth);
 </code></pre>
 
-NOTE: This method will check for growth hack campaigns and launches the selected growth hack.
+NOTE: This method will check for growth hack campaigns and launches the selected growth hack by showing the loading spinner.
 
 [OR]
 
-You can use the following method if you want to show some label or message bar, only if there is any campaign available for that user. Since we have user targetting , "CampaignReadyListner" will only be called if the user is eligible to see the campaign. This is mainly useful when you want to have some control over the "Invite" or "Share" button visibility.
+You can use the following method if you want to show some label or message bar, only if there is any campaign available for the user."CampaignReadyListner" will get irrespective of campaign availability but if campaign is not available the "onCampaignReady" shall receive "null". This is mainly useful when you want to have some control over the "Invite" or "Share" button visibility.
 
 <pre><code>
 AppviralityAPI.setCampaignHandler(this, AppviralityAPI.GH.Word_of_Mouth,
@@ -168,7 +168,7 @@ CampaignHandler.showGrowthHack(Home.this, CampaignHandler.getCampiagnDetails());
 });
 </code></pre>
 
-Tip: Showing labels with good message will improve the conversion rather than adding "Refer" button in menu.
+Tip: Let users know about referral program by showing mini notification or some banner to see great results.
 
 <b>Example:</b>
 
@@ -176,7 +176,7 @@ Tip: Showing labels with good message will improve the conversion rather than ad
 
 <h5>Option 2 - Mini notification</h5>
 
-You can launch the GrowthHack from Mini notification. Just add the following line in the activity in which you want to show the mini notification. You can configure the Mini notification style and message on your AppVirality Dashboard itself. You don't need to update your app every time you make modifications.
+You can launch the GrowthHack from Mini notification. Just add the following line in the activity in which you want to show the mini notification. You can configure the Mini notification style and message from your AppVirality Dashboard. You can control the visibility of this mini notification from dashboard.(i.e. By setting launch conditions like after how many app launches you want to show the notification or after how many days of first install you want to show the notification).
 
 <pre><code>
 AppviralityUI.showLaunchBar(this, AppviralityUI.GH.Word_of_Mouth);
