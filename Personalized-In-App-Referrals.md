@@ -28,9 +28,6 @@ NOTE: Please Continue integration steps from [STEP 4](https://github.com/appvira
 
 # Using Eclipse
 
-Integrating AppVirality with your App
--------------------------------------
-
 <H4>STEP 1 - Getting Started:</H4>
 
 1) Download the latest AppVirality SDK from http://www.appvirality.com and unzip the archive into your workspace.<br/>
