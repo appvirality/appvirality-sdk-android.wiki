@@ -10,6 +10,18 @@ AppVirality Android SDK supports from Android (API level 8) and higher.
 
 Through out the document, invitation sender will be called as "Referrer" and Receiver will be called as "Friend".
 
+## Using Gradle
+
+This applies for Gradle based projects. Add the following dependency to your <b>build.gradle</b> file: 
+
+<pre><code>
+dependencies {
+
+    compile 'com.appvirality:AppviralityUI:1.+'
+
+}
+</code></pre>
+
 Integrating AppVirality with your App
 -------------------------------------
 
