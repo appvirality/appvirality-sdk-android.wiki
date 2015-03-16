@@ -22,6 +22,10 @@ dependencies {
 }
 </code></pre>
 
+AppVirality SDK(AppviralityUI) source can be downloaded from https://github.com/appvirality/AppVirality-Android-SDK , this includes test App(AppviralityUI-TestApp).
+
+NOTE: Please Continue integration steps from [STEP 4](https://github.com/appvirality/appvirality-sdk-android/wiki/Personalized-In-App-Referrals#step-4---set-up-your-appvirality-keys)
+
 # Using Eclipse
 
 Integrating AppVirality with your App
