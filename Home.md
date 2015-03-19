@@ -4,7 +4,7 @@ Welcome to the Appvirality Android SDK wiki!
 2. [Facebook Integration with Appvirality](https://github.com/appvirality/appvirality-sdk-android/wiki/Facebook-Integration-with-Appvirality)
 3. [Proguard Configuration](https://github.com/appvirality/appvirality-sdk-android/wiki/Proguard-Configuration)
 4. [AppVirality API for referral Growth Hack](https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API)
-5. [Testing Referral Program](https://github.com/appvirality/appvirality-sdk-android/wiki/Testing-Your-Referral-Programs)
+5. [How to Add Test Devices & Test Referral Program](https://github.com/appvirality/appvirality-sdk-android/wiki/Testing-Your-Referral-Programs)
 6. [Optional] [Custom UI & Growth Hacks on Custom Events](https://github.com/appvirality/appvirality-sdk-android/wiki/Custom-UI-&-Growth-Hacks-on-Custom-Events)
 7. [Optional] [Exclude Premium Users](https://github.com/appvirality/appvirality-sdk-android/wiki/Exclude-Premium-Users)
 8. [Optional] [Custom Fonts](https://github.com/appvirality/appvirality-sdk-android/wiki/Using-Custom-Fonts)
