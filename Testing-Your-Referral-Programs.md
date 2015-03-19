@@ -28,7 +28,7 @@ NOTE for Developers:  Once you’re done with testing, In release build, don't f
 	
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/Add Test Device_with_border.jpg?raw=true "AppVirality Dashboard Test Device Section")
 
-6. Open the App in ‘Device-A’, and Shake it 3 times to start the SDK in debug mode.
+6) Open the App in ‘Device-A’, and Shake it 3 times to start the SDK in debug mode.
 
 Once debug mode starts, you will see a toast message saying "Your 
 device started in debug mode".
@@ -40,7 +40,7 @@ On dashboard “Test Devices” section, after completion of listening mode
 avoid confusion, don’t forget to name your device. In this case am naming 
 it as “Referrer - Device (A)”.
 
-7. Repeat step 5 with ‘Device-B’. Now you can see both the devices listed on dashboard.
+7) Repeat step 5 with ‘Device-B’. Now you can see both the devices listed on dashboard.
 
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/both the devices_with_border.png.jpg?raw=true "AppVirality Dashboard Test Devices Section")
 	
@@ -53,24 +53,24 @@ mode.
 
 ### Let’s Start Real Testing
 
-8. Once you’ve test devices ready, uninstall your APP from Device-B (i.e Friend, as you’ve to “Reset” the device and re-install after clicking on referrers referral link).
-9. Go to AppVirality dashboard → Test Devices, and Reset the Device-B (i.e click “Reset” button against Device-B).
-10. Go to AppVirality dashboard → Campaigns → Create Campaign to set your reward rules.
-11. Open your APP on Device-A (i.e Referrer), launch referral program and invite Device-B (i.e Friend) via email/social media channels.
-12. Click on invitation link from Device-B and install your APP (Not from playstore, it should be from your email. refer step 3).
-13. Once installed, launch the APP. You should be able to see welcome screen (If you’ve it configured while integrating with AppVirality SDK).
+8) Once you’ve test devices ready, uninstall your APP from Device-B (i.e Friend, as you’ve to “Reset” the device and re-install after clicking on referrers referral link).
+9) Go to AppVirality dashboard → Test Devices, and Reset the Device-B (i.e click “Reset” button against Device-B).
+10) Go to AppVirality dashboard → Campaigns → Create Campaign to set your reward rules.
+11) Open your APP on Device-A (i.e Referrer), launch referral program and invite Device-B (i.e Friend) via email/social media channels.
+12) Click on invitation link from Device-B and install your APP (Not from playstore, it should be from your email. refer step 3).
+13) Once installed, launch the APP. You should be able to see welcome screen (If you’ve it configured while integrating with AppVirality SDK).
 	
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/Welcome Screen_with_border.jpg?raw=true "Welcome screen on friend mobile")
 
-14. Login to your AppVirality dashboard → Analytics section to view metrics like Invites, Clicks, Installs, and Revenues (In case of transaction based reward rules).
+14) Login to your AppVirality dashboard → Analytics section to view metrics like Invites, Clicks, Installs, and Revenues (In case of transaction based reward rules).
 
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/Analytics_with_border.jpg?raw=true "AppVirality Dashboard Analytics Section")
 
-15. Go to “Influencers” tab to view all the users participating in the referral program and individual analytics of each user.
+15) Go to “Influencers” tab to view all the users participating in the referral program and individual analytics of each user.
 
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/Influencers_with_border.png.jpg?raw=true "AppVirality Dashboard Analytics Influencers tab")
 
-16. Go to “Referrer Rewards” and “Friend Rewards” tabs to view history of Referrers/Friends in particular.
+16) Go to “Referrer Rewards” and “Friend Rewards” tabs to view history of Referrers/Friends in particular.
 
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/Referrer and Friend_with_border.jpg?raw=true "AppVirality Dashboard Analytics Referrer Rewards tab")
 
