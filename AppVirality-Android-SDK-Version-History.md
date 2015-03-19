@@ -1,11 +1,11 @@
-#### Current Version : 1.1.5
+#### Current Version - 1.1.5
 
 ###### Major Changes:
 
 - Added Test Mode for referral program testing
 - Added Terms & Conditions in Growth Hack page
 
-#### Version : 1.1.4
+#### Version - 1.1.4
 
 ###### Major Changes:
 
