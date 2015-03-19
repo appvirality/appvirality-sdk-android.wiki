@@ -1,17 +1,17 @@
 ## Pre-requisites
 
-1. In STEP 4 of github, along with "appvirality.appkey", do add "**appvirality.debug = true**"
+1) In STEP 4 of github, along with "appvirality.appkey", do add "**appvirality.debug = true**"
 
-[Image]
+![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/debug-true_with_border.jpg?raw=true "Code sample")
 
-2. Two devices (Device-A and Device-B) with your APP / APK installed (with AppVirality SDK integrated)
+2) Two devices (Device-A and Device-B) with your APP / APK installed (with AppVirality SDK integrated)
 
 Going forward, Device-A acts as Referrer and Device-B acts as Friend. 
 
 Referrer = Device-A
 Friend = Device-B
 
-3. Have your APP / APK ready on both the devices (Tip - Send it via Gmail to both the devices, as you’ve to install and uninstall frequently during the testing cycle)
+3) Have your APP / APK ready on both the devices (Tip - Send it via Gmail to both the devices, as you’ve to install and uninstall frequently during the testing cycle)
 
 NOTE for Developers:  Once you’re done with testing, In release build, don't forget to remove "appvirality.debug = true" from appvirality.properties file in "assets" folder.
 
@@ -20,19 +20,20 @@ NOTE for Developers:  Once you’re done with testing, In release build, don't f
 
 ### Listing Test Devices
 
-4. Go to AppVirality dashboard → Test Devices
+4) Go to AppVirality dashboard → Test Devices
 
-	[Image]
-5. Click on “Add Test Device” button to start the listening mode
+![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/Test Devices_with_border.jpg?raw=true "AppVirality Dashboard left sidebar")
+
+5) Click on “Add Test Device” button to start the listening mode
 	
-[Image]
+![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/Add Test Device_with_border.jpg?raw=true "AppVirality Dashboard Test Device Section")
 
 6. Open the App in ‘Device-A’, and Shake it 3 times to start the SDK in debug mode.
 
 Once debug mode starts, you will see a toast message saying "Your 
 device started in debug mode".
 
-[Image]
+![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/Device bebug mode starts_with_border.jpg?raw=true "toast message confirming device debug mode")
 
 On dashboard “Test Devices” section, after completion of listening mode 
 (i.e 30 seconds), you can see your test device listed with its Android ID. To
@@ -41,7 +42,7 @@ it as “Referrer - Device (A)”.
 
 7. Repeat step 5 with ‘Device-B’. Now you can see both the devices listed on dashboard.
 
-[Image]
+![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/both the devices_with_border.png.jpg?raw=true "AppVirality Dashboard Test Devices Section")
 	
 This completes registration of your test devices, you can
 “Reset” them at any point from AppVirality dashboard itself to use them as
@@ -57,18 +58,21 @@ mode.
 10. Go to AppVirality dashboard → Campaigns → Create Campaign to set your reward rules.
 11. Open your APP on Device-A (i.e Referrer), launch referral program and invite Device-B (i.e Friend) via email/social media channels.
 12. Click on invitation link from Device-B and install your APP (Not from playstore, it should be from your email. refer step 3).
-13. Once installed, launch the APP. You should be able to see welcome screen (If you’ve it configured while integrating with AppVirality SDK).	
+13. Once installed, launch the APP. You should be able to see welcome screen (If you’ve it configured while integrating with AppVirality SDK).
+	
+![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/Welcome Screen_with_border.jpg?raw=true "Welcome screen on friend mobile")
+
 14. Login to your AppVirality dashboard → Analytics section to view metrics like Invites, Clicks, Installs, and Revenues (In case of transaction based reward rules).
 
-[Image]
+![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/Analytics_with_border.jpg?raw=true "AppVirality Dashboard Analytics Section")
 
 15. Go to “Influencers” tab to view all the users participating in the referral program and individual analytics of each user.
 
-[Image]
+![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/Influencers_with_border.png.jpg?raw=true "AppVirality Dashboard Analytics Influencers tab")
 
 16. Go to “Referrer Rewards” and “Friend Rewards” tabs to view history of Referrers/Friends in particular.
 
-[Image]
+![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/Referrer and Friend_with_border.jpg?raw=true "AppVirality Dashboard Analytics Referrer Rewards tab")
 
 This completes one basic cycle of testing. You might want to repeat the tests with different reward rules or conditions like “Max Reward Cap”, “Review Period”, “User Targeting”, etc.
 
