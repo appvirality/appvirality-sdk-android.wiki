@@ -63,7 +63,7 @@ mode.
 
 11) Open your APP on Device-A (i.e Referrer), launch referral program and invite Device-B (i.e Friend) via email/social media channels.
 
-12) Click on invitation link from Device-B and install your APP (Not from playstore, it should be from your email. refer step 3).
+12) Click on invitation link from Device-B and install your APK directly (Not from playstore, refer step 3).
 
 13) Once installed, launch the APP. You should be able to see welcome screen (If you’ve it configured while integrating with AppVirality SDK).
 	
