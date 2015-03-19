@@ -1,0 +1,75 @@
+## ### Pre-requisites
+
+1. In STEP 4 of github, along with "appvirality.appkey", do add "**appvirality.debug = true**"
+
+[Image]
+
+2. Two devices (Device-A and Device-B) with your APP / APK installed (with AppVirality SDK integrated)
+
+Going forward, Device-A acts as Referrer and Device-B acts as Friend. 
+
+Referrer = Device-A
+Friend = Device-B
+
+3. Have your APP / APK ready on both the devices (Tip - Send it via Gmail to both the devices, as you’ve to install and uninstall frequently during the testing cycle)
+
+NOTE for Developers:  Once you’re done with testing, In release build, don't forget to remove "appvirality.debug = true" from appvirality.properties file in "assets" folder.
+
+
+## ### Step by Step Guide
+
+### Listing Test Devices
+
+4. Go to AppVirality dashboard → Test Devices
+
+	[Image]
+5. Click on “Add Test Device” button to start the listening mode
+	
+[Image]
+
+6. Open the App in ‘Device-A’, and Shake it 3 times to start the SDK in debug mode.
+
+Once debug mode starts, you will see a toast message saying "Your 
+device started in debug mode".
+
+[Image]
+
+On dashboard “Test Devices” section, after completion of listening mode 
+(i.e 30 seconds), you can see your test device listed with its Android ID. To
+avoid confusion, don’t forget to name your device. In this case am naming 
+it as “Referrer - Device (A)”.
+
+7. Repeat step 5 with ‘Device-B’. Now you can see both the devices listed on dashboard.
+
+[Image]
+	
+This completes registration of your test devices, you can
+“Reset” them at any point from AppVirality dashboard itself to use them as
+new devices i.e Device-C, Device-D, etc.
+
+Click “Delete Icon” against device to release a device completely from test 
+mode.
+
+### Let’s Start Real Testing
+
+8. Once you’ve test devices ready, uninstall your APP from Device-B (i.e Friend, as you’ve to “Reset” the device and re-install after clicking on referrers referral link).
+9. Go to AppVirality dashboard → Test Devices, and Reset the Device-B (i.e click “Reset” button against Device-B).
+10. Go to AppVirality dashboard → Campaigns → Create Campaign to set your reward rules.
+11. Open your APP on Device-A (i.e Referrer), launch referral program and invite Device-B (i.e Friend) via email/social media channels.
+12. Click on invitation link from Device-B and install your APP (Not from playstore, it should be from your email. refer step 3).
+13. Once installed, launch the APP. You should be able to see welcome screen (If you’ve it configured while integrating with AppVirality SDK).	
+14. Login to your AppVirality dashboard → Analytics section to view metrics like Invites, Clicks, Installs, and Revenues (In case of transaction based reward rules).
+
+[Image]
+
+15. Go to “Influencers” tab to view all the users participating in the referral program and individual analytics of each user.
+
+[Image]
+
+16. Go to “Referrer Rewards” and “Friend Rewards” tabs to view history of Referrers/Friends in particular.
+
+[Image]
+
+This completes one basic cycle of testing. You might want to repeat the tests with different reward rules or conditions like “Max Reward Cap”, “Review Period”, “User Targeting”, etc.
+
+If you’ve any queries, feel free to email me at **lax@appvirality.com**.
