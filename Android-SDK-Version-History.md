@@ -4,7 +4,7 @@
 
 - Fix Custom Growth Hack template on first launch.
 
-#### Current Version - 1.1.5
+#### Version - 1.1.5
 
 ###### Major Changes:
 
