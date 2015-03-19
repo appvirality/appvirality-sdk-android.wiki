@@ -1,3 +1,9 @@
+#### Current Version - 1.1.6
+
+###### Major Changes:
+
+- Fix Custom Growth Hack template on first launch.
+
 #### Current Version - 1.1.5
 
 ###### Major Changes:
