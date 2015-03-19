@@ -17,7 +17,7 @@ This applies for Gradle based projects. Add the following dependency to your <b>
 <pre><code>
 dependencies {
 
-    compile 'com.appvirality:AppviralityUI:1.+'
+    compile 'com.appvirality:AppviralityUI:1.1.5'
 
 }
 </code></pre>
