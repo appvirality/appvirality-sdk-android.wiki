@@ -56,10 +56,15 @@ mode.
 ### Let’s Start Real Testing
 
 8) Once you’ve test devices ready, uninstall your APP from Device-B (i.e Friend, as you’ve to “Reset” the device and re-install after clicking on referrers referral link).
+
 9) Go to AppVirality dashboard → Test Devices, and Reset the Device-B (i.e click “Reset” button against Device-B).
+
 10) Go to AppVirality dashboard → Campaigns → Create Campaign to set your reward rules.
+
 11) Open your APP on Device-A (i.e Referrer), launch referral program and invite Device-B (i.e Friend) via email/social media channels.
+
 12) Click on invitation link from Device-B and install your APP (Not from playstore, it should be from your email. refer step 3).
+
 13) Once installed, launch the APP. You should be able to see welcome screen (If you’ve it configured while integrating with AppVirality SDK).
 	
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/Welcome Screen_with_border.jpg?raw=true "Welcome screen on friend mobile")
