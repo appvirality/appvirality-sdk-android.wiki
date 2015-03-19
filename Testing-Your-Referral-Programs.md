@@ -1,19 +1,21 @@
 ## Pre-requisites
 
-1) In STEP 4 of github, along with "appvirality.appkey", do add "**appvirality.debug = true**"
+1) In [STEP 4](https://github.com/appvirality/appvirality-sdk-android/wiki/Personalized-In-App-Referrals#step-4---set-up-your-appvirality-keys) of github, along with "appvirality.appkey", do add "**appvirality.debug = true**"
 
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/debug-true_with_border.jpg?raw=true "Code sample")
 
 2) Two devices (Device-A and Device-B) with your APP / APK installed (with AppVirality SDK integrated)
 
-Going forward, Device-A acts as Referrer and Device-B acts as Friend. 
+Going forward, **Device-A** acts as Referrer and **Device-B** acts as Friend. 
 
-Referrer = Device-A
-Friend = Device-B
+> Referrer = Device-A
 
-3) Have your APP / APK ready on both the devices (Tip - Send it via Gmail to both the devices, as you’ve to install and uninstall frequently during the testing cycle)
+> Friend = Device-B
 
-NOTE for Developers:  Once you’re done with testing, In release build, don't forget to remove "appvirality.debug = true" from appvirality.properties file in "assets" folder.
+
+3) Have your APP / APK ready on both the devices (Tip - Send it via e-mail to both the devices, as you’ve to install and uninstall frequently during the testing cycle)
+
+**NOTE for Developers:**  Once you’re done with testing, In release build, don't forget to remove "appvirality.debug = true" from appvirality.properties file in "assets" folder.
 
 
 ## Step by Step Guide
@@ -40,7 +42,7 @@ On dashboard “Test Devices” section, after completion of listening mode
 avoid confusion, don’t forget to name your device. In this case am naming 
 it as “Referrer - Device (A)”.
 
-7) Repeat step 5 with ‘Device-B’. Now you can see both the devices listed on dashboard.
+7) Repeat step-6 with ‘Device-B’. Now you can see both the devices listed on dashboard.
 
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/both the devices_with_border.png.jpg?raw=true "AppVirality Dashboard Test Devices Section")
 	
