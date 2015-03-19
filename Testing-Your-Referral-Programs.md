@@ -1,4 +1,4 @@
-## ### Pre-requisites
+## Pre-requisites
 
 1. In STEP 4 of github, along with "appvirality.appkey", do add "**appvirality.debug = true**"
 
@@ -16,7 +16,7 @@ Friend = Device-B
 NOTE for Developers:  Once you’re done with testing, In release build, don't forget to remove "appvirality.debug = true" from appvirality.properties file in "assets" folder.
 
 
-## ### Step by Step Guide
+## Step by Step Guide
 
 ### Listing Test Devices
 
