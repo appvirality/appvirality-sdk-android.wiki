@@ -35,7 +35,7 @@ Going forward, **Device-A** acts as Referrer and **Device-B** acts as Friend.
 Once debug mode starts, you will see a toast message saying "Your 
 device started in debug mode".
 
-![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/Device bebug mode starts_with_border.jpg?raw=true "toast message confirming device debug mode")
+![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/Device bebug mode starts_with_border.png?raw=true "toast message confirming device debug mode")
 
 On dashboard “Test Devices” section, after completion of listening mode 
 (i.e 30 seconds), you can see your test device listed with its Android ID. To
