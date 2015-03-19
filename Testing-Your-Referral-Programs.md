@@ -48,7 +48,7 @@ it as “Referrer - Device (A)”.
 	
 This completes registration of your test devices, you can
 “Reset” them at any point from AppVirality dashboard itself to use them as
-new devices i.e Device-C, Device-D, etc.
+new devices i.e Friend-2, Friend-3, etc.
 
 Click “Delete Icon” against device to release a device completely from test 
 mode.
