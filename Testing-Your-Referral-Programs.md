@@ -13,9 +13,9 @@ Going forward, **Device-A** acts as Referrer and **Device-B** acts as Friend.
 > Friend = Device-B
 
 
-3) Have your APP / APK ready on both the devices (Tip - Send it via e-mail to both the devices, as you’ve to install and uninstall frequently during the testing cycle)
+3) Have your APP / APK ready on both the devices (Tip - Send it via an e-mail to both the devices, as you will have to install and uninstall frequently during the testing cycle)
 
-**NOTE for Developers:**  Once you’re done with testing, In release build, don't forget to remove "appvirality.debug = true" from appvirality.properties file in "assets" folder.
+**NOTE for Developers:**  Once you’re done with testing, in release build, don't forget to remove "appvirality.debug = true" from appvirality.properties file in "assets" folder.
 
 
 ## Step by Step Guide
@@ -32,40 +32,38 @@ Going forward, **Device-A** acts as Referrer and **Device-B** acts as Friend.
 
 6) Open the App in ‘Device-A’, and Shake it 3 times to start the SDK in debug mode.
 
-Once debug mode starts, you will see a toast message saying "Your 
+Once the debug mode starts, you will see a toast message saying "Your 
 device started in debug mode".
 
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/Device bebug mode starts_with_border.png?raw=true "toast message confirming device debug mode")
 
-On dashboard “Test Devices” section, after completion of listening mode 
-(i.e 30 seconds), you can see your test device listed with its Android ID. To
-avoid confusion, don’t forget to name your device. In this case am naming 
-it as “Referrer - Device (A)”.
+On dashboard “Test Devices” section, you can see your test device listed with its Android ID, after completion of listening mode (i.e 30 seconds). 
 
-7) Repeat step-6 with ‘Device-B’. Now you can see both the devices listed on dashboard.
+To avoid confusion, don’t forget to name your device. In this case we are naming it as “Referrer - Device (A)”.
+
+7) Repeat step-6 with ‘Device-B’. Now you can see both the devices listed on the dashboard.
 
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/both the devices_with_border.png.jpg?raw=true "AppVirality Dashboard Test Devices Section")
 	
-This completes registration of your test devices, you can
+This completes the registration process for your test devices. You can
 “Reset” them at any point from AppVirality dashboard itself to use them as
 new devices i.e Friend-2, Friend-3, etc.
 
-Click “Delete Icon” against device to release a device completely from test 
-mode.
+Click “Delete Icon” against device to completely release a device from test mode.
 
 ### Let’s Start Real Testing
 
-8) Once you’ve test devices ready, uninstall your APP from Device-B (i.e Friend, as you’ve to “Reset” the device and re-install after clicking on referrers referral link).
+8) Once you’ve test devices ready, uninstall your APP from Device-B (i.e. Friend, as you’ve to “Reset” the device and re-install after clicking on referrers referral link).
 
-9) Go to AppVirality dashboard → Test Devices, and Reset the Device-B (i.e click “Reset” button against Device-B).
+9) Go to AppVirality dashboard → Test Devices, and Reset the Device-B (i.e. click “Reset” button against Device-B).
 
 10) Go to AppVirality dashboard → Campaigns → Create Campaign to set your reward rules.
 
-11) Open your APP on Device-A (i.e Referrer), launch referral program and invite Device-B (i.e Friend) via email/social media channels.
+11) Open your APP on Device-A (i.e. Referrer), launch referral program and invite Device-B (i.e Friend) via email/social media channels.
 
 12) Click on invitation link from Device-B and install your APK directly (Not from playstore, refer step 3).
 
-13) Once installed, launch the APP. You should be able to see welcome screen (If you’ve it configured while integrating with AppVirality SDK).
+13) Once installed, launch the APP. You should be able to see the welcome screen (If you’ve configured it while integrating with AppVirality SDK).
 	
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/Welcome Screen_with_border.jpg?raw=true "Welcome screen on friend mobile")
 
