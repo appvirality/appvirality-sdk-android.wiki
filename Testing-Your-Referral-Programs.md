@@ -81,4 +81,4 @@ Click “Delete Icon” against device to completely release a device from test 
 
 This completes one basic cycle of testing. You might want to repeat the tests with different reward rules or conditions like “Max Reward Cap”, “Review Period”, “User Targeting”, etc.
 
-If you’ve any queries, feel free to email me at **lax@appvirality.com**.
+If you’ve any queries, feel free to email me at **lax [at] appvirality.com**.
