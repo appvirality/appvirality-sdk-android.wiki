@@ -10,7 +10,7 @@ Example: if your domain is "example.com" you want to see your Appvirality landin
 
 2) Let us know that you are using custom domain for landing page(i.e share link) using your Appvirality dashboard. Enter your custom URL(domain) in your app settings page.
 
-Go to your app settings
+Go to your app settings in AppVirality Dashboard
 
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/App-settings_custom_domain.jpg?raw=true "App settings")
 
