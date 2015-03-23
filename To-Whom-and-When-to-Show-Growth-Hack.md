@@ -1,4 +1,10 @@
-<H3>[Optional]Campaign Controls</H3>
+<H3>[Optional]Campaign User Targeting:</H3>
+
+You can improve the visibility of your campaign by showing mini notification or popup notification on your targeted pages like "transaction success page" or any other page etc..
+
+Use can configure the user targeting setting as shown below
+
+![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/user-targetting.jpg?raw=true "User Targetting")
 
 You can also control when to show a campaign to a particular user. This can be done when you are integrating the SDK in your App. 
 
