@@ -64,6 +64,8 @@ Click “Delete Icon” against device to completely release a device from test 
 12) Click on invitation link from Device-B and install your APK directly (Not from playstore, refer step 3).
 
 13) Once installed, launch the APP. You should be able to see the welcome screen (If you’ve configured it while integrating with AppVirality SDK).
+
+Tip: If you're clicking on same referral link for more than once, please make sure to clear mobile browser cache after each cycle.
 	
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/Welcome Screen_with_border.jpg?raw=true "Welcome screen on friend mobile")
 
