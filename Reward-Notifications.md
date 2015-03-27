@@ -135,17 +135,11 @@ Content-Type application/json
 
 ######<b>Setup and Testing</b>
 1) Visit http://requestb.in/ and click Create a RequestBin.
-
 2) Copy the URL you are given.
-
 3) Open AppVirality Dashboard and navigate to Add/Edit Campaign Page 2nd Step.
-
 4) Select "Server Side (Webhook URL's)" in "Reward Notifications" section.
-
 5) Paste your RequestBin URL and save.
-
 6) Now you will receive the expected payload Conversion Event.
-
 7) After finishing the implementation on your site change RequestBin URL to the live URL on your site.
 
 
