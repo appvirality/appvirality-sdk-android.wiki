@@ -61,23 +61,25 @@ Click “Delete Icon” against device to completely release a device from test 
 
 11) Open your APP on Device-A (i.e. Referrer), launch referral program and invite Device-B (i.e Friend) via email/social media channels.
 
-12) Click on invitation link from Device-B and install your APK directly (Not from playstore, refer step 3).
+12) Go to AppVirality dashboard → Test Devices, and Reset the Device-A (i.e. click “Reset” button against Device-A)
 
-13) Once installed, launch the APP. You should be able to see the welcome screen (If you’ve configured it while integrating with AppVirality SDK).
+13) Click on invitation link from Device-B and install your APK directly (Not from playstore, refer step 3).
+
+14) Once installed, launch the APP. You should be able to see the welcome screen (If you’ve configured it while integrating with AppVirality SDK).
 
 **Tip:** If you're clicking on same referral link for more than once, please make sure to clear mobile browser cache after each cycle.
 	
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/Welcome Screen_with_border.jpg?raw=true "Welcome screen on friend mobile")
 
-14) Login to your AppVirality dashboard → Analytics section to view metrics like Invites, Clicks, Installs, and Revenues (In case of transaction based reward rules).
+15) Login to your AppVirality dashboard → Analytics section to view metrics like Invites, Clicks, Installs, and Revenues (In case of transaction based reward rules).
 
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/Analytics_with_border.jpg?raw=true "AppVirality Dashboard Analytics Section")
 
-15) Go to “Influencers” tab to view all the users participating in the referral program and individual analytics of each user.
+16) Go to “Influencers” tab to view all the users participating in the referral program and individual analytics of each user.
 
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/Influencers_with_border.png.jpg?raw=true "AppVirality Dashboard Analytics Influencers tab")
 
-16) Go to “Referrer Rewards” and “Friend Rewards” tabs to view history of Referrers/Friends in particular.
+17) Go to “Referrer Rewards” and “Friend Rewards” tabs to view history of Referrers/Friends in particular.
 
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/Referrer and Friend_with_border.jpg?raw=true "AppVirality Dashboard Analytics Referrer Rewards tab")
 
