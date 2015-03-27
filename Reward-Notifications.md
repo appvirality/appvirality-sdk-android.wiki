@@ -4,9 +4,50 @@ Campaign Rewards can be configured in the AppVirality Dashboard to be reported a
 
 <h3>Option 1 - Server-side callbacks(Webhooks)</h3>
 
-Reward notifications through Webhook involves development effort. You can configure the Webhook URLs during the campaign creation(2nd step).
+Reward notifications through Web hooks are user-defined HTTP post backs which are triggered on pre-defined events to receive the reward/event information. Each web hook expects a HTTP URL to deliver payload (web hook data). Configure the Web hook URLs during the campaign creation (2nd step).
 
 ![Alt Webhook Configuration](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/Webhook_Config.jpg?raw=true)
+
+<b>Secure Key</b> – This is a key parameter that is set by you to identify AppVirality as an authorized server to call the web hook.
+
+#### 1) <b>On Conversion Success (Conversion Event URL) :</b> 
+
+This callback is received when a successful Conversion Event is triggered. The payload contains information regarding the rewards received by Referrer and Friend.
+<pre><code>Method POST
+Content-Type application/json
+</code></pre>
+
+#####<b>Sample Payload:</b>
+<pre><code>
+{"securekey":"samplessecurekey","success":true,"campaignid":"285","campaignname":"iReff","eventname":"Install","extraInfo":null,"friend":{"participantid":"195644","emailid":"frnd.rj990@gmail.com","name":null,"storeuserid":null,"rewardid":"47","reward_type":"InstoreCredits","rewarded_date":"27-Mar-2015","amount":"20","reward_unit":"Rs","reward_description":null,"couponcode":null,"expires":null},"referrer":{"participantid":"195640","emailid":"ref.rj@hotmail.com","name":null,"storeuserid":null,"rewarddtlid":"9339","rewarded_date":"27-Mar-2015","amount":"10","reward_unit":"Rs","reward_description":null,"reviewperiod":"0"},"message":null}
+</code></pre>
+
+#### 2) <b>On Rewarding Friend (Friend Reward WebHook URL) :</b> 
+
+Triggered when a friend is rewarded. The web hook data includes details of friend who was rewarded along with referrer details (whom he/she is referred by).
+<pre><code>Method POST
+Content-Type application/json
+</code></pre>
+
+#####<b>Sample Payload:</b>
+<pre><code>
+{"securekey":"samplessecurekey","success":true,"campaignid":"285","campaignname":"iReff","eventname":"Install","extraInfo":null,"friend":{"participantid":"195644","emailid":"frnd.rj990@gmail.com","name":null,"storeuserid":null,"rewardid":"47","reward_type":"InstoreCredits","rewarded_date":"27-Mar-2015","amount":"20","reward_unit":"Rs","reward_description":null,"couponcode":null,"expires":null},"referrer":{"participantid":"195640","emailid":"ref.rj@hotmail.com","name":null,"storeuserid":null,"rewarddtlid":"9339","rewarded_date":"27-Mar-2015","amount":"10","reward_unit":"Rs","reward_description":null,"reviewperiod":"0"},"message":null}
+</code></pre>
+
+
+#### 3) <b>On Rewarding Referrer (Referrer Reward WebHook URL) :</b> 
+
+Trigger when a referrer is rewarded. The payload contains reward details which is sent to the referrer.
+<pre><code>Method POST
+Content-Type application/json
+</code></pre>
+
+#####<b>Sample Payload:</b>
+<pre><code>
+{"securekey":"samplessecurekey","emailid":"ref.rj@hotmail.com","name":null,"storeuserid":null,"campaignid":"285","campaignname":"iReff","participantid":"195640","rewardid":"48","reward_type":"InstoreCredits","rewarded_date":"27-Mar-2015","amount":"10","reward_unit":"Rs","reward_description":null,"couponcode":null,"expires":null,"rewarddetails":[{"rewarddtlid":"9339","amount":"10","rewarded_date":"27-Mar-2015"}]}
+</code></pre>
+
+
 
 <h3>Option 2 - client-side callbacks(In App Notification)</h3>
 
