@@ -2,7 +2,7 @@
 
 Campaign Rewards can be configured in the AppVirality Dashboard to be reported as either a client-side or server-side callbacks. If configured for client-side callbacks, code similar to the following can be added in your Application.
 
-<h3>Option 1 - Server-side callbacks(Webhooks)</h3>
+<h3>Option 1 - Server-side Callbacks(Webhooks)</h3>
 
 Reward notifications through Web hooks are user-defined HTTP post backs which are triggered on pre-defined events to receive the reward/event information. Each web hook expects a HTTP URL to deliver payload (web hook data). Configure the Web hook URLs during the campaign creation (2nd step).
 
