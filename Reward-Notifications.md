@@ -62,9 +62,40 @@ Content-Type application/json
 
 #####<b>Sample Payload:</b>
 <pre><code>
-{"securekey":"samplessecurekey","success":true,"campaignid":"285","campaignname":"iReff","eventname":"Install","extraInfo":null,"friend":{"participantid":"195644","emailid":"frnd.rj990@gmail.com","name":null,"storeuserid":null,"rewardid":"47","reward_type":"InstoreCredits","rewarded_date":"27-Mar-2015","amount":"20","reward_unit":"Rs","reward_description":null,"couponcode":null,"expires":null},"referrer":{"participantid":"195640","emailid":"ref.rj@hotmail.com","name":null,"storeuserid":null,"rewarddtlid":"9339","rewarded_date":"27-Mar-2015","amount":"10","reward_unit":"Rs","reward_description":null,"reviewperiod":"0"},"message":null}
+{
+ "securekey":"samplessecurekey",
+ "success":true,
+ "campaignid":"285",
+ "campaignname":"iReff",
+ "eventname":"Install",
+ "extraInfo":null,
+ "friend":{
+    "participantid":"195644",
+    "emailid":"frnd.rj990@gmail.com",
+    "name":null,
+    "storeuserid":null,
+    "rewardid":"47",
+    "reward_type":"InstoreCredits",
+    "rewarded_date":"27-Mar-2015",
+    "amount":"20",
+    "reward_unit":"Rs",
+    "reward_description":null,
+    "couponcode":null,
+    "expires":null},
+ "referrer":{
+    "participantid":"195640",
+    "emailid":"ref.rj@hotmail.com",
+    "name":null,
+    "storeuserid":null,
+    "rewarddtlid":"9339",
+    "rewarded_date":"27-Mar-2015",
+    "amount":"10",
+    "reward_unit":"Rs",
+    "reward_description":null,
+    "reviewperiod":"0"},
+ "message":null
+}
 </code></pre>
-
 
 #### 3) <b>On Rewarding Referrer (Referrer Reward WebHook URL) :</b> 
 
@@ -75,9 +106,32 @@ Content-Type application/json
 
 #####<b>Sample Payload:</b>
 <pre><code>
-{"securekey":"samplessecurekey","emailid":"ref.rj@hotmail.com","name":null,"storeuserid":null,"campaignid":"285","campaignname":"iReff","participantid":"195640","rewardid":"48","reward_type":"InstoreCredits","rewarded_date":"27-Mar-2015","amount":"10","reward_unit":"Rs","reward_description":null,"couponcode":null,"expires":null,"rewarddetails":[{"rewarddtlid":"9339","amount":"10","rewarded_date":"27-Mar-2015"}]}
+{
+ "securekey":"samplessecurekey",
+ "emailid":"ref.rj@hotmail.com",
+ "name":null,
+ "storeuserid":null,
+ "campaignid":"285",
+ "campaignname":"iReff",
+ "participantid":"195640",
+ "rewardid":"48",
+ "reward_type":"InstoreCredits",
+ "rewarded_date":"27-Mar-2015",
+ "amount":"10",
+ "reward_unit":"Rs",
+ "reward_description":null,
+ "couponcode":null,
+ "expires":null,
+ "rewarddetails":[{
+     "rewarddtlid":"9339",
+     "amount":"5",
+     "rewarded_date":"27-Mar-2015"},
+     {
+     "rewarddtlid":"9340",
+     "amount":"5",
+     "rewarded_date":"27-Mar-2015"}]
+}
 </code></pre>
-
 
 
 <h3>Option 2 - client-side callbacks(In App Notification)</h3>
