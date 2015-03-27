@@ -14,12 +14,43 @@ Reward notifications through Web hooks are user-defined HTTP post backs which ar
 
 This callback is received when a successful Conversion Event is triggered. The payload contains information regarding the rewards received by Referrer and Friend.
 <pre><code>Method POST
-Content-Type application/json
-</code></pre>
+Content-Type application/json</code></pre>
 
 #####<b>Sample Payload:</b>
 <pre><code>
-{"securekey":"samplessecurekey","success":true,"campaignid":"285","campaignname":"iReff","eventname":"Install","extraInfo":null,"friend":{"participantid":"195644","emailid":"frnd.rj990@gmail.com","name":null,"storeuserid":null,"rewardid":"47","reward_type":"InstoreCredits","rewarded_date":"27-Mar-2015","amount":"20","reward_unit":"Rs","reward_description":null,"couponcode":null,"expires":null},"referrer":{"participantid":"195640","emailid":"ref.rj@hotmail.com","name":null,"storeuserid":null,"rewarddtlid":"9339","rewarded_date":"27-Mar-2015","amount":"10","reward_unit":"Rs","reward_description":null,"reviewperiod":"0"},"message":null}
+{
+ "securekey":"samplessecurekey",
+ "success":true,
+ "campaignid":"285",
+ "campaignname":"iReff",
+ "eventname":"Install",
+ "extraInfo":null,
+ "friend":{
+    "participantid":"195644",
+    "emailid":"frnd.rj990@gmail.com",
+    "name":null,
+    "storeuserid":null,
+    "rewardid":"47",
+    "reward_type":"InstoreCredits",
+    "rewarded_date":"27-Mar-2015",
+    "amount":"20",
+    "reward_unit":"Rs",
+    "reward_description":null,
+    "couponcode":null,
+    "expires":null},
+ "referrer":{
+    "participantid":"195640",
+    "emailid":"ref.rj@hotmail.com",
+    "name":null,
+    "storeuserid":null,
+    "rewarddtlid":"9339",
+    "rewarded_date":"27-Mar-2015",
+    "amount":"10",
+    "reward_unit":"Rs",
+    "reward_description":null,
+    "reviewperiod":"0"},
+ "message":null
+}
 </code></pre>
 
 #### 2) <b>On Rewarding Friend (Friend Reward WebHook URL) :</b> 
