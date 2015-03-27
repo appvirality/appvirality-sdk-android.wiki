@@ -10,13 +10,13 @@ Reward notifications through Web hooks are user-defined HTTP post backs which ar
 
 <b>Secure Key</b> – This is a key parameter that is set by you to identify AppVirality as an authorized server to call the web hook.
 
-#### 1) <b>On Conversion Success (Conversion Event URL) :</b> 
+#### 1) <b>On Conversion Success (Conversion Event URL) </b> 
 
 This callback is received when a successful Conversion Event is triggered. The payload contains information regarding the rewards received by Referrer and Friend.
 <pre><code>Method POST
 Content-Type application/json</code></pre>
 
-#####<b>Sample Payload:</b>
+#####<b>Sample Payload</b>
 <pre><code>
 {
  "securekey":"samplessecurekey",
@@ -53,14 +53,14 @@ Content-Type application/json</code></pre>
 }
 </code></pre>
 
-#### 2) <b>On Rewarding Friend (Friend Reward WebHook URL) :</b> 
+#### 2) <b>On Rewarding Friend (Friend Reward WebHook URL) </b> 
 
 Triggered when a friend is rewarded. The web hook data includes details of friend who was rewarded along with referrer details (whom he/she is referred by).
 <pre><code>Method POST
 Content-Type application/json
 </code></pre>
 
-#####<b>Sample Payload:</b>
+#####<b>Sample Payload</b>
 <pre><code>
 {
  "securekey":"samplessecurekey",
@@ -97,14 +97,14 @@ Content-Type application/json
 }
 </code></pre>
 
-#### 3) <b>On Rewarding Referrer (Referrer Reward WebHook URL) :</b> 
+#### 3) <b>On Rewarding Referrer (Referrer Reward WebHook URL) </b> 
 
 Trigger when a referrer is rewarded. The payload contains reward details which is sent to the referrer.
 <pre><code>Method POST
 Content-Type application/json
 </code></pre>
 
-#####<b>Sample Payload:</b>
+#####<b>Sample Payload</b>
 <pre><code>
 {
  "securekey":"samplessecurekey",
