@@ -68,6 +68,8 @@ Click “Delete Icon” against device to completely release a device from test 
 14) Once installed, launch the APP. You should be able to see the welcome screen (If you’ve configured it while integrating with AppVirality SDK).
 
 **Tip:** If you're clicking on same referral link for more than once, please make sure to clear mobile browser cache after each cycle.
+
+**Tip:** If more than 2 devices are participating in the test cycle, please make sure that you have nothing (i.e email ids, twitter ids, etc) in common on those devices.
 	
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/Welcome Screen_with_border.jpg?raw=true "Welcome screen on friend mobile")
 
