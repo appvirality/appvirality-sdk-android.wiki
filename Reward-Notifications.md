@@ -1,6 +1,6 @@
 ### Check for Referrer/Friend Rewards and Conversion Notifications
 
-Campaign Rewards can be configured in the AppVirality Dashboard to be reported as either a client-side or server-side callbacks. If configured for client-side callbacks, code similar to the following can be added in your Application.
+Campaign Rewards can be configured in the AppVirality Dashboard to be reported as either a client-side or server-side callbacks.
 
 <h3>Option 1 - Server-side Callbacks(Webhooks)</h3>
 
@@ -145,7 +145,7 @@ Content-Type application/json
 
 <h3>Option 2 - client-side callbacks(In App Notification)</h3>
 
-This is typically done by extending Android’s Application class.Please extend the <b>Application</b> class in your App.
+If configured for client-side callbacks, code similar to the following can be added in your Application. This is typically done by extending Android’s Application class.Please extend the <b>Application</b> class in your App.
 
 <b>Example:</b>
 
