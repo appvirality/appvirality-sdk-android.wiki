@@ -16,6 +16,37 @@ This callback is received when a successful Conversion Event is triggered. The p
 <pre><code>Method POST
 Content-Type application/json</code></pre>
 
+#####<b>Input Parameters:</b>
+* <b>securekey</b> —  Secure Key which is set for the Campaign post backs, get this from Dashboard > Edit Campaign
+* <b>campaignid</b> — Unique Campaign ID
+* <b>campaignname</b> — Name of the Campaign
+* <b>eventname</b> —  Install, Signup, Transaction & Any defined Custom Events
+* <b>extrainfo</b> —  Info provided during the Conversion Event. Data will be Uri encoded.
+* <b>friend</b> — Object that consists Friend details along with his reward information 
+  * <b>participantid</b> —  Campaign Participant ID of Friend
+  * <b>emailid</b> — Email of the Friend
+  * <b>name</b> — Name of the Friend
+  * <b>storeuserid</b> — This is the ID with which you recognize the user uniquely in your store.
+  * <b>rewardid</b> — Reward ID, to Track the Reward and Distribution
+  * <b>reward_type</b> — Type of Reward (Coupon, InstoreCredits,Other)
+  * <b>rewarded_date</b> — Reward Initiated Date (eg: 27-Mar-2015)
+  * <b>amount</b> — amount of money to reward (null when non-monetary incentive is used)
+  * <b>reward_unit</b> — Currency Unit of the Reward
+  * <b>reward_description</b> — Description provided for reward in case of reward type Other.
+  * <b>couponcode</b> — Coupon code dispatched to Friend as a reward. Only when the Reward type is coupon.
+  * <b>expires</b> — Coupon expiry date.
+* <b>referrer</b> — Object that consists Referrer details along with his reward information 
+  * <b>participantid</b> —  Campaign Participant ID of Referrer
+  * <b>emailid</b> — Email of the Referrer
+  * <b>name</b> — Name of the Referrer
+  * <b>storeuserid</b> — This is the ID with which you recognize the user uniquely in your store.
+  * <b>rewarddtlid</b> — Reward detail ID
+  * <b>rewarded_date</b> — Reward Initiated Date (eg: 27-Mar-2015)
+  * <b>amount</b> — amount of reward
+  * <b>reward_unit</b> — Currency Unit of the Reward
+  * <b>reward_description</b> — Description provided for reward in case of reward type Other.
+  * <b>reviewperiod</b> — No of days set as Review Period for Campaign.
+
 #####<b>Sample Payload</b>
 <pre><code>
 {
