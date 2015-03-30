@@ -86,7 +86,7 @@ Content-Type application/json</code></pre>
 
 #### 2) <b>On Rewarding Friend (Friend Reward WebHook URL) </b> 
 
-Triggered when a friend is rewarded. The web hook data includes details of friend who was rewarded along with referrer details (whom he/she is referred by).
+Triggered when a friend is rewarded. The web hook data includes details of friend who was rewarded along with referrer details (whom he/she is referred by). Input parameters received are same as on Conversion.
 <pre><code>Method POST
 Content-Type application/json
 </code></pre>
