@@ -513,7 +513,7 @@ Content-Type application/json
 8. Update User details
 ----------------------
 
-This API call helps in updating App User details from server side calls. If you want to send the user details from server and not the app, generally used in case of signup using third-party credentials (Eg. Facebook, Twitter, Google etc). It is required to send private key and App userkey along with user details in order call the update. 
+This API call helps in updating App User details from server side calls. If you want to send the user details from server and not the app, generally used in case of signup using third-party credentials (Eg. Facebook, Twitter, Google etc). It is required to send private key and App userkey along with user details in order to call the update. 
 
 <b>Route</b>
 <pre><code>POST /v1/updateuserinfo
