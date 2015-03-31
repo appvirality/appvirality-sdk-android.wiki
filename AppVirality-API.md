@@ -508,3 +508,59 @@ Content-Type application/json
 "success":true,<br/>
 "message":null<br/>
 }<br/>
+
+
+8. Update User details
+----------------------
+
+This API call helps in updating App User details from server side calls. If you want to send the user details from server and not the app, generally used in case of signup using third-party credentials (Eg. Facebook, Twitter, Google etc). It is required to send private key and App userkey along with user details in order call the update. 
+
+<b>Route</b>
+<pre><code>POST /v1/updateuserinfo
+
+Content-Type application/json
+</code></pre>
+
+#####<b>Input Parameters:</b>
+
+* <b>userkey</b> —  User key for the App
+* <b>apikey</b> —  API Key of the App, get this from Dashboard > App Details
+* <b>privatekey</b> — Private key for API requests, get this from Dashboard > App Details > Change Settings > Advanced Settings
+* <b>EmailId</b> — Email of the user.
+* <b>AppUserName</b> — First Name of the user, required to personalize the referral messages.
+* <b>ProfileImage</b> — User profile picture URL, required to personalize the referral messages.
+* <b>UserIdInstore</b> — ID of the user in your App(helps to identify users on dashboard as you do in your app).
+* <b>city</b> — City of the User Location.
+* <b>country</b> — Country of the User Location.
+* <b>state</b> — State of the User Location.
+* <b>Phone</b> — User phone number.
+* <b>isExistingUser</b> — Set this as True, if you identify the user as existing user(this is useful if you don't want to reward existing users).
+
+#####<b>Sample Input:</b>
+
+{<br/>
+"userkey":"220a3635503d56e7bce02ed51e29acc7",<br/>
+"apikey":"71f683f4dab74c63af5aa44f01768219",<br/>
+"privatekey":"be2be9baaecb8ec28e4aa44f0182c519",<br/>
+"EmailId":"test@test.com",<br/>
+"AppUserName":"MYT",<br/>
+"ProfileImage":"",<br/>
+"UserIdInstore":"167",<br/>
+"isExistingUser":"false",<br/>
+"city":"HYD",<br/>
+"state":"TS",<br/>
+"country":"IND",<br/>
+"Phone":""<br/>
+}<br/>
+
+#####<b>Response Parameters:</b>
+
+* <b>success</b> —  returns true on successful update.
+* <b>message</b> — message if any.
+
+#####<b>Sample Response:</b>
+
+{<br/>
+"success":true,<br/>
+"message":null<br/>
+}<br/>
