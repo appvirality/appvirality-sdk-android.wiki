@@ -2,6 +2,14 @@
 
 ###### Major Changes:
 
+- Now you can launch Share Intent and Mini Notification in the same Activity.
+- Signup button click event on Welcome page can be captured in parent activity.
+- Testing Referral system becomes much easier in debug mode.
+
+#### Version - 1.1.6
+
+###### Major Changes:
+
 - Fix Custom Growth Hack template on first launch.
 
 #### Version - 1.1.5
