@@ -22,9 +22,10 @@ Example: In this case you have to enter "r.example.com"
 
 That's it. All your social action url will use this custom domain.
 
-FAQ'S
+**FAQ'S**
 
 1) [What is CNAME?](https://support.dnsimple.com/articles/cname-record/)
+
 2) How can i get CNAME for my Domain?
 
 You can get a CNAME for your domain from your domain controller. Your system administrator or domain manager should be able to help you get this.
