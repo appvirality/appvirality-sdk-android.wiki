@@ -8,6 +8,8 @@ In this article I am going to cover the Advanced customization as the basic cust
 
 As said earlier, if you are planing to go for advanced customization(i.e. Changing the entire share intent look and feel) you need to modify the Layout XML files. 
 
+![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/personalized-referrals.jpg?raw=true)
+
 The XML Layout file related to Share intent is "appvirality_wom_growthhackscreen.xml" and the related Activity is "ShowGrowthHack.java".
 
 
