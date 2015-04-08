@@ -22,6 +22,7 @@ dependencies {
 }
 </code></pre>
 
+##### Download SDK
 AppVirality SDK source for Android Studio can be downloaded from [here](https://github.com/appvirality/AppVirality-Android-SDK) , this includes test App.
 
 NOTE: Please Continue integration steps from [STEP 4](https://github.com/appvirality/appvirality-sdk-android/wiki/Personalized-In-App-Referrals#step-4---set-up-your-appvirality-keys)
@@ -30,6 +31,7 @@ NOTE: Please Continue integration steps from [STEP 4](https://github.com/appvira
 
 <H4>STEP 1 - Getting Started:</H4>
 
+##### Download SDK:
 1) Download the latest AppVirality SDK from [here](https://growth.appvirality.com/Download-SDK/AppVirality_SDK_V1.1.7.zip) and unzip the archive into your workspace.
 
 2) We have provided the SDK in the form of a <b>Library Project</b>. Simply import the project <b>AppViralityUI</b> using the option 
