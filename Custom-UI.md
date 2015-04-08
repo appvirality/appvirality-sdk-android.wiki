@@ -1,4 +1,4 @@
-In App Referrals with Custom UI
+##### In-App Referrals with Custom UI
 
 Share intent can be customized through AppVirality Dashboard. This customization includes text color(title and messages), background color and background images. Apart from this basic customization if are looking for advanced customization, then you need to edit the XML layout files which we have provided along with [Library Project](https://github.com/appvirality/AppVirality-Android-SDK). 
 
