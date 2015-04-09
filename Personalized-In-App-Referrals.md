@@ -161,6 +161,8 @@ NOTE: This method will check for growth hack campaigns and launches the selected
 
 [OR]
 
+###### Show Custom Button(i.e. "Refer & Earn" button) only on Campaign availability
+
 You can use the following method if you want to show some label or message bar, only if there is any campaign available for the user."CampaignReadyListner" will get irrespective of campaign availability but if campaign is not available the "onCampaignReady" shall receive "null". This is mainly useful when you want to have some control over the "Invite" or "Share" button visibility.
 
 <pre><code>
