@@ -1,4 +1,5 @@
 How to get the AppVirality UserKey of an App User?
+
 Know if the App user has a Referrer?
 
 The above two can be achieved using AppVirality API init callback.
@@ -14,4 +15,5 @@ The above two can be achieved using AppVirality API init callback.
 </code></pre> 
 
 hasReferrer -  Returns bool value True, if the user has a Referrer.
+
 getUserKey - Returns UserKey as string.
