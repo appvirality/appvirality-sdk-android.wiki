@@ -17,3 +17,5 @@ The above two can be achieved using AppVirality API init callback.
 hasReferrer -  Returns bool value True, if the user has a Referrer.
 
 getUserKey - Returns UserKey as string.
+
+NOTE:  Available from AppVirality SDK V1.1.7
