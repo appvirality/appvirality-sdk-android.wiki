@@ -43,4 +43,4 @@ You need to do this in case if you are rewarding users with other than coupons i
 				}
 			}
 		});
-```java
+```
