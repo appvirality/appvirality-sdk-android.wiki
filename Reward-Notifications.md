@@ -6,7 +6,7 @@ Campaign Rewards can be configured in the AppVirality Dashboard to be reported a
 
 Reward notifications through Web hooks are user-defined HTTP post backs which are triggered on pre-defined events to receive the reward/event information. Each web hook expects a HTTP URL to deliver payload (web hook data). Configure the Web hook URLs during the campaign creation (2nd step).
 
-<b>NOTE:</b> Web hook call expects <b>HTTP 200 OK</b> Status Code as response. In case of any failure, the call is resend for maximum 5 attempts.
+<b>NOTE:</b> Web hook call expects HTTP <b>200 OK</b> Status Code as response. In case of any failure, the call is resend for maximum 5 attempts.
 
 ![Alt Webhook Configuration](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/Webhook_Config.jpg?raw=true)
 
