@@ -1,4 +1,23 @@
-#### Current Version - [1.1.7](https://github.com/appvirality/AppVirality-Android-SDK)
+#### Current Version - [1.1.8](https://github.com/appvirality/AppVirality-Android-SDK)
+
+###### Major Changes:
+
+- Push Notifications.
+- New Social Action Added "Invite from Contacts".
+- Users can see their coupons in settings > "My Coupons" section.
+- Added Method "getEmailIdFromAccounts()" to return the user Email ID which is used for rewarding.
+- Fixed issue related to "hasReferrer()" and now it returns "true" if the user has a referrer.
+- Improved user targeting by measuring growth hack direct launches.
+
+####### Dashboard Changes:
+
+- Campaign Status change notifications on auto pause.(due to unavailability of rewards or coupon expiry)
+- Email & Push Notification Logs.
+- LTV of the users acquired through Referral program
+- Advanced Deep Linking
+- Web hook logs
+
+#### Version - 1.1.7
 
 ###### Major Changes:
 
