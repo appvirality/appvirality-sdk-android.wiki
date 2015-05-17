@@ -9,7 +9,7 @@
 - Fixed issue related to "hasReferrer()" and now it returns "true" if the user has a referrer.
 - Improved user targeting by measuring growth hack direct launches.
 
-####### Dashboard Changes:
+###### Dashboard Changes:
 
 - Campaign Status change notifications on auto pause.(due to unavailability of rewards or coupon expiry)
 - Email & Push Notification Logs.
