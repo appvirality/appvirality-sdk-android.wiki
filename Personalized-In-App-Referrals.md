@@ -4,11 +4,11 @@ AppVirality SDK Integration Steps
 <H3>Introduction:</H3>
 AppVirality is a Plug and Play Growth Hacking Toolkit for Mobile Apps.
 
-It helps app developers to identify and implement the right growth hacks, within seconds, without any coding. We provide easy to integrate SDK's for various platforms that include Android, iOS (coming soon) and Windows Phone (coming soon).
+It helps app developers to identify and implement the right growth hacks, within seconds, without any coding. We provide easy to integrate SDK's for various platforms that include Android, iOS and Windows Phone.
 
 AppVirality Android SDK supports from Android (API level 8) and higher.
 
-Through out the document, invitation sender will be called as "Referrer" and Receiver will be called as "Friend".
+Throughout the document, invitation sender will be called as "Referrer" and receiver will be called as "Friend".
 
 # Using Gradle
 
