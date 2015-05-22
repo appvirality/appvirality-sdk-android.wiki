@@ -116,7 +116,7 @@ In order to build the Push notification we have provided a Class with the name "
     } 
 ```
 
-#### STEP : 2
+#### STEP : 3
 
 ## Uploading your Google API key to AppVirality
 
