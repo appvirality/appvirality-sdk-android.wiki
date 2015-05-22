@@ -75,4 +75,28 @@ In case of GCM notification service, compose your sending message in the text-bo
     }
 ```
 
+##### Sending Custom/Complex JSON Message
 
+![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/av-push3_with_border.jpg?raw=true "Create Project")
+
+If complex JSON data need to be send then compose the message according to the your custom JSON format. 
+
+```java
+    {
+        "message":"Custom Message to user",
+        "sound":"default",
+        "image":"refer1.jpg"
+    }
+```
+
+##### Using Third Party Notification Services
+
+![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/av-push4_with_border.jpg?raw=true "Create Project")
+
+In case of Third party notification service, set the post data with in the message text-box. 
+
+##### Testing Push Notifications
+
+![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/av-push5_with_border.jpg?raw=true "Create Project")
+
+In order to test push notifications with the configuration, you will require to register test devices with AppVirality. Click on "Test" button a pop-up appears asking to select test device, choose the device to send push notification and click on "Send". Now AppVirality tries to send the post message configured, on receiving the response an alert is displayed with the content received in response.
