@@ -7,6 +7,14 @@ AppviralityAPI.UserDetails.setInstance(getApplicationContext())
 .setPushRegID("User-Push-Registration-ID")
 .Update(); 
 ```
+If you are not already using the Android push notifications, please follow these steps to set up your App ready to receive and send push notifications.
 
+### Enabling Google Cloud Messaging in your Google API Console
+
+####  turn on the Google Cloud Messaging Services
+
+To start with, turn on the Google Cloud Messaging Services from [Google's API Console Page](https://console.developers.google.com)
+
+![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/create-project_with_border.jpg?raw=true "Create Project")
 
 
