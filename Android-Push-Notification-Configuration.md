@@ -108,4 +108,57 @@ AppviralityAPI.UserDetails.setInstance(getApplicationContext())
 .setPushRegID("User-Push-Registration-ID")
 .Update(); 
 ```
-If you are not already using the Android push notifications, please follow these steps to set up your App ready to receive and send push notifications.
+If you are not already using the Android push notifications or do not have android push registration ID, please follow these steps to set up your App ready to receive the push notifications.
+
+##### Get Push Registration ID
+
+Use the class "GCMRegistration.java" available in "AppViralityUI" folder to register the user with GCM to acquire the user Push Registration ID. We have commented this class file, so, please un-comment this file and Change the following line in this file by replacing the text "YOUR-SENDER-ID" with your google project ID i.e sender ID.
+
+```java
+static String SENDER_ID = "YOUR-SENDER-ID";  
+```
+
+After setting the sender ID, use the following method to get the user push registration ID
+
+```java
+com.appvirality.GCMRegistration.registerGCM(getApplicationContext());
+```
+
+This method will fetch the user push registration ID from GCM and updates the same with AppVirality automatically. <b>NOTE:</b> If you are using the above method, you don't have to again call the following method to update the registration ID with AppVirality.
+
+```java
+AppviralityAPI.UserDetails.setInstance(getApplicationContext())
+.setPushRegID("User-Push-Registration-ID")
+.Update(); 
+```
+
+### Setting up your AndroidManifest.xml
+
+Add the following permissions required to receive the push notifications.
+
+To set up your permissions, Replace "YOUR_PACKAGE_NAME" with your own app's package name in the the following snippet of xml, and add them to your AndroidManifest.xml before the <application> tag:
+
+```java
+<permission android:name="YOUR_PACKAGE_NAME.permission.C2D_MESSAGE" android:protectionLevel="signature" />
+<uses-permission android:name="YOUR_PACKAGE_NAME.permission.C2D_MESSAGE" />
+
+<uses-permission android:name="android.permission.INTERNET" />
+<uses-permission android:name="android.permission.GET_ACCOUNTS" />
+<uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
+<uses-permission android:name="android.permission.WAKE_LOCK" />
+```
+
+Now you'll need to inform the OS to allow a service to run that will handle inbound notifications. Replace "YOUR_PACKAGE_NAME"with your own app's package name in the the following snippet of xml, and add them to your AndroidManifest.xml inside of your <application> tag:
+
+```java
+<receiver android:name="com.appvirality.GCMReceiver"
+          android:permission="com.google.android.c2dm.permission.SEND" >
+    <intent-filter>
+        <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+        <category android:name="YOUR_PACKAGE_NAME" />
+    </intent-filter>
+</receiver>
+```
+<b>NOTE:</b> Be sure to change the YOUR_PACKAGE_NAME to the name of your application package when you paste these tags into your manifest.
+
+
