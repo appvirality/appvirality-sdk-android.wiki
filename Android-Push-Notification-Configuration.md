@@ -50,11 +50,13 @@ Click the "Create" button and your key will appear.
 
 In order for AppVirality to send Google Cloud Messaging notifications on your behalf, you will need to enter the Google API key generated from the last step into AppVirality. 
 
-Login to AppVirality Dashboard and navigate to "Notifications" by clicking on left menu and then "Push Notifications" tab. Enter the Android GCM API Key in "Push Notification Setting(s)" section and "Save" it. 
-
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/av-push1_with_border.jpg?raw=true "Create Project")
 
+Login to AppVirality Dashboard and navigate to "Notifications" by clicking on left menu and then "Push Notifications" tab. Enter the Android GCM API Key in "Push Notification Setting(s)" section and "Save" it. 
+
 ##### Configure Push Message Format
+
+![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/av-push2_with_border.jpg?raw=true "Create Project")
 
 To configure push message format, first it is required to have a Campaign created. If you have multiple campaigns, select the desired campaign and then continue to "Push Notification Template" section. Provide the details explained below and save. 
 
@@ -67,13 +69,10 @@ To configure push message format, first it is required to have a Campaign create
 
 In case of GCM notification service, compose your sending message in the text-box. The push notification receiver will receive the message as part of data object as below. 
 
-![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/av-push2_with_border.jpg?raw=true "Create Project")
-
 ```java
     {
         "message":"YOUR COMPOSED MESSAGE"
     }
 ```
-
 
 
