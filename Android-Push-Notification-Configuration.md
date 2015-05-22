@@ -118,7 +118,7 @@ In order to build the Push notification we have provided a Class with the name "
 
 #### STEP : 3
 
-## Set your Google API key to AppVirality
+##### Set your Google API key to AppVirality
 
 In order for AppVirality to send Google Cloud Messaging notifications on your behalf, you will need to enter the Google API key generated from the last step into AppVirality. 
 
@@ -172,4 +172,3 @@ In case of Third party notification service, set the post data with in the messa
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/av-push5_with_border.jpg?raw=true "Create Project")
 
 In order to test push notifications with the configuration, you will require to register test devices with AppVirality. Click on "Test" button a pop-up appears asking to select test device, choose the device to send push notification and click on "Send". Now AppVirality tries to send the post message configured, on receiving the response an alert is displayed with the content received in response.
-
