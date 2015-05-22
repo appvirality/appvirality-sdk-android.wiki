@@ -1,13 +1,6 @@
 ### Sending Android Push Notifications from AppVirality
 
-This guide will show you how to configure an Android app to send and receive push notifications. If you are already using push notifications, you should be having user push registration ID which is required to send the push notification. Send the user push registration ID to AppVirality using the following code.
-
-```java
-AppviralityAPI.UserDetails.setInstance(getApplicationContext())
-.setPushRegID("User-Push-Registration-ID")
-.Update(); 
-```
-If you are not already using the Android push notifications, please follow these steps to set up your App ready to receive and send push notifications.
+This guide will show you how to configure an Android app to send and receive push notifications. 
 
 ### Enabling Google Cloud Messaging in your Google API Console
 
@@ -100,3 +93,14 @@ In case of Third party notification service, set the post data with in the messa
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/av-push5_with_border.jpg?raw=true "Create Project")
 
 In order to test push notifications with the configuration, you will require to register test devices with AppVirality. Click on "Test" button a pop-up appears asking to select test device, choose the device to send push notification and click on "Send". Now AppVirality tries to send the post message configured, on receiving the response an alert is displayed with the content received in response.
+
+### Receiving Push Notifications
+
+If you are already using push notifications, you should be having user push registration ID which is required to send the push notification. Send the user push registration ID to AppVirality using the following code.
+
+```java
+AppviralityAPI.UserDetails.setInstance(getApplicationContext())
+.setPushRegID("User-Push-Registration-ID")
+.Update(); 
+```
+If you are not already using the Android push notifications, please follow these steps to set up your App ready to receive and send push notifications.
