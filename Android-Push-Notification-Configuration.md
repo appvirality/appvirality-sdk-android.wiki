@@ -119,7 +119,7 @@ In order to build the Push notification we have provided a Class with the name "
 #### STEP : 3
 ## Configuring Push Notification at AppVirality
 
-##### Set your Google API key to AppVirality
+##### Set your Google API key
 
 In order for AppVirality to send Google Cloud Messaging notifications on your behalf, you will need to enter the Google API key generated from the last step into AppVirality. 
 
