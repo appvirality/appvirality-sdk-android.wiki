@@ -43,4 +43,4 @@ Click the "Server key" button. The next page will contain a field for IP address
 
 Click the "Create" button and your key will appear.
 
-![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/create-project9_with_border.jpg?raw=true "Create Project")
+![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/create-project10_with_border.jpg?raw=true "Create Project")
