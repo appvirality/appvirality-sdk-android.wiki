@@ -117,6 +117,7 @@ In order to build the Push notification we have provided a Class with the name "
 ```
 
 #### STEP : 3
+## Configuring Push Notification at AppVirality
 
 ##### Set your Google API key to AppVirality
 
