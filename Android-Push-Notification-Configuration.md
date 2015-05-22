@@ -11,7 +11,7 @@ If you are not already using the Android push notifications, please follow these
 
 ### Enabling Google Cloud Messaging in your Google API Console
 
-####  turn on the Google Cloud Messaging Services
+turn on the Google Cloud Messaging Services
 
 To start with, turn on the Google Cloud Messaging Services from [Google's API Console Page](https://console.developers.google.com)
 
