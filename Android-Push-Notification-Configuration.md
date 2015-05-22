@@ -2,6 +2,8 @@
 
 This guide will show you how to configure an Android app to send and receive push notifications. 
 
+#### STEP : 1
+
 ## Enabling Google Cloud Messaging in your Google API Console
 
 turn on the Google Cloud Messaging Services
@@ -38,6 +40,7 @@ Click the "Create" button and your key will appear.
 
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/create-project9_with_border.jpg?raw=true "Create Project")
 
+#### STEP : 2
 
 ## Uploading your Google API key to AppVirality
 
@@ -93,6 +96,8 @@ In case of Third party notification service, set the post data with in the messa
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/av-push5_with_border.jpg?raw=true "Create Project")
 
 In order to test push notifications with the configuration, you will require to register test devices with AppVirality. Click on "Test" button a pop-up appears asking to select test device, choose the device to send push notification and click on "Send". Now AppVirality tries to send the post message configured, on receiving the response an alert is displayed with the content received in response.
+
+#### STEP : 3
 
 ## Receiving Push Notifications
 
