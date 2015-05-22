@@ -21,3 +21,10 @@ Click on "Create Project" to create new project.Once you have created a new proj
 
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/create-project2.jpg?raw=true "Create Project")
 
+From the Google Developer Console page, select the "APIs" section under "APIs & auth" from the left-hand navigation.
+
+![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/create-project3_with_border.jpg?raw=true "Create Project")
+
+Find "Google Cloud Messaging for Android" in the list of services, and turn it on by clicking the switch at the top of the page. Then click "Credentials" under "APIs & auth" to generate an API key.
+
+![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/create-project4_with_border.jpg?raw=true "Create Project")
