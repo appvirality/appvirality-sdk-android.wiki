@@ -28,3 +28,7 @@ From the Google Developer Console page, select the "APIs" section under "APIs & 
 Find "Google Cloud Messaging for Android" in the list of services, and turn it on by clicking the switch at the top of the page. Then click "Credentials" under "APIs & auth" to generate an API key.
 
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/create-project4_with_border.jpg?raw=true "Create Project")
+
+Create an Google API key. Under "Public API access" click "Create new Key".
+
+![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/create-project5_with_border.jpg?raw=true "Create Project")
