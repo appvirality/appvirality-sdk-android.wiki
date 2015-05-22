@@ -131,20 +131,20 @@ Login to AppVirality Dashboard and navigate to "Notifications" by clicking on le
 
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/av-push2_with_border.jpg?raw=true "Create Project")
 
-To configure push message format, first it is required to have a Campaign created. If you have multiple campaigns, select the desired campaign and then continue to "Push Notification Template" section. Provide the details explained below and save. 
+To configure push messages, it is required to have a campaign created. If you have multiple campaigns, select the desired campaign and then continue to "Push Notification Template" section. Provide the details explained below and save. 
 
 * <b>Template Types </b> —  Choose from drop down, options provided are based on the events in referral cycle.
 * <b>Status </b> —  On / Off, provides option to turn on or off push notification for the selected event.
 * <b>Notification Service </b> —  GCM / Other, choose "GCM" if you are using Google Cloud Messaging(GCM). For third party services choose "Other".
 * <b>Push URL </b> —  Required in case of third party push notification service. Provide the URL to send the post data configured. 
-* <b>Headers </b> —  Used in case of third party push notification service. Add the custom headers to be sent in the post request as per the specification provided by Third-Party service. 
-* <b>Message </b> —  Compose your message to be sent here. If you want the message to specific we recommend to use "Replacement Tokens" provided on the right in order to replace the message content to user. 
+* <b>Headers </b> —  Use in case of third party push notification service. Add the custom headers to be sent in the post request as per the specification provided by Third-Party service. 
+* <b>Message </b> —  Compose your message to be sent here. If you want the message to be personalized, we recommend to use "Replacement Tokens" provided on the right side pane. Ex:- %AppUserName% to address user with his/her name. 
 
-In case of GCM notification service, compose your sending message in the text-box. The push notification receiver will receive the message as part of data object as below. 
+In case of GCM notification service, compose your desired message in the text-box. The push notification receiver will receive the message as part of data object as below. 
 
 ```java
     {
-        "message":"YOUR COMPOSED MESSAGE"
+        "message":"YOUR DESIRED MESSAGE"
     }
 ```
 
@@ -152,7 +152,7 @@ In case of GCM notification service, compose your sending message in the text-bo
 
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/av-push3_with_border.jpg?raw=true "Create Project")
 
-If complex JSON data need to be send then compose the message according to the your custom JSON format. 
+If complex JSON data need to be sent, then compose the message according to the your custom JSON format. 
 
 ```java
     {
@@ -166,10 +166,14 @@ If complex JSON data need to be send then compose the message according to the y
 
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/av-push4_with_border.jpg?raw=true "Create Project")
 
-In case of Third party notification service, set the post data with in the message text-box. 
+In case of Third party notification service, set the post data within the message text-box. 
 
 ##### Testing Push Notifications
 
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/av-push5_with_border.jpg?raw=true "Create Project")
 
-In order to test push notifications with the configuration, you will require to register test devices with AppVirality. Click on "Test" button a pop-up appears asking to select test device from drop down, choose the device to send push notification and click on "Send". Now AppVirality tries to send the post message configured, on receiving the response an alert is displayed with the content received in response.
+In order to test push notifications, you have to [register test devices](https://github.com/appvirality/appvirality-sdk-android/wiki/Testing-Your-Referral-Programs) on your AppVirality dashboard. 
+
+After registering test devices, click on "Test" button and choose the device to send test push notification and click on "Send". Now, AppVirality tries to send the post message configured and gives you an alert with either success or failure.
+
+For any further support, feel free to email us at **cs@appvirality.com**
