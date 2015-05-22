@@ -17,4 +17,7 @@ To start with, turn on the Google Cloud Messaging Services from [Google's API Co
 
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/create-project_with_border.jpg?raw=true "Create Project")
 
+Click on "Create Project" to create new project.Once you have created a new project (or if you already have an existing project), you will be taken to the console's dashboard. Take note of the project number near the top of the page. This 12 digit number will be your Google Sender ID, which you will need to use in your code to register your application for push notifications.
+
+![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/create-project2.jpg?raw=true "Create Project")
 
