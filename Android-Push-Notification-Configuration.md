@@ -161,4 +161,16 @@ Now you'll need to inform the OS to allow a service to run that will handle inbo
 ```
 <b>NOTE:</b> Be sure to change the YOUR_PACKAGE_NAME to the name of your application package when you paste these tags into your manifest.
 
+#### Receiving and Building the Push Notification
+
+In order to build the Push notification we have provided a Class with the name "GCMReceiver.java" which is available in "AppviralityUI" folder. 
+
+```java
+ public void onReceive(Context context, Intent intent) {
+        final String action = intent.getAction();
+        if ("com.google.android.c2dm.intent.RECEIVE".equals(action)) {
+            handleNotificationIntent(context, intent);
+        }
+    } 
+```
 
