@@ -67,7 +67,13 @@ To configure push message format, first it is required to have a Campaign create
 
 In case of GCM notification service, compose your sending message in the text-box. The push notification receiver will receive the message as part of data object as below. 
 
+![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/av-push2_with_border.jpg?raw=true "Create Project")
 
+```java
+    {
+        "message":"YOUR COMPOSED MESSAGE"
+    }
+```
 
 
 
