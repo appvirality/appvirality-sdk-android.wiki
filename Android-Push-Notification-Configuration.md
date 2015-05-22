@@ -6,8 +6,6 @@ This guide will show you how to configure an Android app to send and receive pus
 
 ## Enabling Google Cloud Messaging in your Google API Console
 
-turn on the Google Cloud Messaging Services
-
 To start with, turn on the Google Cloud Messaging Services from [Google's API Console Page](https://console.developers.google.com)
 
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/create-project_with_border.jpg?raw=true "Create Project")
