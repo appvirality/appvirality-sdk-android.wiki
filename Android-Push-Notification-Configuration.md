@@ -1,8 +1,8 @@
-### Sending Android Push Notifications from AppVirality
+#### Sending Android Push Notifications from AppVirality
 
 This guide will show you how to configure an Android app to send and receive push notifications. 
 
-### Enabling Google Cloud Messaging in your Google API Console
+## Enabling Google Cloud Messaging in your Google API Console
 
 turn on the Google Cloud Messaging Services
 
@@ -39,7 +39,7 @@ Click the "Create" button and your key will appear.
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/create-project9_with_border.jpg?raw=true "Create Project")
 
 
-### Uploading your Google API key to AppVirality
+## Uploading your Google API key to AppVirality
 
 In order for AppVirality to send Google Cloud Messaging notifications on your behalf, you will need to enter the Google API key generated from the last step into AppVirality. 
 
@@ -47,7 +47,7 @@ In order for AppVirality to send Google Cloud Messaging notifications on your be
 
 Login to AppVirality Dashboard and navigate to "Notifications" by clicking on left menu and then "Push Notifications" tab. Enter the Android GCM API Key in "Push Notification Setting(s)" section and "Save" it. 
 
-##### Configure Push Message Format
+##### Configure Push Message Template
 
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/av-push2_with_border.jpg?raw=true "Create Project")
 
@@ -94,7 +94,7 @@ In case of Third party notification service, set the post data with in the messa
 
 In order to test push notifications with the configuration, you will require to register test devices with AppVirality. Click on "Test" button a pop-up appears asking to select test device, choose the device to send push notification and click on "Send". Now AppVirality tries to send the post message configured, on receiving the response an alert is displayed with the content received in response.
 
-### Receiving Push Notifications
+## Receiving Push Notifications
 
 If you are already using push notifications, you should be having user push registration ID which is required to send the push notification. Send the user push registration ID to AppVirality using the following code.
 
