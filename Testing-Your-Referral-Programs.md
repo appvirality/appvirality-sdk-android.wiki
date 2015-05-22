@@ -15,7 +15,7 @@ Going forward, **Device-A** acts as Referrer and **Device-B** acts as Friend.
 
 3) Have your APP / APK ready on both the devices (Tip - Send it via an e-mail to both the devices, as you will have to install and uninstall frequently during the testing cycle)
 
-**NOTE for Developers:**  Once you’re done with testing, in release build, don't forget to remove "appvirality.debug = true" from appvirality.properties file in "assets" folder.
+##### **NOTE for Developers:**  Once you’re done with testing, in release build, don't forget to remove "appvirality.debug = true" from appvirality.properties file in "assets" folder.
 
 
 ## Step by Step Guide
