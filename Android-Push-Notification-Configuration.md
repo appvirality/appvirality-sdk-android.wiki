@@ -36,3 +36,11 @@ Create an Google API key. Under "Public API access" click "Create new Key".
 You should see the following popup
 
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/create-project6_with_border.jpg?raw=true "Create Project")
+
+Click the "Server key" button. The next page will contain a field for IP address whitelisting - it is very important to leave this blank or else AppVirality will be unable to use the key.
+
+![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/create-project7_with_border.jpg?raw=true "Create Project")
+
+Click the "Create" button and your key will appear.
+
+![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/create-project8_with_border.jpg?raw=true "Create Project")
