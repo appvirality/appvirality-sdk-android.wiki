@@ -44,3 +44,30 @@ Click the "Server key" button. The next page will contain a field for IP address
 Click the "Create" button and your key will appear.
 
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/create-project9_with_border.jpg?raw=true "Create Project")
+
+
+### Uploading your Google API key to AppVirality
+
+In order for AppVirality to send Google Cloud Messaging notifications on your behalf, you will need to enter the Google API key generated from the last step into AppVirality. 
+
+Login to AppVirality Dashboard and navigate to "Notifications" by clicking on left menu and then "Push Notifications" tab. Enter the Android GCM API Key in "Push Notification Setting(s)" section and "Save" it. 
+
+![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/av-push1_with_border.jpg?raw=true "Create Project")
+
+##### Configure Push Message Format
+
+To configure push message format, first it is required to have a Campaign created. If you have multiple campaigns, select the desired campaign and then continue to "Push Notification Template" section. Provide the details explained below and save. 
+
+* <b>Template Types </b> —  choose from drop down, options here are based on the events in referral cycle
+* <b>Status </b> —  On / Off, provides option to turn on or off push notification for the selected event
+* <b>Notification Service </b> —  GCM / Other, choose "GCM" if you are using Google Cloud Messaging(GCM). For third party services choose "Other".
+* <b>Push URL </b> —  Required in case of third party push notification service. Provide the URL to send the post data configured. 
+* <b>Headers </b> —  Used in case of third party push notification service. Add the custom headers, specification provided by Third-Party service, to be sent in the post request. 
+* <b>Message </b> —  Compose your message to be sent here. If you want the message to specific we recommend to use "Replacement Tokens" provided on the right in order to replace the message content to user. 
+
+In case of GCM notification service, compose your sending message in the text-box. The push notification receiver will receive the message as part of data object as below. 
+
+
+
+
+
