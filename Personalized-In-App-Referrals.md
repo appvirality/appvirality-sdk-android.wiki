@@ -23,7 +23,7 @@ dependencies {
 </code></pre>
 
 ##### Download SDK:
-AppVirality SDK source for Android Studio can be downloaded from [here](https://github.com/appvirality/AppVirality-Android-SDK) , this includes test App.
+AppVirality SDK source for Android Studio can be downloaded from [here](https://github.com/appvirality/AppVirality-Android-SDK/archive/master.zip) , this includes test App.
 
 NOTE: Please Continue integration steps from [STEP 4](https://github.com/appvirality/appvirality-sdk-android/wiki/Personalized-In-App-Referrals#step-4---set-up-your-appvirality-keys)
 
@@ -319,4 +319,4 @@ Please have a look at our [Wiki page](https://github.com/appvirality/appvirality
 6. [Optional] [Remind Later Settings](https://github.com/appvirality/appvirality-sdk-android/wiki/Remind-Later-Settings)
 7. [Optional] [Using Custom Domain](https://github.com/appvirality/appvirality-sdk-android/wiki/Using-Custom-Domain)
 8. [Optional] [To Whom and When to Show Growth Hack](https://github.com/appvirality/appvirality-sdk-android/wiki/To-Whom-and-When-to-Show-Growth-Hack)
-9. [Optional] [Reward Notifications or Callbacks](https://github.com/appvirality/appvirality-sdk-android/wiki/Reward-Notifications)
+9. [Optional] [Reward Notifications or Web-hook Configuration](https://github.com/appvirality/appvirality-sdk-android/wiki/Reward-Notifications)
