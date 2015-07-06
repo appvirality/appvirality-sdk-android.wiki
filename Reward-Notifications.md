@@ -132,7 +132,7 @@ Content-Type application/json
 
 #### 3) <b>On Rewarding Referrer (Referrer Reward WebHook URL) </b> 
 
-Trigger when a referrer is rewarded. The payload contains reward details which is sent to the referrer.
+Triggers on referrer meeting the eligibility criteria, but for Coupons case it is triggered on rewarding the user. The payload contains reward details which is sent to the referrer.
 <pre><code>Method POST
 Content-Type application/json
 </code></pre>
