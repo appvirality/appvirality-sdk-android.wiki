@@ -18,7 +18,7 @@ This callback is received when a successful Conversion Event is triggered. The p
 <pre><code>Method POST
 Content-Type application/json</code></pre>
 
-#####<b>Input Parameters:</b>
+#####<b>Payload Parameters:</b>
 * <b>securekey</b> —  Secure Key which is set for the Campaign post backs, get this from Dashboard > Edit Campaign
 * <b>campaignid</b> — Unique Campaign ID
 * <b>campaignname</b> — Name of the Campaign
@@ -137,7 +137,7 @@ Triggers on referrer meeting the eligibility criteria, but for Coupons case it i
 Content-Type application/json
 </code></pre>
 
-#####<b>Input Parameters:</b>
+#####<b>Payload Parameters:</b>
 * <b>securekey</b> —  Secure Key which is set for the Campaign post backs, get this from Dashboard > Edit Campaign
 * <b>emailid</b> — Email of the Referrer
 * <b>name</b> — Name of the Referrer
