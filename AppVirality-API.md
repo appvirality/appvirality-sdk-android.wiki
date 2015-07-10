@@ -564,3 +564,45 @@ Content-Type application/json
 "success":true,<br/>
 "message":null<br/>
 }<br/>
+
+
+9. Approve Dynamic Coupon
+----------------------
+
+Use this call to approve Dynamic Coupon and send notification to user.
+
+<b>Route</b>
+<pre><code>POST /v1/approvereward
+
+Content-Type application/json
+</code></pre>
+
+#####<b>Input Parameters:</b>
+
+* <b>apikey</b> —  API Key of the App, get this from Dashboard > App Details
+* <b>privatekey</b> — Private key for API requests, get this from Dashboard > App Details > Change Settings > Advanced Settings
+* <b>rewards</b> — Rewards List
+ * <b>rewardid</b> — Reward Detail ID.
+ * <b>reward_type</b> — Reward type can be <b>Coupon/InstoreCredits/Other</b>.
+ * <b>status</b> — Status can be <b>Distribute/Reject</b>.
+
+#####<b>Sample Input:</b>
+
+{<br/>
+"apikey":"7ffdda00fd5c4338a9c1a44e00663648",<br/>
+"privatekey":"d1e881dc60fa4856be34a44f00d96c9a",<br/>
+"rewards":[<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"rewardid":"797",<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"reward_type":"Coupon",<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"status":"Distribute"<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br/>
+]<br/>
+}<br/>
+
+#####<b>Sample Response:</b>
+
+{<br/>
+"success":true,<br/>
+"message":""<br/>
+}
