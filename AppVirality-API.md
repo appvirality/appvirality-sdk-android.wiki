@@ -365,12 +365,10 @@ Content-Type application/json
 "message":""<br/>
 }
 
-5. Approve Reward
+5. Redeem Friend Rewards
 ----------------------
 
-a) Use this call to approve Dynamic coupon.
- (or) 
-b) Use this call to approve Friend rewards in case of In-Store credits.
+Use this call to approve Friend rewards in case of In-Store credits.
 
 <b>Route</b>
 <pre><code>POST /v1/approvereward
