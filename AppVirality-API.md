@@ -4,6 +4,16 @@ AppVirality API is accessed via the https://api.appvirality.com domain.
 <br/><br/>
 NOTE: All dates provided in API calls are in UTC±00 Time zone.
 
+1. [Get Referrer Rewards](https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#1-get-referrer-rewards)
+2. [Get Friend Rewards](https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#2-get-friend-rewards)
+3. [Redeem Referrer Rewards](https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#3-redeem-referrer-rewards)
+4. [Change Reward Status] (https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#4-change-reward-status)
+5. [Redeem Friend Rewards] (https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#5-redeem-friend-rewards)
+6. [Get Referrer/Friend Balance] (https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#6-get-referrerfriend-balance)
+7. [Register Conversion Event] (https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#7-register-conversion-event)
+8. [Update User details] (https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#8-update-user-details)
+9. [Approve Dynamic Coupon] (https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#9-approve-dynamic-coupon)
+
 1. Get Referrer Rewards
 ----------------------
 
