@@ -406,7 +406,7 @@ Content-Type application/json
 "message":""<br/>
 }
 
-6. Get Referrer Balance
+6. Get Referrer/Friend Balance
 ----------------------
 
 Use this call to check the referrer available balance and under review credits. If the referrer participated in multiple campaigns, it returns multiple records with reward details for each campaign.
