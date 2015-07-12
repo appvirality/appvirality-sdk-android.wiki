@@ -309,21 +309,13 @@ Content-Type application/json
 Use this to redeem specific amount for a particular referrer, using _participantid_.
 
 {
-
 "apikey":"763502957c424314b613d42400ac7a7e",
-
 "privatekey":"8a433343ee6241a10419212415496559",
-
 "rewards":[
-
             {
-
             "participantid":"23234",
-
             "amount":"200"
-
             },
-
             ] }
 
 #####<b>Sample Response:</b>
