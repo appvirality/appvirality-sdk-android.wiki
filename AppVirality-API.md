@@ -4,6 +4,8 @@ AppVirality API is accessed via the https://api.appvirality.com domain.
 <br/><br/>
 NOTE: All dates provided in API calls are in UTC±00 Time zone.
 
+INDEX
+----------------------
 1. [Get Referrer Rewards](https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#1-get-referrer-rewards)
 2. [Get Friend Rewards](https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#2-get-friend-rewards)
 3. [Redeem Referrer Rewards](https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#3-redeem-referrer-rewards)
