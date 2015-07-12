@@ -267,7 +267,7 @@ Content-Type application/json
 }<br/>
 
 
-3. Redeem Rewards
+3. Redeem Referrer Rewards
 ----------------------
 
 This service call helps to redeem the referrer rewards in case of "In-store Credits" or "Other" type of rewards. No need to call this method if the reward type is coupon since AppVirality system will be distributing the coupons automatically. 
