@@ -135,6 +135,8 @@ AppviralityAPI.UserDetails.setInstance(getApplicationContext())
 * <b>isExistingUser</b> — Set this as True, if you identify the user as existing user(this is useful if you don't want to reward existing users).
 * <b>setPushRegID</b> — Provide user push registration id, if you have already registered for push notifications with GCM. If don't have the push registration id you can use "com.appvirality.GCMRegistration.registerGCM(getApplicationContext())" to register now, this method will obtain the push registration id and also updates Appvirality with the details required to send the push notification.
 
+NOTE: Please update user details before sending any conversion events. This will ensure that the correct user email will be used to send reward notification.
+
 <H4>STEP 7 - [Optional] Personalized Welcome Screen</H4>
 
 Personalized welcome screen will be shown to new users (Friend / receiver). You can have a welcome message that includes referrer photograph, reward amount and claim options (such as SignUp or Email Gating etc). By default AppVirality generates a compelling welcome message, based on your campaign configuration settings on Dashboard. You can change this default welcome message any time in your AppVirality dashboard(i.e Left side menu > Landing Pages > textbox under the label "Welcome Intent Configuration Message").
