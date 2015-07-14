@@ -133,6 +133,9 @@ Content-Type application/json
 #### 3) <b>On Rewarding Referrer (Referrer Reward WebHook URL) </b> 
 
 Triggers on referrer meeting the eligibility criteria, but for Coupons case it is triggered after rewarding the user. The payload contains reward details which is sent to the referrer.
+
+<b>NOTE</b>: This webhook gets called with a delay of 5 minutes, as the background service checks the user rewards against the redemption cap for every 5 minutes. This web-hook get's triggered only if the referrer balance >= to redemption cap in case of "Instore Credits".
+
 <pre><code>Method POST
 Content-Type application/json
 </code></pre>
@@ -187,7 +190,7 @@ Content-Type application/json
 }
 </code></pre>
 
-######<b>Setup and Testing</b>
+###### Setup and Testing web-hook calls
 * Visit http://requestb.in/ and click Create a RequestBin.
 * Copy the URL you are given.
 * Open AppVirality Dashboard and navigate to Add/Edit Campaign Page 2nd Step.
