@@ -108,6 +108,19 @@ Add the following lines to your AndroidManifest.xml within the
 AppviralityAPI.init(getApplicationContext());
 </code></pre>
 
+
+Use the following block to get the userkey and hasReferrer values
+
+<pre><code>
+ AppviralityAPI.getInstance(getApplicationContext(), new AppviralityAPI.UserInstance() {
+            @Override
+            public void onInstance(AppviralityAPI instance) {
+                String userkey = instance.getUserKey();
+                boolean isReferrer = instance.hasReferrer();
+            }
+        });
+</code></pre>
+
 NOTE: For better user experience, please call this method in very first page i.e. before showing your app initial screen. This will not effect your app launch time since the initialization process takes place in background.
 
 #### 2) <b>Identify User:</b>
