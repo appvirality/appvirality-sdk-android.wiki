@@ -127,7 +127,7 @@ NOTE: For better user experience, please call this method in very first page i.e
 
 Set user identity to recognize the user same as your back end system. It is required to personalize the referral messages and welcome screen, which will be shown to new users upon app installation. (Friends shall be able to see the referrer's name and profile picture, which increases conversions). We will also pass these user details through web-hooks to notify you on successful referral or conversion(install,signup or transaction..etc.)
 
-<pre><code>
+```java
 AppviralityAPI.UserDetails.setInstance(getApplicationContext())
 .setUserEmail("emailid")
 .setUserName("name")
@@ -139,7 +139,7 @@ AppviralityAPI.UserDetails.setInstance(getApplicationContext())
 .isExistingUser(false)
 .setPushRegID("User-Push-Registration-ID")
 .Update();
-</code></pre>
+```
 
 * <b>setUserEmail</b> —  email of the user.
 * <b>setUserName</b> — First Name of the user, required to personalize the referral messages.
@@ -154,9 +154,9 @@ NOTE: Please update user details before sending any conversion events. This will
 
 Personalized welcome screen will be shown to new users (Friend / receiver). You can have a welcome message that includes referrer photograph, reward amount and claim options (such as SignUp or Email Gating etc). By default AppVirality generates a compelling welcome message, based on your campaign configuration settings on Dashboard. You can change this default welcome message any time in your AppVirality dashboard(i.e Left side menu > Landing Pages > textbox under the label "Welcome Intent Configuration Message").
 
-<pre><code>
+```java
 AppviralityUI.showWelcomeScreen(MyActivity.this);
-</code></pre>
+```
 
 NOTE: Replace "MyActivity" with your Activity Class Name.
 
@@ -170,9 +170,9 @@ In-App referral growth hack can be launched in 3 different ways. You can use any
 <h5>Option 1 - Launch from custom button i.e from "Invite Friends" or "Refer & Earn" button on your App menu</h5>
 
 Add the following line in your custom button click to launch the GrowthHack.
-<pre><code>
+```java
 AppviralityUI.showGrowthHack(MainActivity.this, AppviralityUI.GH.Word_of_Mouth);
-</code></pre>
+```
 
 NOTE: This method will check for growth hack campaigns and launches the selected growth hack by showing the loading spinner.
 
@@ -182,7 +182,7 @@ NOTE: This method will check for growth hack campaigns and launches the selected
 
 You can use the following method if you want to show some label or message bar, only if there is any campaign available for the user."CampaignReadyListner" will get irrespective of campaign availability but if campaign is not available the "onCampaignReady" shall receive "null". This is mainly useful when you want to have some control over the "Invite" or "Share" button visibility.
 
-<pre><code>
+```java
 AppviralityAPI.setCampaignHandler(this, AppviralityAPI.GH.Word_of_Mouth,
  new AppviralityAPI.CampaignReadyListner() {
 @Override
@@ -200,7 +200,7 @@ CampaignHandler.showGrowthHack(Home.this, CampaignHandler.getCampiagnDetails());
 }
 }
 });
-</code></pre>
+```
 
 Tip: Let the App users know about referral program by showing mini notification or some banner to achieve great results.
 
@@ -212,27 +212,27 @@ Tip: Let the App users know about referral program by showing mini notification 
 
 You can launch the GrowthHack from Mini notification. Just add the following line in the activity in which you want to show the mini notification. You can configure the Mini notification style and message from your AppVirality Dashboard. You can control the visibility of this mini notification from dashboard.(i.e. By setting launch conditions like after how many app launches you want to show the notification or after how many days of first install you want to show the notification).
 
-<pre><code>
+```java
 AppviralityUI.showLaunchBar(this, AppviralityUI.GH.Word_of_Mouth);
-</code></pre>
+```
 
 <h5>Option 3 - Launch GrowthHack from Popup</h5>
 
 You can launch the GrowthHack from popup dialog. You can configure the popup dialog message and style from AppVirality Dashboard and you need not update your app every time you make the modifications. 
-<pre><code>
+```java
 AppviralityUI.showLaunchPopup(this, AppviralityUI.GH.Word_of_Mouth);
-</code></pre>
+```
 
 <b>Clean Up:</b>
 
 Now , Little clean up. Call <b>AppviralityAPI.onStop()</b> in your Activity <b>onStop()</b> method. this is required only if you are using "Option-2" or "Option-3" in<b> STEP-8</b>
-<pre><code>
+```java
 @Override
 	protected void onStop() {
 		super.onStop();
 		AppviralityAPI.onStop();
 	}
-</code></pre>
+```
 
 <H4>STEP 9 - [Optional] Call Backs on Referrer/Friend Reward</H4>
 
@@ -250,15 +250,15 @@ Registering Events are very important to reward your participants (Referrer/Frie
 <H5>Signup Event: </H5>
 Please add the following code block after successful Signup i.e. in your Singup button click event
 
-<pre><code>
+```java
 AppviralityAPI.saveConversionEvent("Signup", null, null);
-</code></pre>
+```
 
 (or)
 
 If you want to show reward toast message on signup, you can send the signup conversion event as following:
 
-<pre><code>
+```java
 AppviralityAPI.claimRewardOnSignUp(getApplicationContext(), new AppviralityAPI.RewardClaimed() {    
 		     @Override
 		     public void OnResponse(boolean isRewarded, String message) {
@@ -273,24 +273,24 @@ AppviralityAPI.claimRewardOnSignUp(getApplicationContext(), new AppviralityAPI.R
 
 		     }
 		    });
-</code></pre>
+```
 
 <H5>Transaction Event: </H5>
 Please add the following code block after successful transaction
 
-<pre><code>
+```java
 AppviralityAPI.saveConversionEvent("Transaction", String transactionValue, String transactionUnit, JSONObject extraInfo);
-</code></pre>
+```
 
 NOTE: "extraInfo" is useful if you want to save OrderID or any other order related information.
 
 <b>Example: </b>
-<pre><code>
+```java
 JSONObject extraInfo = new JSONObject();
 extraInfo.put("OrderID", "465");
 extraInfo.put("Ordernote", "CashonDelivery");
 AppviralityAPI.saveConversionEvent("Transaction", "40", "$", extraInfo);
-</code></pre>
+```
 
 <H5>Custom Event: </H5>
 Please add the following code block after successful completion of your Custom Event
@@ -308,10 +308,10 @@ Some example event that you want to track and reward users are:
 <b>Proguard Configuration:</b>
 If you use proguard with your application, there are a set of rules that you will need to include to get Appvirality to work. Appvirality will not function correctly if proguard obfuscates its classes.
 
-<pre><code>
+```java
 -keep class com.appvirality.** { *; }
 -dontwarn com.appvirality.**
-</code></pre>
+```
 
 <H4>Finished Integration</H4>
 
