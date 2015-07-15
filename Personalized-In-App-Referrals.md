@@ -14,13 +14,13 @@ Throughout the document, invitation sender will be called as "Referrer" and rece
 
 This applies for Gradle based projects. Add the following dependency to your <b>build.gradle</b> file: 
 
-<pre><code>
+```java
 dependencies {
 
     compile 'com.appvirality:AppviralityUI:1.1.10'
 
 }
-</code></pre>
+```
 
 ##### Download SDK:
 AppVirality SDK source for Android Studio can be downloaded from [here](https://github.com/appvirality/AppVirality-Android-SDK/archive/master.zip) , this includes test App.
@@ -104,14 +104,14 @@ Add the following lines to your AndroidManifest.xml within the
 1) IMP: Before start using AppVirality features, Initialize the AppVirality SDK by calling <b>AppviralityAPI.init</b> in <b>onCreate()</b> method of your application Splash Activity class.  
   (preferably in your Splash Activity or Main Activity, so that your campaigns will be ready in the background by the time your app gets loaded. This ensures smooth user experience). This method will initialize the process of getting campaigns from server asynchronously, without effecting the user experience.
 
-<pre><code>
+```java
 AppviralityAPI.init(getApplicationContext());
-</code></pre>
+```
 
 
 Use the following block to get the userkey and hasReferrer values
 
-<pre><code>
+```java
  AppviralityAPI.getInstance(getApplicationContext(), new AppviralityAPI.UserInstance() {
             @Override
             public void onInstance(AppviralityAPI instance) {
@@ -119,7 +119,7 @@ Use the following block to get the userkey and hasReferrer values
                 boolean isReferrer = instance.hasReferrer();
             }
         });
-</code></pre>
+```
 
 NOTE: For better user experience, please call this method in very first page i.e. before showing your app initial screen. This will not effect your app launch time since the initialization process takes place in background.
 
