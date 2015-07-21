@@ -146,6 +146,8 @@ AppviralityAPI.UserDetails.setInstance(getApplicationContext())
 * <b>setUseridInStore</b> — ID of the user in your App(helps to identify users on dashboard as you do in your app).
 * <b>setProfileImage</b> — User profile picture URL, required to personalize the referral messages. 
 * <b>isExistingUser</b> — Set this as True, if you identify the user as existing user(this is useful if you don't want to reward existing users).
+
+<b> NOTE:</b> <b>Set isExistingUser only on first App launch i.e. only once. On subsequent launches please don't set this property. </b>. At any point of time if you set this property to "True" all the existing user rewards will be set to "Rejected" state.</b>
 * <b>setPushRegID</b> — Provide user push registration id, if you have already registered for push notifications with GCM. If don't have the push registration id you can use "com.appvirality.GCMRegistration.registerGCM(getApplicationContext())" to register now, this method will obtain the push registration id and also updates Appvirality with the details required to send the push notification.
 
 NOTE: Please update user details before sending any conversion events. This will ensure that the correct user email will be used to send reward notification.
