@@ -65,6 +65,7 @@ Content-Type application/json</code></pre>
     "name":null,
     "storeuserid":null,
     "rewardid":"47",
+    "rewarddtlid":"9340",
     "reward_type":"InstoreCredits",
     "rewarded_date":"27-Mar-2015",
     "amount":"20",
