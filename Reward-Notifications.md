@@ -30,6 +30,7 @@ Content-Type application/json</code></pre>
   * <b>name</b> — Name of the Friend
   * <b>storeuserid</b> — This is the ID with which you recognize the user uniquely in your store.
   * <b>rewardid</b> — Reward ID, to Track the Reward and Distribution
+  * <b>rewarddtlid</b> — Reward detail ID
   * <b>reward_type</b> — Type of Reward (Coupon, InstoreCredits,Other)
   * <b>rewarded_date</b> — Reward Initiated Date (eg: 27-Mar-2015)
   * <b>amount</b> — amount of money to reward (null when non-monetary incentive is used)
