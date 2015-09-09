@@ -642,7 +642,7 @@ Content-Type application/json
 10. Check Reward Status
 ----------------------
 
-This call helps in getting the current status of the Reward.
+This call helps to get the current status of the Reward.
 
 <b>Route</b>
 <pre><code>POST /v1/checkrewardstatus
