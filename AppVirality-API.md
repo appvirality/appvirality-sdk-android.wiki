@@ -15,6 +15,7 @@ INDEX
 7. [Register Conversion Event] (https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#7-register-conversion-event)
 8. [Update User details] (https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#8-update-user-details)
 9. [Approve Dynamic Coupon] (https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#9-approve-dynamic-coupon)
+10. [Check Reward Status] (https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#10-check-reward-status)
 
 1. Get Referrer Rewards
 ----------------------
@@ -635,4 +636,46 @@ Content-Type application/json
 {<br/>
 "success":true,<br/>
 "message":""<br/>
+}
+
+
+10. Check Reward Status
+----------------------
+
+This call helps in getting the current status of the Reward.
+
+<b>Route</b>
+<pre><code>POST /v1/checkrewardstatus
+
+Content-Type application/json
+</code></pre>
+
+#####<b>Input Parameters:</b>
+
+* <b>apikey</b> —  API Key of the App, get this from Dashboard > App Details
+* <b>privatekey</b> — Private key for API requests, get this from Dashboard > App Details > Change Settings > Advanced Settings
+* <b>rewarddtlid</b> — Reward Detail ID.
+
+#####<b>Sample Input:</b>
+
+{<br/>
+"apikey":"7ffdda00fd5c4338a9c1a44e00663648",<br/>
+"privatekey":"d1e881dc60fa4856be34a44f00d96c9a",<br/>
+"rewarddtlid":"797",<br/>
+}<br/>
+
+#####<b>Response Parameters:</b>
+
+* <b>success</b> —  Call Success Response (true/false)
+* <b>rewarddtlid</b> — Reward Detail ID
+* <b>reward_status</b> — Reward status can be Approved/Rejected/Suspicious/UnderReview.
+* <b>comment</b> — Information regarding the status change if any.
+
+#####<b>Sample Response:</b>
+
+{<br/>
+"success":true,<br/>
+"rewarddtlid":"797",<br/>
+"reward_status":"Suspicious",<br/>
+"comment":"Friend has No Email / Invalid Hardware ID"<br/>
 }
