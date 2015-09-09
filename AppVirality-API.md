@@ -661,7 +661,7 @@ Content-Type application/json
 {<br/>
 "apikey":"7ffdda00fd5c4338a9c1a44e00663648",<br/>
 "privatekey":"d1e881dc60fa4856be34a44f00d96c9a",<br/>
-"rewarddtlid":"797",<br/>
+"rewarddtlid":"797"<br/>
 }<br/>
 
 #####<b>Response Parameters:</b>
