@@ -666,9 +666,9 @@ Content-Type application/json
 
 #####<b>Response Parameters:</b>
 
-* <b>success</b> —  Call Success Response (true/false)
+* <b>success</b> —  Call Success Response (<b>true/false</b>)
 * <b>rewarddtlid</b> — Reward Detail ID
-* <b>reward_status</b> — Reward status can be Approved/Rejected/Suspicious/UnderReview.
+* <b>reward_status</b> — Reward status can be <b>Approved/Rejected/Suspicious/UnderReview</b>.
 * <b>comment</b> — Information regarding the status change if any.
 
 #####<b>Sample Response:</b>
