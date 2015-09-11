@@ -70,3 +70,20 @@ Content-Type application/json
 * <b>hasReferrer</b> — This will be "True" is the user has a referrer.
 * <b>successcode</b> — status of the API call, 0 -  Fail & 1 - Success
 
+<H4>STEP 2 - Get Referrer Details if the user has any referrer</H4>
+
+This is useful to show welcome message to the new user by showing his referrer name and profile picture.
+
+<H4>STEP 3 - Using shareURL to Invite</H4>
+
+Use the share URL received in STEP-1 and append it to the share message, while inviting the friends.
+
+<b>Example message:</b> "Register with xyz and earn $10 reward, use my referral link to get it: http://r.appvirality.com/CxRTY"
+
+
+
+ 
+
+
+
+
