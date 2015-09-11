@@ -100,7 +100,7 @@ Content-Type application/json
 </code></pre>
 
 #####<b>Sample Payload</b>
-<pre><code>
+```json
 {
  "securekey":"samplessecurekey",
  "success":true,
@@ -121,7 +121,8 @@ Content-Type application/json
     "reward_unit":"Rs",
     "reward_description":null,
     "couponcode":null,
-    "expires":null},
+    "expires":null,
+    "platform":"Android"},
  "referrer":{
     "participantid":"195640",
     "emailid":"ref.rj@hotmail.com",
@@ -132,10 +133,11 @@ Content-Type application/json
     "amount":"10",
     "reward_unit":"Rs",
     "reward_description":null,
-    "reviewperiod":"0"},
+    "reviewperiod":"0",
+    "platform":"iOS"},
  "message":null
 }
-</code></pre>
+```
 
 #### 3) <b>On Rewarding Referrer (Referrer Reward WebHook URL) </b> 
 
@@ -163,13 +165,14 @@ Content-Type application/json
 * <b>reward_description</b> — Description provided for reward in case of reward type Other.
 * <b>couponcode</b> — Coupon code dispatched to Friend as a reward. Only when the Reward type is coupon.
 * <b>expires</b> — Coupon expiry date.
+* <b>platform</b> — User platform (Android, iOS, Android, Web, Unknown).
 * <b>rewarddetails</b> —  Rewards break down
   * <b>rewarddtlid</b> — Reward detail ID
   * <b>amount</b> — amount of reward
   * <b>rewarded_date</b> — Reward Initiated Date (eg: 27-Mar-2015)
   
 #####<b>Sample Payload</b>
-<pre><code>
+```json
 {
  "securekey":"samplessecurekey",
  "emailid":"ref.rj@hotmail.com",
@@ -186,6 +189,7 @@ Content-Type application/json
  "reward_description":null,
  "couponcode":null,
  "expires":null,
+ "platform":"iOS",
  "rewarddetails":[{
      "rewarddtlid":"9339",
      "amount":"5",
@@ -195,7 +199,7 @@ Content-Type application/json
      "amount":"5",
      "rewarded_date":"27-Mar-2015"}]
 }
-</code></pre>
+```
 
 ###### Setup and Testing web-hook calls
 * Visit http://requestb.in/ and click Create a RequestBin.
