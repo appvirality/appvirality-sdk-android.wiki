@@ -63,7 +63,7 @@ Content-Type application/json
 ```
 #####<b>Response Parameters:</b>
 
-* <b>userkey</b> —  User key for the App, it is required to make the API calls
+* <b>userkey</b> —  User key, it's required to make the API calls
 * <b>shareurl</b> — Email of the Referrer
 * <b>shortcode</b> — Name of the Referrer
 * <b>isExistingUser</b> —  Set this as True, if you identify the user as existing user(this is useful if you don't want to reward existing users)
