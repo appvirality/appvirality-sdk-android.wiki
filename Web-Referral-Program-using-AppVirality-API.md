@@ -6,7 +6,7 @@ Follow the below steps to run the referral program on Web using AppVirality API.
 
 When a user clicks on "Invite & Earn" button on web, please check that if the user is already Signed Up or not. If not prompt him to get signed up and start referring.
 
-Once user EmailID is available, please call AppVirality API to generate his referral link.
+On Signup, call AppVirality API with user details where EmailId field is mandate. In response to the call, basic information along with his referral link is provided which is required for further communication to API.
 
 
 <b>Route</b>
