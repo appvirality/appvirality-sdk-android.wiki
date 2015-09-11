@@ -10,7 +10,7 @@ Once user EmailID is available, please call AppVirality API to generate his refe
 
 
 <b>Route</b>
-<pre><code>POST /v1/getreferrerrewards
+<pre><code>POST /v1/registerwebuser
 
 Content-Type application/json
 </code></pre>
@@ -19,26 +19,15 @@ Content-Type application/json
 
 * <b>apikey</b> —  API Key of the App, get this from Dashboard > App Details
 * <b>privatekey</b> — Private key for API requests, get this from Dashboard > App Details > Change Settings > Advanced Settings
-* <b>pagenum</b> — Number of the Page. 50 records per page.
-* <b>fromdate</b> — Start date. Date format should be <b>d-MMM-yyyy H:m</b>, Timezone UTC±00 (Eg. 2-Feb-2015 2:13).
-* <b>todate</b> — End date to filter rewards (Eg. 2-Feb-2015 14:3).
-* <b>status</b> — This can be used to filter the Rewards. You can use "EligibleForReward" / "Rewarded" / "All" / "Suspicious" / "Rejected" / "Approved" / "UnderReview".
-
-<b>Status:</b>
-
-<b>UnderReview</b> — Rewards which does not met the review period.
-
-<b>EligibleForReward</b> — Referrers list with Approved Rewards (i.e met with review period and redemption cap).
-
-<b>Rewarded</b> — Rewards which are dispatched i.e. with the status "Rewarded".
-
-<b>Suspicious</b> — Rewards marked as Suspicious i.e detected by fraud detection system.
-
-<b>Rejected</b> — Rejected rewards i.e Suspicious rewards can be rejected.
-
-<b>Approved</b> — Rewards Approved but not yet Rewarded.
-
-<b>All</b> — Rewards with all the above status.
+* <b>avClick</b> — Query string paramter "avclk" value, this will be available if a user visits your website by clicking on referral link.
+* <b>EmailId</b> — User Email Address, with which he has signed up.
+* <b>AppUserName</b> — Name of the User
+* <b>UserIdInstore</b> — This is the ID with which you recognize the user uniquely in your store.
+* <b>ProfileImage</b> — User profile picture URL, required to personalize the referral messages.
+* <b>Phone</b> — User mobile Number
+* <b>city</b> — User current City
+* <b>state</b> — User current State
+* <b>country</b> — User current Country
 
 #####<b>Sample Input:</b>
 
