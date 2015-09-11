@@ -1,4 +1,4 @@
-Follow the below steps to run the referral program on Web using AppVirality API.In order to run the same referral program on both web & mobile, please use same APPKEY for all the platforms. Referral program on web purely run on user Email ID. To participate in the web referral program, user must be a registered user with valid Email ID. If the user is not signed up, please prompt him to signup to start referring friends.
+Follow the below steps to run the referral program on Web using AppVirality API. In order to run a referral program on both web & mobile, please use same APPKEY for all platforms. Referral program on web purely run on user Email ID. To participate in the web referral program, user must be a registered with valid Email ID and logged in. In case user is not logged in, please prompt him to signup and start referring friends.
 
 <b>Base URL :</b> http://api.appvirality.com
 
@@ -130,6 +130,5 @@ Use this call to check the referrer available balance and under review credits. 
 Please visit the API documentation [STEP - 6](https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#6-get-referrerfriend-balance) on how to get user balance.
 
 <b>Live Sample :</b> [http://referral.roi2solutions.com](http://referral.roi2solutions.com)
-
 
 
