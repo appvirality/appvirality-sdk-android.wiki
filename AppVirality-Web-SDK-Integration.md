@@ -34,40 +34,28 @@ Content-Type application/json
 {<br/>
 "apikey":"763502957c434314b613d42400ac7a7f",<br/>
 "privatekey":"8a433343ee8241a10419212415496579",<br/>
-"pagenum":"1",<br/>
-"fromdate":null,<br/>
-"todate":"2-Feb-2015 2:13",<br/>
-"status":"EligibleForReward"<br/>
+"avClick":"ae5751d8f7cc2f87c75ab7fb52eb21cd4d977bf184956a15522339c55eb1713d",<br/>
+"EmailId":"myemail@domain.com",<br/>
+"AppUserName":"Myname",<br/>
+"UserIdInstore":"HYD78890"<br/>
+"ProfileImage":"http://mywebsite.com/images/profile.png"<br/>
+"Phone":"000-000-0000"<br/>
+"city":"Hyderabad"<br/>
+"state":"Telangana"<br/>
+"country":"India"<br/>
 }<br/>
    
 
+<b>NOTE - </b> Query string parameter "avClick" will be available if the user visited the website by clicking on referral link. This click ID is used to identify the referrer for this user. 
+
 #####<b>Response Parameters:</b>
 
-* <b>participantid</b> —  Campaign Participant ID
-* <b>emailid</b> — Email of the Referrer
-* <b>name</b> — Name of the Referrer
-* <b>userkey</b> — Unique key to identify App User
-* <b>storeuserid</b> — This is the ID with which you recognize the user uniquely in your store.
-* <b>campaignid</b> — Unique Campaign ID
-* <b>campaignname</b> — Name of the Campaign
-* <b>rewardid</b> — Reward ID, to Track the Reward and Distribution
-* <b>reward_type</b> — Type of Reward (Coupon, InstoreCredits,Other)
-* <b>rewarded_date</b> — Reward Initiated Date
-* <b>amount</b> — amount of money to reward (null when non-monetary incentive is used)
-* <b>reward_unit</b> — Currency Unit of the Reward
-* <b>couponcode</b> — Coupon code dispatched to Referrer, as a reward. Only when the Reward type is coupon.
-* <b>expires</b> — Coupon expiry date.
-* <b>rewarddetails</b> — Rewards break down 
-  * <b>rewarddtlid</b> — Reward detail ID
-  * <b>amount</b> — amount of money to reward (null when non-monetary incentive is used)
-  * <b>rewarded_date</b> — Reward Initiated Date
-  * <b>status</b> — Status mentioned in the Query
-  * <b>eventname</b> —  Install, Signup, Transaction & Any defined Custom Events
-  * <b>friendEmail</b> —  Friend Email 
-  * <b>friendStoreId</b> —  This is unique store user ID of friend
-  * <b>extrainfo</b> —  Info provided during the Conversion Event. Data will be Uri encoded.
-  * <b>status</b> —  Status of the reward.
-* <b>totalrecords</b> —  The total number of records(individual rewards) available in the given date time range.
+* <b>userkey</b> —  User key for the App, it is required to make the API calls
+* <b>shareurl</b> — Email of the Referrer
+* <b>shortcode</b> — Name of the Referrer
+* <b>isExistingUser</b> —  Set this as True, if you identify the user as existing user(this is useful if you don't want to reward existing users)
+* <b>hasReferrer</b> — This will be "True" is the user has a referrer.
+* <b>successcode</b> — status of the API call, 0 -  Fail & 1 - Success
 
 #####<b>Sample Response:</b>
 
@@ -147,4 +135,3 @@ Content-Type application/json
 "totalrecords":"2",<br/>
 "pagenum":"1"<br/>
 }<br/>
-
