@@ -70,9 +70,19 @@ Content-Type application/json
 * <b>hasReferrer</b> — This will be "True" is the user has a referrer.
 * <b>successcode</b> — status of the API call, 0 -  Fail & 1 - Success
 
-<H4>STEP 2 - Get Referrer Details if the user has any referrer</H4>
+<H4>STEP 2 - Using share URL to Invite</H4>
 
-This is useful to show welcome message to the new user by showing his referrer name and profile picture.
+Use the share URL received in STEP-1 and append it to the share message, while inviting the friends.
+
+<b>Example message:</b> "Register with xyz and earn $10 reward, use my referral link to get it: http://r.appvirality.com/CxRTY"
+
+<H4>STEP 3 - Handle invite link Click & display Landing page</H4>
+
+When a friend clicks on invite URL, AppVirality redirects the user to landing page (web URL provided in Dashboard > Edit campaign > Advanced URL configurations) with query string parameter "avclk". Store this click ID in cookie or at server side and pass the same to AppVirality during the "registerwebuser" API call i.e. STEP-1.
+
+<H4>STEP 4 - Get Referrer Details </H4>
+
+This is useful to show welcome message to the new user by showing his referrer name and profile picture. use "avclk" received in STEP-3 to complete this call.
 
 <b>Route</b>
 <pre><code>GET /v1/getreferrer/{avClick}
@@ -107,15 +117,8 @@ v1/getreferrer/4eb5b6038e6953061522a88342a915bfa2af1567245c34038c2831ee88479ec7
 * <b>profileimage</b> —  Profile picture of the Referrer
 * <b>successcode</b> — status of the API call, 0 -  Fail & 1 - Success
 
-<H4>STEP 3 - Using share URL to Invite</H4>
+<H4>STEP 4 - Register Conversion Event</H4>
 
-Use the share URL received in STEP-1 and append it to the share message, while inviting the friends.
+After successful completion of "registerwebuser" API call, you are ready to send the conversion event.
 
-<b>Example message:</b> "Register with xyz and earn $10 reward, use my referral link to get it: http://r.appvirality.com/CxRTY"
-
-
-
- 
-
-
-
+Please visit the API documentation [STEP - 7](https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#7-register-conversion-event) on how to Register Conversion event.
