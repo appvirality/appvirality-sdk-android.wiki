@@ -91,7 +91,13 @@ v1/getreferrer/4eb5b6038e6953061522a88342a915bfa2af1567245c34038c2831ee88479ec7
 #####<b>Sample Response:</b>
 
 ```json
-{"name":"my Name","email":"mymail@domain.com","shortcode":"67bvc","profileimage":null,"successcode":1}
+{
+"name":"my Name",
+"email":"mymail@domain.com",
+"shortcode":"67bvc",
+"profileimage":null,
+"successcode":1
+}
 ```
 #####<b>Response Parameters:</b>
 
