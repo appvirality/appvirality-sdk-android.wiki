@@ -38,11 +38,11 @@ Content-Type application/json
 "avClick":"ae5751d8f7cc2f87c75ab7fb52eb21cd4d977bf184956a15522339c55eb1713d",
 "EmailId":"myemail@domain.com",
 "AppUserName":"Myname",
-"UserIdInstore":"HYD78890"
-"ProfileImage":"http://mywebsite.com/images/profile.png"
-"Phone":"000-000-0000"
-"city":"Hyderabad"
-"state":"Telangana"
+"UserIdInstore":"HYD78890",
+"ProfileImage":"http://mywebsite.com/images/profile.png",
+"Phone":"000-000-0000",
+"city":"Hyderabad",
+"state":"Telangana",
 "country":"India"
 }
    
