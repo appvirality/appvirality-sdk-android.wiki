@@ -39,7 +39,7 @@ Content-Type application/json
 
 * <b>apikey</b> —  API Key of the App, get this from Dashboard > App Details
 * <b>privatekey</b> — Private key for API requests, get this from Dashboard > App Details > Change Settings > Advanced Settings
-* <b>avClick</b> — Query string paramter "avclk" value, this will be available if a user visits your website by clicking on referral link.
+* <b>avClick</b> — AppVirality Click ID, this is query string parameter "avclk" value, this will be available if a user visits your website by clicking on referral link.
 * <b>EmailId</b> — User Email Address, with which he has signed up.
 * <b>AppUserName</b> — Name of the User
 * <b>UserIdInstore</b> — This is the ID with which you recognize the user uniquely in your store.
@@ -74,7 +74,34 @@ Content-Type application/json
 
 This is useful to show welcome message to the new user by showing his referrer name and profile picture.
 
-<H4>STEP 3 - Using shareURL to Invite</H4>
+<b>Route</b>
+<pre><code>GET /v1/getreferrer/{avClick}
+
+Content-Type application/json
+</code></pre>
+
+#####<b>Sample Input:</b>
+
+v1/getreferrer/4eb5b6038e6953061522a88342a915bfa2af1567245c34038c2831ee88479ec7
+
+#####<b>Input Parameters:</b>
+
+* <b>avClick</b> —  AppVirality Click ID, this is query string parameter "avclk" value, this will be available if a user visits your website by clicking on referral link.
+
+#####<b>Sample Response:</b>
+
+```json
+{"name":"my Name","email":"mymail@domain.com","shortcode":"67bvc","profileimage":null,"successcode":1}
+```
+#####<b>Response Parameters:</b>
+
+* <b>name</b> —  Name of the referrer
+* <b>email</b> — Email of the Referrer
+* <b>shortcode</b> — Referrer shortcode
+* <b>profileimage</b> —  Profile picture of the Referrer
+* <b>successcode</b> — status of the API call, 0 -  Fail & 1 - Success
+
+<H4>STEP 3 - Using share URL to Invite</H4>
 
 Use the share URL received in STEP-1 and append it to the share message, while inviting the friends.
 
@@ -83,7 +110,6 @@ Use the share URL received in STEP-1 and append it to the share message, while i
 
 
  
-
 
 
 
