@@ -15,20 +15,6 @@ Once user EmailID is available, please call AppVirality API to generate his refe
 Content-Type application/json
 </code></pre>
 
-#####<b>Input Parameters:</b>
-
-* <b>apikey</b> —  API Key of the App, get this from Dashboard > App Details
-* <b>privatekey</b> — Private key for API requests, get this from Dashboard > App Details > Change Settings > Advanced Settings
-* <b>avClick</b> — Query string paramter "avclk" value, this will be available if a user visits your website by clicking on referral link.
-* <b>EmailId</b> — User Email Address, with which he has signed up.
-* <b>AppUserName</b> — Name of the User
-* <b>UserIdInstore</b> — This is the ID with which you recognize the user uniquely in your store.
-* <b>ProfileImage</b> — User profile picture URL, required to personalize the referral messages.
-* <b>Phone</b> — User mobile Number
-* <b>city</b> — User current City
-* <b>state</b> — User current State
-* <b>country</b> — User current Country
-
 #####<b>Sample Input:</b>
 
 ```json
@@ -49,14 +35,19 @@ Content-Type application/json
 ```
 <b>NOTE - </b> Query string parameter "avClick" will be available if the user visited the website by clicking on referral link. This click ID is used to identify the referrer for this user. 
 
-#####<b>Response Parameters:</b>
+#####<b>Input Parameters:</b>
 
-* <b>userkey</b> —  User key for the App, it is required to make the API calls
-* <b>shareurl</b> — Email of the Referrer
-* <b>shortcode</b> — Name of the Referrer
-* <b>isExistingUser</b> —  Set this as True, if you identify the user as existing user(this is useful if you don't want to reward existing users)
-* <b>hasReferrer</b> — This will be "True" is the user has a referrer.
-* <b>successcode</b> — status of the API call, 0 -  Fail & 1 - Success
+* <b>apikey</b> —  API Key of the App, get this from Dashboard > App Details
+* <b>privatekey</b> — Private key for API requests, get this from Dashboard > App Details > Change Settings > Advanced Settings
+* <b>avClick</b> — Query string paramter "avclk" value, this will be available if a user visits your website by clicking on referral link.
+* <b>EmailId</b> — User Email Address, with which he has signed up.
+* <b>AppUserName</b> — Name of the User
+* <b>UserIdInstore</b> — This is the ID with which you recognize the user uniquely in your store.
+* <b>ProfileImage</b> — User profile picture URL, required to personalize the referral messages.
+* <b>Phone</b> — User mobile Number
+* <b>city</b> — User current City
+* <b>state</b> — User current State
+* <b>country</b> — User current Country
 
 #####<b>Sample Response:</b>
 
@@ -70,3 +61,12 @@ Content-Type application/json
 "successcode":1
 }
 ```
+#####<b>Response Parameters:</b>
+
+* <b>userkey</b> —  User key for the App, it is required to make the API calls
+* <b>shareurl</b> — Email of the Referrer
+* <b>shortcode</b> — Name of the Referrer
+* <b>isExistingUser</b> —  Set this as True, if you identify the user as existing user(this is useful if you don't want to reward existing users)
+* <b>hasReferrer</b> — This will be "True" is the user has a referrer.
+* <b>successcode</b> — status of the API call, 0 -  Fail & 1 - Success
+
