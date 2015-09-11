@@ -59,6 +59,7 @@ Content-Type application/json
 
 #####<b>Sample Response:</b>
 
+```json
 {
 "userkey":"04b5c3779e3d4abbac53a50900d64e78",
 "shareurl":"http:\/\/r.appvirality.com\/67bfc",
@@ -67,3 +68,4 @@ Content-Type application/json
 "hasReferrer":true,
 "successcode":1
 }
+```
