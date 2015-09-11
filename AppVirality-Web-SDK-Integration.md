@@ -122,3 +122,14 @@ v1/getreferrer/4eb5b6038e6953061522a88342a915bfa2af1567245c34038c2831ee88479ec7
 After successful completion of "registerwebuser" API call, you are ready to send the conversion event.
 
 Please visit the API documentation [STEP - 7](https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#7-register-conversion-event) on how to Register Conversion event.
+
+<H4>STEP 5 - Get Referrer/Friend Balance</H4>
+
+Use this call to check the referrer available balance and under review credits. If the referrer participated in multiple campaigns, it returns multiple records with reward details for each campaign.
+
+Please visit the API documentation [STEP - 6](https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#6-get-referrerfriend-balance) on how to get user balance.
+
+<b>Live Sample :</b> [http://referral.roi2solutions.com](http://referral.roi2solutions.com)
+
+
+
