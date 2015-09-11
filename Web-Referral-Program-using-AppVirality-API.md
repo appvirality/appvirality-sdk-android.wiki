@@ -1,4 +1,4 @@
-Follow the below steps to run the referral program on Web using AppVirality API.In order to run the same referral program on both web & mobile, please use same APPKEY for all the platforms. Referral program on web purely run on user Email ID. In order to participate in the web referral program, user must be a registered user with valid Email ID. If the user is not signed up, please prompt him to signup to start referring friends.
+Follow the below steps to run the referral program on Web using AppVirality API.In order to run the same referral program on both web & mobile, please use same APPKEY for all the platforms. Referral program on web purely run on user Email ID. To participate in the web referral program, user must be a registered user with valid Email ID. If the user is not signed up, please prompt him to signup to start referring friends.
 
 <b>Base URL :</b> http://api.appvirality.com
 
