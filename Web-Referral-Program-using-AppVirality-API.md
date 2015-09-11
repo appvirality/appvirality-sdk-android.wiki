@@ -66,8 +66,8 @@ Content-Type application/json
 * <b>userkey</b> —  User key, it's required to make the API calls
 * <b>shareurl</b> — Email of the Referrer
 * <b>shortcode</b> — Name of the Referrer
-* <b>isExistingUser</b> —  Set this as True, if you identify the user as existing user(this is useful if you don't want to reward existing users)
-* <b>hasReferrer</b> — This will be "True" is the user has a referrer.
+* <b>isExistingUser</b> —  This will be True, if the user is already registered with Appvirality.
+* <b>hasReferrer</b> — This will be "True" if the user has a referrer.
 * <b>successcode</b> — status of the API call, 0 -  Fail & 1 - Success
 
 <H4>STEP 2 - Using share URL to Invite</H4>
