@@ -38,6 +38,7 @@ Content-Type application/json</code></pre>
   * <b>reward_description</b> — Description provided for reward in case of reward type Other.
   * <b>couponcode</b> — Coupon code dispatched to Friend as a reward. Only when the Reward type is coupon.
   * <b>expires</b> — Coupon expiry date.
+  * <b>platform</b> — User platform (Android, iOS, Android, Web, Unknown).
 * <b>referrer</b> — Object that consists Referrer details along with his reward information 
   * <b>participantid</b> —  Campaign Participant ID of Referrer
   * <b>emailid</b> — Email of the Referrer
@@ -49,9 +50,10 @@ Content-Type application/json</code></pre>
   * <b>reward_unit</b> — Currency Unit of the Reward
   * <b>reward_description</b> — Description provided for reward in case of reward type Other.
   * <b>reviewperiod</b> — No of days set as Review Period for Campaign.
+  * <b>platform</b> — User platform (Android, iOS, Android, Web, Unknown).
 
 #####<b>Sample Payload</b>
-<pre><code>
+```json
 {
  "securekey":"samplessecurekey",
  "success":true,
@@ -72,7 +74,8 @@ Content-Type application/json</code></pre>
     "reward_unit":"Rs",
     "reward_description":null,
     "couponcode":null,
-    "expires":null},
+    "expires":null,
+    "platform":"Android"},
  "referrer":{
     "participantid":"195640",
     "emailid":"ref.rj@hotmail.com",
@@ -83,10 +86,11 @@ Content-Type application/json</code></pre>
     "amount":"10",
     "reward_unit":"Rs",
     "reward_description":null,
-    "reviewperiod":"0"},
+    "reviewperiod":"0",
+    "platform":"iOS"},
  "message":null
 }
-</code></pre>
+```
 
 #### 2) <b>On Rewarding Friend (Friend Reward WebHook URL) </b> 
 
