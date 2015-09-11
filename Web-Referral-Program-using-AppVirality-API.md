@@ -39,7 +39,7 @@ Content-Type application/json
 
 * <b>apikey</b> —  API Key of the App, get this from Dashboard > App Details
 * <b>privatekey</b> — Private key for API requests, get this from Dashboard > App Details > Change Settings > Advanced Settings
-* <b>avClick</b> — AppVirality Click ID, this is query string parameter "avclk" value, this will be available if a user visits your website by clicking on referral link.
+* <b>avClick</b> — AppVirality Click ID, this is query string parameter "avclk" value, this will be available if a user visits your website by clicking on referral link. If the user is already registered with you don't send this parameter.
 * <b>EmailId</b> — User Email Address, with which he has signed up.
 * <b>AppUserName</b> — Name of the User
 * <b>UserIdInstore</b> — This is the ID with which you recognize the user uniquely in your store.
