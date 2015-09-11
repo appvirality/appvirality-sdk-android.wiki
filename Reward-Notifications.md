@@ -299,27 +299,29 @@ Add the following code block in your Application class <code>onCreate()</code> m
   * <b>expires</b> — Coupon expiry date.
 
 <b>Sample Referrer Reward Payload:</b>
-
-{<br/>
-"success": true,<br/>
-"emailid": null,<br/>
-"name": null,<br/>
-"storeuserid": null,<br/>
-"rewards": [<br/>
-{<br/>
-"campaignid": "64",<br/>
-"campaignname": "campaign"<br/>
-"participantid": "76607",<br/>
-"rewardid": "3239",<br/>
-"reward_type": "Coupon",<br/>
-"rewarded_date": "10-Jan-2015",<br/>
-"amount": "50",<br/>
-"reward_unit": "Rs",<br/>
-"reward_description": null,<br/>
-"couponcode": "frdesfced",<br/>
-"expires": "5-Mar-2015",<br/>
-}<br/>
-]}
+```json
+{
+   "success":true,
+   "emailid":null,
+   "name":null,
+   "storeuserid":null,
+   "rewards":[
+      {
+         "campaignid":"64",
+         "campaignname":"campaign",
+         "participantid":"76607",
+         "rewardid":"3239",
+         "reward_type":"Coupon",
+         "rewarded_date":"10-Jan-2015",
+         "amount":"50",
+         "reward_unit":"Rs",
+         "reward_description":null,
+         "couponcode":"frdesfced",
+         "expires":"5-Mar-2015"
+      }
+   ]
+}
+```
 
 <b>Reward Types: </b>
 
