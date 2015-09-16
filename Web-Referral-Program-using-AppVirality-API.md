@@ -1,12 +1,12 @@
-Follow the below steps to run the referral program on Web using AppVirality API. In order to run a referral program on both web & mobile, please use same APPKEY for all platforms. Referral program on web purely run on user Email ID. To participate in the web referral program, user must be a registered with valid Email ID and logged in. In case user is not logged in, please prompt him to signup and start referring friends.
+Follow the below mentioned steps to run the referral program on Web, using AppVirality API. In order to run a referral program on both web & mobile, kindly use the same APPKEY for all platforms. Referral program on web purely run on user Email ID. To participate in the web referral program, the user must be registered with a valid Email ID and logged in. In case user is not logged in, please prompt him to signup and start referring friends.
 
 <b>Base URL :</b> http://api.appvirality.com
 
 <H4>STEP 1 - Generating Referral Link:</H4>
 
-When a user clicks on "Invite & Earn" button on web, please check that if the user is already Signed Up or not. If not prompt him to get signed up and start referring.
+When a user clicks on "Invite & Earn" button on web, please check if the user is already ‘Logged In’ or not. If not, prompt the user to LogIn to begin referring.
 
-On Signup, call AppVirality API with user details where EmailId field is mandate. In response to the call, basic information along with his referral link is provided which is required for further communication to API.
+On Signup, call AppVirality API with user details where EmailId field is mandatory. In response to the call, basic information along with his referral link is provided, which is required for further communication with the API.
 
 
 <b>Route</b>
@@ -33,13 +33,13 @@ Content-Type application/json
 }
    
 ```
-<b>NOTE - </b> Query string parameter "avClick" will be available if the user visited the website by clicking on referral link. This click ID is used to identify the referrer for this user. 
+<b>NOTE - </b> Query string parameter "avClick" will be available if the user visited the website by clicking on the referral link. This click ID is used to identify the referrer for this user. 
 
 #####<b>Input Parameters:</b>
 
 * <b>apikey</b> —  API Key of the App, get this from Dashboard > App Details
 * <b>privatekey</b> — Private key for API requests, get this from Dashboard > App Details > Change Settings > Advanced Settings
-* <b>avClick</b> — AppVirality Click ID, this is query string parameter "avclk" value, this will be available if a user visits your website by clicking on referral link. If the user is already registered with you don't send this parameter.
+* <b>avClick</b> — AppVirality Click ID, this is query string parameter "avclk" value, this will be available if a user visits your website by clicking on the referral link. If the user is already registered with you don't send this parameter.
 * <b>EmailId</b> — User Email Address, with which he has signed up.
 * <b>AppUserName</b> — Name of the User
 * <b>UserIdInstore</b> — This is the ID with which you recognize the user uniquely in your store.
@@ -76,7 +76,7 @@ Use the share URL received in STEP-1 and append it to the share message, while i
 
 <b>Example message:</b> "Register with xyz and earn $10 reward, use my referral link to get it: http://r.appvirality.com/CxRTY"
 
-<H4>STEP 3 - Handle invite link Click & display Landing page</H4>
+<H4>STEP 3 - Handle invite link click & display landing page</H4>
 
 When a friend clicks on invite URL, AppVirality redirects the user to landing page (web URL provided in Dashboard > Edit campaign > Advanced URL configurations) with query string parameter "avclk". Store this click ID in cookie or at server side and pass the same to AppVirality during the "registerwebuser" API call i.e. STEP-1.
 
@@ -125,10 +125,9 @@ Please visit the API documentation [STEP - 7](https://github.com/appvirality/app
 
 <H4>STEP 6 - Get Referrer/Friend Balance</H4>
 
-Use this call to check the referrer available balance and under review credits. If the referrer participated in multiple campaigns, it returns multiple records with reward details for each campaign.
+Use this call to check the referrer/friend available balance and under review credits. If the user participated in multiple campaigns, it returns multiple records with reward details for each campaign.
 
 Please visit the API documentation [STEP - 6](https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#6-get-referrerfriend-balance) on how to get user balance.
 
 <b>Live Sample :</b> [http://referral.roi2solutions.com](http://referral.roi2solutions.com)
-
 
