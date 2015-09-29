@@ -191,13 +191,19 @@ Content-Type application/json
 * <b>pagenum</b> — Number of the Page. 50 records per page.
 * <b>fromdate</b> — Start date. Date format should be <b>d-MMM-yyyy H:m</b>, Timezone UTC±00 (Eg. 2-Feb-2015 2:13).
 * <b>todate</b> — End date to filter rewards (Eg. 2-Feb-2015 14:3).
-* <b>status</b> — This can be used to filter the Rewards. You can use "Distributed" / "Pending" / "All".
+* <b>status</b> — This can be used to filter the Rewards. You can use "Rewarded" / "All" / "Suspicious" / "Rejected" / "Approved" / "UnderReview".
 
 <b>Status:</b>
 
-<b>Distributed</b> — Rewards which are dispatched to the end users.
+<b>UnderReview</b> — Rewards which does not met the review period.
 
-<b>Pending</b> — Rewards which are not yet distributed.
+<b>Rewarded</b> — Rewards which are dispatched i.e. with the status "Rewarded".
+
+<b>Suspicious</b> — Rewards marked as Suspicious i.e detected by fraud detection system.
+
+<b>Rejected</b> — Rejected rewards i.e Suspicious rewards can be rejected.
+
+<b>Approved</b> — Rewards Approved but not yet Rewarded.
 
 <b>All</b> — Rewards with all the above status.
 #####<b>Sample Input:</b>
@@ -208,7 +214,7 @@ Content-Type application/json
 "pagenum":"1",<br/>
 "fromdate":null,<br/>
 "todate":"2-Feb-2015 2:13",<br/>
-"status":"Pending"<br/>
+"status":"Approved"<br/>
 }<br/>
    
 
@@ -225,7 +231,7 @@ Content-Type application/json
 * <b>rewardid</b> — Reward ID , to Track the Reward and Distribution
 * <b>reward_type</b> — Type of Reward (Coupon, InstoreCredits,Other)
 * <b>rewarded_date</b> — Reward Initiated Date
-* <b>status</b> — Approved / Pending, lets you know whether reward is processed at your end or not.
+* <b>status</b> — Rewarded / Suspicious / Approved / UnderReview / Rejected, lets you know state of reward.
 * <b>amount</b> — amount of money to reward (null when non-monetary incentive is used)
 * <b>reward_unit</b> — Currency Unit of the Reward
 * <b>couponcode</b> — Coupon code dispatched to Friend as a reward. Only when the Reward type is coupon.
@@ -267,7 +273,7 @@ Content-Type application/json
 "rewardid":"3323",<br/>
 "reward_type":"Coupon",<br/>
 "rewarded_date":"1-Mar-2015 10:19:30",<br/>
-"status":"Pending",<br/>
+"status":"Approved",<br/>
 "amount":"5",<br/>
 "reward_unit":"$",<br/>
 "couponcode":"FRIEND5",<br/>
