@@ -254,7 +254,7 @@ Content-Type application/json
 "rewardid":"3324",<br/>
 "reward_type":"Coupon",<br/>
 "rewarded_date":"1-Mar-2015 10:25:24",<br/>
-"status":"Approved",<br/>
+"status":"Rewarded",<br/>
 "amount":"5",<br/>
 "reward_unit":"$",<br/>
 "couponcode":"FRIEND5",<br/>
@@ -276,8 +276,8 @@ Content-Type application/json
 "status":"Approved",<br/>
 "amount":"5",<br/>
 "reward_unit":"$",<br/>
-"couponcode":"FRIEND5",<br/>
-"expires":"31-Mar-2015",<br/>
+"couponcode":null,<br/>
+"expires":null,<br/>
 "rewarddetails":null<br/>
 }<br/>
 ],<br/>
