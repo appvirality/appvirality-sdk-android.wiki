@@ -190,7 +190,7 @@ AppviralityUI.showGrowthHack(MainActivity.this, AppviralityUI.GH.Word_of_Mouth);
 
 NOTE: This method will check for growth hack campaigns and launches the selected growth hack by showing the loading spinner.
 
-<b>Clean Up:</b>
+#### Clean Up
 
 Now , Little clean up. Call <b>AppviralityUI.onStop()</b> in your Activity <b>onStop()</b> method. this is required if you are using <b>AppviralityUI.showGrowthHack</b> 
 ```java
