@@ -98,6 +98,11 @@ Add the following lines to your AndroidManifest.xml within the
 
 &lt;/manifest&gt;
 </code></pre>
+
+#### Adding Install Referrer Receiver
+
+Add the following code block in your manifest file Application Tag.
+
 ```java
 <receiver android:name="com.appvirality.android.AppviralityInstallReferrerReceiver" android:exported="true">
    			<intent-filter>
@@ -105,6 +110,7 @@ Add the following lines to your AndroidManifest.xml within the
    			</intent-filter>
 		</receiver>
 ```
+NOTE: If you want to have multiple install receiver in your App, please go through the documentation [here](https://github.com/appvirality/appvirality-sdk-android/wiki/Using-Multiple-Android-Install-Referrers). 
 <H4>STEP 6 - Initializing the Appvirality SDK</H4>
 
 1) IMP: Before start using AppVirality features, Initialize the AppVirality SDK by calling <b>AppviralityAPI.init</b> in <b>onCreate()</b> method of your application Splash Activity class.  
