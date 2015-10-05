@@ -17,7 +17,7 @@ This applies for Gradle based projects. Add the following dependency to your <b>
 ```java
 dependencies {
 
-    compile 'com.appvirality:AppviralityUI:1.1.13'
+    compile 'com.appvirality:AppviralityUI:1.1.13+'
 
 }
 ```
@@ -178,6 +178,17 @@ AppviralityUI.showGrowthHack(MainActivity.this, AppviralityUI.GH.Word_of_Mouth);
 ```
 
 NOTE: This method will check for growth hack campaigns and launches the selected growth hack by showing the loading spinner.
+
+<b>Clean Up:</b>
+
+Now , Little clean up. Call <b>AppviralityUI.onStop()</b> in your Activity <b>onStop()</b> method. this is required if you are using <b>AppviralityUI.showGrowthHack</b> 
+```java
+@Override
+	protected void onPause() {
+	    super.onPause();
+	    AppviralityUI.onStop();
+	}
+```
 
 [OR]
 
