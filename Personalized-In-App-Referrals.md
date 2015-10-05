@@ -82,23 +82,22 @@ NOTE: Don't forget to replace the key "02e1r5e99b94f56t69f42a32a00d2e7ff" with y
 Add the following lines to your AndroidManifest.xml within the 
 <code>&lt;manifest...&gt;</code>
 
-<pre><code>
-&lt;manifest...&gt;
+```java
+<manifest..>
+   <uses-sdk android:minSdkVersion="8" android:targetSdkVersion="19" />
 
-   &lt;uses-sdk android:minSdkVersion="8" android:targetSdkVersion="19" /&gt;
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />  
+    <!-- Optional permissions. GET_ACCOUNTS is used to pre-populate customer's email in form fields. -->
+    <uses-permission android:name="android.permission.GET_ACCOUNTS" />
+    <!-- Optional permissions. WRITE_EXTERNAL_STORAGE is used to improve the performance by storing campaign images. -->
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <application..>
 
-    &lt;uses-permission android:name="android.permission.INTERNET" /&gt;
-    &lt;uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" /&gt;  
-    &lt;!-- Optional permissions. GET_ACCOUNTS is used to pre-populate customer's email in form fields. --&gt;
-    &lt;uses-permission android:name="android.permission.GET_ACCOUNTS" /&gt;
-    &lt;!-- Optional permissions. WRITE_EXTERNAL_STORAGE is used to improve the performance by storing campaign images. --&gt;
-    &lt;uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" /&gt;
-    
-     <application.../&gt;
+  </application>
 
-&lt;/manifest&gt;
-</code></pre>
-
+</manifest>
+```
 #### Adding Install Referrer Receiver
 
 Add the following code block in your manifest file Application Tag.
