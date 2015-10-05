@@ -98,7 +98,13 @@ Add the following lines to your AndroidManifest.xml within the
 
 &lt;/manifest&gt;
 </code></pre>
-
+```java
+<receiver android:name="com.appvirality.android.AppviralityInstallReferrerReceiver" android:exported="true">
+   			<intent-filter>
+       			<action android:name="com.android.vending.INSTALL_REFERRER" />
+   			</intent-filter>
+		</receiver>
+```
 <H4>STEP 6 - Initializing the Appvirality SDK</H4>
 
 1) IMP: Before start using AppVirality features, Initialize the AppVirality SDK by calling <b>AppviralityAPI.init</b> in <b>onCreate()</b> method of your application Splash Activity class.  
