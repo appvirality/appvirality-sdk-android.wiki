@@ -150,7 +150,25 @@ AppviralityAPI.UserDetails.setInstance(getApplicationContext())
 .isExistingUser(false)
 .setPushRegID("User-Push-Registration-ID")
 .Update();
+
 ```
+
+(OR)
+
+```java
+AppviralityAPI.UserDetails.setInstance(getApplicationContext())
+		.setUserEmail("mytr@gmail.com")
+		.isExistingUser(true)
+		.Update(new AppviralityAPI.UpdateUserDetailsListner() {		
+			@Override
+			public void onSuccess(boolean isSuccess) {
+				Log.i("AppViralitySDK","Update UserDetails Status : " + isSuccess);
+			}
+		});
+```
+Use callback method if you are looking for updateuserDetails response.
+
+
 
 * <b>setUserEmail</b> —  email of the user.
 * <b>setUserName</b> — First Name of the user, required to personalize the referral messages.
