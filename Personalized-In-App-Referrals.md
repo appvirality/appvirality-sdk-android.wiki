@@ -166,7 +166,7 @@ AppviralityAPI.UserDetails.setInstance(getApplicationContext())
 			}
 		});
 ```
-Use callback method if you are looking for updateuserDetails response.
+Use above callback method if you are looking for updateuserDetails response.
 
 
 
