@@ -1,5 +1,7 @@
 #### Current Version - [1.1.16](https://github.com/appvirality/AppVirality-Android-SDK)
 
+#### Version - 1.1.8
+
 ###### Major Changes:
 
 - Push Notifications.
