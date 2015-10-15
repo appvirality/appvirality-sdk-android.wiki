@@ -157,8 +157,8 @@ AppviralityAPI.UserDetails.setInstance(getApplicationContext())
 
 ```java
 AppviralityAPI.UserDetails.setInstance(getApplicationContext())
-		.setUserEmail("mytr@gmail.com")
-		.isExistingUser(true)
+		.setUserEmail("test@gmail.com")
+		.isExistingUser(false)
 		.Update(new AppviralityAPI.UpdateUserDetailsListner() {		
 			@Override
 			public void onSuccess(boolean isSuccess) {
