@@ -1,4 +1,40 @@
-#### Current Version - [1.1.17](https://github.com/appvirality/AppVirality-Android-SDK)
+#### Current Version - [1.1.18](https://github.com/appvirality/AppVirality-Android-SDK)
+
+#### Version - 1.1.18
+
+###### Major Changes:
+
+1. Included time-stamp with SaveConversion events.
+2. Hidden androidlav folder from Android image gallery.
+3. Handled repeated AppUserStats call.
+
+#### Version - 1.1.17
+
+###### Major Changes:
+
+1. Added Static variable to receive Install Referrer to over come the delay.
+2. Fixes
+
+#### Version - 1.1.16
+
+###### Major Changes:
+
+1. Added Update User Details callback.
+2. Fixes
+
+#### Version - 1.1.15
+
+###### Major Changes:
+
+1. Handled Install Referrer broadcast Delay.
+2. Fixes
+
+#### Version - 1.1.14
+
+###### Major Changes:
+
+1. Bug Fixes and Install Referrer Included for 100% attribution.
+2. Fixes
 
 #### Version - 1.1.8
 
