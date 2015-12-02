@@ -74,7 +74,7 @@ Add the following lines to your AndroidManifest.xml within the
 
 AppVirality Uses Google Install Referrer for attribution as a fallback, In addition to Device finger printing.
 
-Add the following code block in your manifest file Application Tag.
+Add the following code block if you don't have <b>INSTALL_REFERRER</b> in your manifest file Application Tag.
 
 ```java
 <receiver android:name="com.appvirality.android.AppviralityInstallReferrerReceiver" android:exported="true">
@@ -83,7 +83,33 @@ Add the following code block in your manifest file Application Tag.
    			</intent-filter>
 		</receiver>
 ```
-NOTE: If you have multiple install receiver in your App, please go through the documentation [here](https://github.com/appvirality/appvirality-sdk-android/wiki/Using-Multiple-Android-Install-Referrers). 
+<b>NOTE:</b> If you have multiple install receiver in your App, please go through the documentation [here](https://github.com/appvirality/appvirality-sdk-android/wiki/Using-Multiple-Android-Install-Referrers). 
+
+If you already have <b>INSTALL_REFERRER</b> broadcast receiver, use following code block in your Receiver:
+
+```java
+public class AppviralityInstallReferrerReceiver extends BroadcastReceiver {
+	@Override
+	public void onReceive(Context context, Intent intent) {
+		
+		try {
+			final Bundle extras = intent.getExtras();
+			if (extras != null) {
+				extras.containsKey(null);
+			}
+		} catch (final Exception e) {
+			return;
+		}
+		
+		if (!intent.getAction().equals("com.android.vending.INSTALL_REFERRER")) {
+			return;
+		}
+
+		String referrer = intent.getStringExtra("referrer");
+		AppviralityAPI.setBroadcastReferrerString(context, referrer);
+	}
+}
+```
 
 <H4>STEP 4 - Initialising the AppVirality SDK</H4>
 
