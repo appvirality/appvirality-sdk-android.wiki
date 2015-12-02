@@ -140,11 +140,9 @@ AppviralityAPI.UserDetails.setInstance(getApplicationContext())
 * <b>setProfileImage</b> — User profile picture URL, required to personalize the referral messages. 
 * <b>isExistingUser</b> — Set this as True, if you identify the user as existing user(this is useful if you don't want to reward existing users).
 
-<b>Set "isExistingUser" property only on first App launch i.e. only once. On subsequent launches please don't set this property. At any point of time if you set this property to "True" all the existing user rewards will be set to "Rejected" state. Request to use this property carefully.</b>
+###### Set "isExistingUser" property only on first App launch i.e. only once. On subsequent launches please don't set this property. At any point of time if you set this property to "True" all the existing user rewards will be set to "Rejected" state. Request to use this property carefully.
 
-* <b>setPushRegID</b> — Provide user push registration id, if you have already registered for push notifications with GCM. If you don't have the push registration id, you can use "com.appvirality.GCMRegistration.registerGCM(getApplicationContext())" to get the push token and updates to AppVirality.
-
-Help : [Configuring Push notification](https://github.com/appvirality/appvirality-sdk-android/wiki/Android-Push-Notification-Configuration)
+* <b>setPushRegID</b> — Unique id assigned to the device by your Push Notification Service. Providing this helps AppVirality in sending Push Notifications to Users. Please find the help to [Configure Push Notifications](https://github.com/appvirality/appvirality-sdk-android/wiki/Android-Push-Notification-Configuration) using GCM.
 
 <b>NOTE:</b> Please update user details before sending any conversion event. This will ensure that the correct user details will be used to send reward notification.Upon successful conversion, web-hook will get fired with the provide user details.
 
