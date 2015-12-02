@@ -4,11 +4,13 @@ AppVirality SDK Integration Steps
 <H3>Introduction:</H3>
 AppVirality is a Plug and Play Growth Hacking Toolkit for Mobile Apps.
 
-It helps app developers to identify and implement the right growth hacks, within seconds, without any coding. We provide easy to integrate SDK's for various platforms that include Android, iOS and Windows Phone.
+It helps app developers to identify and implement the right growth hack, within seconds & without any coding. We provide easy to integrate SDK's for various platforms that include Android & [iOS](https://github.com/appvirality/AppVirality-iOS-SDK).
 
 AppVirality Android SDK supports from Android (API level 8) and higher.
 
 Throughout the document, invitation sender will be called as "Referrer" and receiver will be called as "Friend".
+
+<H4>STEP 1 - Getting Started:</H4>
 
 # Using Gradle
 
@@ -17,48 +19,20 @@ This applies for Gradle based projects. Add the following dependency to your <b>
 ```java
 dependencies {
 
-    compile 'com.appvirality:AppviralityUI:1.1.17+'
+    compile 'com.appvirality:AppviralityUI:1.1.18+'
 
 }
 ```
 
-##### Download SDK:
+(or)
+
+To customise the UI,please download the SDK source from here. 
+
+##### Download SDK Source:
+
 AppVirality SDK source for Android Studio can be downloaded from [here](https://github.com/appvirality/AppVirality-Android-SDK/archive/master.zip) , this includes test App.
 
-NOTE: Please Continue integration steps from [STEP 4](https://github.com/appvirality/appvirality-sdk-android/wiki/Personalized-In-App-Referrals#step-4---set-up-your-appvirality-keys)
-
-# Using Eclipse
-
-<H4>STEP 1 - Getting Started:</H4>
-
-##### Download SDK:
-1) Download the latest AppVirality SDK from [here](https://github.com/appvirality/AppVirality-Android-SDK/archive/master.zip) and unzip the archive into your workspace.
-
-2) We have provided the SDK in the form of a <b>Library Project</b>. Simply import the project <b>AppViralityUI</b> using the option 
-
-<b>File -> Import -> Existing Android Code into Workspace</b>
-
-NOTE: If your IDE complains that the project already exists, select the 'Copy projects into workspace' option while importing the library.
-
-<H4>STEP 2 - Adding AppVirality Library Project Reference to your application project</H4>
-
-1) Right click on your project and select Properties.
-
-2) Add the <b>AppViralityUI</b> Android library project to your application project.
-
-![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/pr_Addreference.jpg?raw=true "Add AppViralityUI Library Project to your Application")
-
-<H4>STEP 3 - Configure Your Application Project Properties</H4>
-
-1) Open the file named <b>project.properties</b> under your application project.
-
-![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/pr-ProjectProperties1_with_border.jpg?raw=true "Add AppViralityUI Library Project to your Application")
-
-2) Add the property <b>manifestmerger.enabled=true</b>
-
-![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/pr-ProjectProperties2_with_border.jpg?raw=true "Add AppViralityUI Library Project to your Application")
-
-<H4>STEP 4 - Set up your AppVirality Keys</H4>
+<H4>STEP 2 - Set up your AppVirality Keys</H4>
 
 1) Once you've registered with Appvirality.com and add a new app, you will be given an App key.
 
@@ -77,7 +51,7 @@ appvirality.appkey = 02e1r5e99b94f56t69f42a32a00d2e7ff
 
 NOTE: Don't forget to replace the key "02e1r5e99b94f56t69f42a32a00d2e7ff" with your App Key.
 
-<H4>STEP 5 - Configure your AndroidManifest.xml</H4>
+<H4>STEP 3 - Configure your AndroidManifest.xml</H4>
 
 Add the following lines to your AndroidManifest.xml within the 
 <code>&lt;manifest...&gt;</code>
@@ -110,7 +84,7 @@ Add the following code block in your manifest file Application Tag.
 		</receiver>
 ```
 NOTE: If you want to have multiple install receiver in your App, please go through the documentation [here](https://github.com/appvirality/appvirality-sdk-android/wiki/Using-Multiple-Android-Install-Referrers). 
-<H4>STEP 6 - Initializing the Appvirality SDK</H4>
+<H4>STEP 4 - Initializing the Appvirality SDK</H4>
 
 1) IMP: Before start using AppVirality features, Initialize the AppVirality SDK by calling <b>AppviralityAPI.init</b> in <b>onCreate()</b> method of your application Splash Activity class.  
   (preferably in your Splash Activity or Main Activity, so that your campaigns will be ready in the background by the time your app gets loaded. This ensures smooth user experience). This method will initialize the process of getting campaigns from server asynchronously, without effecting the user experience.
@@ -140,25 +114,15 @@ Set user identity to recognize the user same as your back end system. It is requ
 
 ```java
 AppviralityAPI.UserDetails.setInstance(getApplicationContext())
-.setUserEmail("emailid")
-.setUserName("name")
-.setUseridInStore("storeId")
-.setProfileImage("userProfileUrl")
-.setCountry("Country")
-.setState("State")
-.setCity("City")
-.isExistingUser(false)
-.setPushRegID("User-Push-Registration-ID")
-.Update();
-
-```
-
-(OR)
-
-```java
-AppviralityAPI.UserDetails.setInstance(getApplicationContext())
-		.setUserEmail("test@gmail.com")
-		.isExistingUser(false)
+                .setUserEmail("emailid")
+                .setUserName("name")
+                .setUseridInStore("storeId")
+                .setProfileImage("userProfileUrl")
+                .setCountry("Country")
+                .setState("State")
+                .setCity("City")
+                .isExistingUser(false)
+                .setPushRegID("User-Push-Registration-ID")
 		.Update(new AppviralityAPI.UpdateUserDetailsListner() {		
 			@Override
 			public void onSuccess(boolean isSuccess) {
@@ -167,8 +131,6 @@ AppviralityAPI.UserDetails.setInstance(getApplicationContext())
 		});
 ```
 Use above callback method if you are looking for updateuserDetails response.
-
-
 
 * <b>setUserEmail</b> —  email of the user.
 * <b>setUserName</b> — First Name of the user, required to personalize the referral messages.
@@ -182,7 +144,7 @@ Use above callback method if you are looking for updateuserDetails response.
 
 NOTE: Please update user details before sending any conversion events. This will ensure that the correct user email will be used to send reward notification.
 
-<H4>STEP 7 - [Optional] Personalized Welcome Screen</H4>
+<H4>STEP 5 - [Optional] Personalized Welcome Screen</H4>
 
 Personalized welcome screen will be shown to new users (Friend / receiver). You can have a welcome message that includes referrer photograph, reward amount and claim options (such as SignUp or Email Gating etc). By default AppVirality generates a compelling welcome message, based on your campaign configuration settings on Dashboard. You can change this default welcome message any time in your AppVirality dashboard(i.e Left side menu > Landing Pages > textbox under the label "Welcome Intent Configuration Message").
 
@@ -195,7 +157,7 @@ NOTE: Replace "MyActivity" with your Activity Class Name.
 <b>Example:</b>
 
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/welcome-activity.jpg?raw=true)
-<H4>STEP 8 - Launching Growth Hack</H4>
+<H4>STEP 6 - Launching Growth Hack</H4>
 
 In-App referral growth hack can be launched in 3 different ways. You can use any / all of these 3 options to launch the growth hack.
 
@@ -277,7 +239,7 @@ Now , Little clean up. Call <b>AppviralityAPI.onStop()</b> in your Activity <b>o
 	}
 ```
 
-<H4>STEP 9 - [Optional] Call Backs on Referrer/Friend Reward</H4>
+<H4>STEP 7 - [Optional] Call Backs on Referrer/Friend Reward</H4>
 
 You will receive call backs on successful conversion(i.e. on successful referral). please follow the integration steps given below to receive the Client-Side(In App) or Server-Side(Webhook) call backs.
 
@@ -286,7 +248,7 @@ This is required if you want to reward the users with in-store credits or Custom
 [Referrer/Friend Rewards and Conversion Notifications](https://github.com/appvirality/appvirality-sdk-android/wiki/Reward-Notifications)
 
 
-<H4>STEP 10 - Register Events</H4>
+<H4>STEP 8 - Register Events</H4>
 
 Registering Events are very important to reward your participants (Referrer/Friend) in case of a successful event. Also to calculate the LTV of participant (Referrer/Friend), Tip: Identify top influencer's and make most of their network.
 
