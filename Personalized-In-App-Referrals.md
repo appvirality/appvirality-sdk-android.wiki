@@ -26,7 +26,7 @@ dependencies {
 
 (or)
 
-To customise the UI,please download the SDK source from here. 
+Please download the SDK source to customise the UI. 
 
 ##### Download SDK Source:
 
