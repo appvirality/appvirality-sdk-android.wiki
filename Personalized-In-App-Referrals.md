@@ -91,20 +91,6 @@ If you already have <b>INSTALL_REFERRER</b> broadcast receiver, use following co
 public class AppviralityInstallReferrerReceiver extends BroadcastReceiver {
 	@Override
 	public void onReceive(Context context, Intent intent) {
-		
-		try {
-			final Bundle extras = intent.getExtras();
-			if (extras != null) {
-				extras.containsKey(null);
-			}
-		} catch (final Exception e) {
-			return;
-		}
-		
-		if (!intent.getAction().equals("com.android.vending.INSTALL_REFERRER")) {
-			return;
-		}
-
 		String referrer = intent.getStringExtra("referrer");
 		AppviralityAPI.setBroadcastReferrerString(context, referrer);
 	}
