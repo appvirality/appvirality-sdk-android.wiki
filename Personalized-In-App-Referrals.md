@@ -142,7 +142,7 @@ AppviralityAPI.UserDetails.setInstance(getApplicationContext())
 
 <b>Set "isExistingUser" property only on first App launch i.e. only once. On subsequent launches please don't set this property. At any point of time if you set this property to "True" all the existing user rewards will be set to "Rejected" state. Request to use this property carefully.</b>
 
-* <b>setPushRegID</b> — Provide user push registration id, if you have already registered for push notifications with GCM. If don't have the push registration id you can use "com.appvirality.GCMRegistration.registerGCM(getApplicationContext())" to register now, this method will obtain the push registration id and also updates Appvirality with the details required to send the push notification.
+* <b>setPushRegID</b> — Provide user push registration id, if you have already registered for push notifications with GCM. If don't have the push registration id you can use "com.appvirality.GCMRegistration.registerGCM(getApplicationContext())" to get the push token and updates to AppVirality.
 
 Help : [Configuring Push notification](https://github.com/appvirality/appvirality-sdk-android/wiki/Android-Push-Notification-Configuration)
 
