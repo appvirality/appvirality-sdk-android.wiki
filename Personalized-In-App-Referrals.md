@@ -89,7 +89,7 @@ NOTE: If you have multiple install receiver in your App, please go through the d
 
 <H4>STEP 4 - Initialising the AppVirality SDK</H4>
 
-#### 1) IMP: Before start using AppVirality features, initialize the AppVirality SDK by calling <b>AppviralityAPI.init</b> in <b>onCreate()</b> method of your application Splash Activity class.  
+#### 1) <b>IMP: Before start using AppVirality features, initialize the AppVirality SDK by calling <b>AppviralityAPI.init</b> in <b>onCreate()</b> method of your application Splash Activity class.  </b>
 
   (preferably in your Splash Activity or Main Activity, so that your campaigns will be ready in the background by the time your app gets loaded. This ensures smooth user experience). This method will initialize the process of getting campaigns from server asynchronously, without effecting the user experience.
 
@@ -99,7 +99,7 @@ AppviralityAPI.init(getApplicationContext());
 
 NOTE: For better user experience, please call this method in very first page i.e. before showing your app initial screen. This will not effect your app launch time since the initialization process takes place in background.
 
-#### 2) <b>Identify User:</b>
+#### 2) <b>Set User Details:</b>
 
 Set user identity to recognize the user same as your backend system. Also, it is required to personalize the referral messages and welcome screen, which will be shown to new users upon app installation. (Friends shall be able to see the referrer's name and profile picture to increases conversion). We will also pass these user details through web-hooks to notify you on successful referral or conversion(install,signup or transaction..etc.)
 
