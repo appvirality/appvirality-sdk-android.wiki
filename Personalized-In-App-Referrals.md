@@ -227,16 +227,7 @@ Now , Little clean up. Call <b>AppviralityAPI.onStop()</b> in your Activity <b>o
 	}
 ```
 
-<H4>STEP 6 - [Optional] Call Backs on Referrer/Friend Reward</H4>
-
-You will receive call backs on successful conversion(i.e. on successful referral). please follow the integration steps given below to receive the Client-Side(In App) or Server-Side(Webhook) call backs.
-
-This is required if you want to reward the users with in-store credits or Custom Reward.(AppVirality will only handle the coupon distribution and other than coupons, you need to handle the reward distribution).
-
-[Referrer/Friend Rewards and Conversion Notifications](https://github.com/appvirality/appvirality-sdk-android/wiki/Reward-Notifications)
-
-
-<H4>STEP 7 - Register Events</H4>
+<H4>STEP 6 - Register Events</H4>
 
 Registering Events are very important to reward your participants (Referrer/Friend) in case of a successful event. Also to calculate the LTV of participant (Referrer/Friend), Tip: Identify top influencer's and make most of their network.
 
@@ -296,6 +287,14 @@ Some example event that you want to track and reward users are:
 "Finished_Level_5"<br>
 "Clicked_Reorder"<br>
 "Completed_Purchase"
+
+<H4>STEP 7 - [Optional] Call Backs on Referrer/Friend Reward</H4>
+
+You will receive call backs on successful conversion(i.e. on successful referral). please follow the integration steps given below to receive the Client-Side(In App) or Server-Side(Webhook) call backs.
+
+This is required if you want to reward the users with in-store credits or Custom Reward.(AppVirality will only handle the coupon distribution and other than coupons, you need to handle the reward distribution).
+
+[Referrer/Friend Rewards and Conversion Notifications](https://github.com/appvirality/appvirality-sdk-android/wiki/Reward-Notifications)
 
 
 <b>Proguard Configuration:</b>
