@@ -2,7 +2,9 @@ How to get the AppVirality UserKey of an App User?
 
 Know if the App user has a Referrer?
 
-The above two can be achieved using AppVirality API init callback.
+The above two can be achieved using AppVirality API init callback. 
+
+Use the following block to get the userkey and hasReferrer values to user [AppVirality API](https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API) calls from your server.
 
 <pre><code>
         AppviralityAPI.getInstance(getApplicationContext(), new AppviralityAPI.UserInstance() {
