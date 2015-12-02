@@ -135,13 +135,15 @@ AppviralityAPI.UserDetails.setInstance(getApplicationContext())
 
 <H4>STEP 5 - Launching Growth Hack</H4>
 
-In-App referral growth hack can be launched in 3 different ways. You can use any / all of these 3 options to launch the growth hack.
+In-App referral growth hack can be launched in 4 different ways. You can use any / all of these 3 options to launch the growth hack.
 
-<h5>Option 1 - Launch from custom button i.e from "Invite Friends" or "Refer & Earn" button on your App menu</h5>
+#### Option 1 - Launch from custom button i.e from "Invite Friends" or "Refer & Earn" button on your App menu
 
 ###### Show Custom Button(i.e. "Refer & Earn" button) only on Campaign availability
 
 You can use the following method if you want to show some label or message bar, only if there is any campaign available for the user."CampaignReadyListner" will get called irrespective of campaign availability but if campaign is not available the "onCampaignReady" shall receive "null". This is mainly useful when you want to have some control over the "Invite" or "Share" button visibility.
+
+Use below code block in onCreate of your Activity, this will get the campaign details configured on AppVirality Dashboard.
 
 ```java
 AppviralityAPI.setCampaignHandler(this, AppviralityAPI.GH.Word_of_Mouth,
@@ -159,17 +161,16 @@ CampaignHandler.setCampaignDetails(campaignDetails);
 }
 });
 ```
+Launch the GrowthHack by calling the below code block on "btnInviteFriend" button click:
 
 ```java
-// Launch the Growth Hack directly or you can launch on btnInviteFriend click event
+// Launch on btnInviteFriend click event
 CampaignHandler.showGrowthHack(Home.this, CampaignHandler.getCampiagnDetails());
 
 ```
 Tip: Let the App users know about referral program by showing mini notification or some banner to achieve great results.
 
-[OR]
-
-Add the following line in your custom button click to launch the GrowthHack.
+#### Option 2 - Launch the GrowthHack Screen directly by add the following line in custom button click event.
 ```java
 AppviralityUI.showGrowthHack(MainActivity.this, AppviralityUI.GH.Word_of_Mouth);
 ```
@@ -191,7 +192,7 @@ Now , Little clean up. Call <b>AppviralityUI.onStop()</b> in your Activity <b>on
 
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/personalized-referrals.jpg?raw=true)
 
-<h5>Option 2 - Mini notification</h5>
+<h5>Option 3 - Mini notification</h5>
 
 You can launch the GrowthHack from Mini notification. Just add the following line in the activity in which you want to show the mini notification. You can configure the Mini notification style and message from your AppVirality Dashboard. You can control the visibility of this mini notification from dashboard.(i.e. By setting launch conditions like after how many app launches you want to show the notification or after how many days of first install you want to show the notification).
 
@@ -199,7 +200,7 @@ You can launch the GrowthHack from Mini notification. Just add the following lin
 AppviralityUI.showLaunchBar(this, AppviralityUI.GH.Word_of_Mouth);
 ```
 
-<h5>Option 3 - Launch GrowthHack from Popup</h5>
+<h5>Option 4 - Launch GrowthHack from Popup</h5>
 
 You can launch the GrowthHack from popup dialog. You can configure the popup dialog message and style from AppVirality Dashboard and you need not update your app every time you make the modifications. 
 ```java
