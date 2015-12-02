@@ -314,6 +314,10 @@ You have successfully completed the "Personalized-Referral" GrowthHack integrati
 
 Sitback and watch Appvirality in action by creating the campaigns from <a href="http://growth.appvirality.com/dashboard">Appvirality Dashboard.</a>
 
+<H4>Testing Referral Program</H4>
+
+[How to Add Test Devices & Test Referral Program](https://github.com/appvirality/appvirality-sdk-android/wiki/Testing-Your-Referral-Programs)
+
 <H3>Need more Customization:</H3>
 
 Please have a look at our [Wiki page](https://github.com/appvirality/appvirality-sdk-android/wiki)
