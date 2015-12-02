@@ -175,7 +175,7 @@ AppviralityUI.showGrowthHack(MainActivity.this, AppviralityUI.GH.Word_of_Mouth);
 
 NOTE: This method will check for growth hack campaigns and launches the selected growth hack by showing the loading spinner.
 
-#### Clean Up
+###### Clean Up
 
 Now , Little clean up. Call <b>AppviralityUI.onStop()</b> in your Activity <b>onStop()</b> method. this is required if you are using <b>AppviralityUI.showGrowthHack</b> 
 ```java
@@ -185,10 +185,6 @@ Now , Little clean up. Call <b>AppviralityUI.onStop()</b> in your Activity <b>on
 	    AppviralityUI.onStop();
 	}
 ```
-
-<b>Example:</b>
-
-![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/personalized-referrals.jpg?raw=true)
 
 <h5>Option 3 - Mini notification</h5>
 
@@ -205,7 +201,7 @@ You can launch the GrowthHack from popup dialog. You can configure the popup dia
 AppviralityUI.showLaunchPopup(this, AppviralityUI.GH.Word_of_Mouth);
 ```
 
-<b>Clean Up:</b>
+####### Clean Up:
 
 Now , Little clean up. Call <b>AppviralityAPI.onStop()</b> in your Activity <b>onStop()</b> method. this is required only if you are using "Option-2" or "Option-3" in<b> STEP-8</b>
 ```java
