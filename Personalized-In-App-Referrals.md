@@ -139,6 +139,36 @@ In-App referral growth hack can be launched in 3 different ways. You can use any
 
 <h5>Option 1 - Launch from custom button i.e from "Invite Friends" or "Refer & Earn" button on your App menu</h5>
 
+###### Show Custom Button(i.e. "Refer & Earn" button) only on Campaign availability
+
+You can use the following method if you want to show some label or message bar, only if there is any campaign available for the user."CampaignReadyListner" will get called irrespective of campaign availability but if campaign is not available the "onCampaignReady" shall receive "null". This is mainly useful when you want to have some control over the "Invite" or "Share" button visibility.
+
+```java
+AppviralityAPI.setCampaignHandler(this, AppviralityAPI.GH.Word_of_Mouth,
+ new AppviralityAPI.CampaignReadyListner() {
+@Override
+public void onCampaignReady(CampaignDetails campaignDetails) {
+//campaignDetails will be null if there is no active campaigns.
+if(campaignDetails != null) {
+//Here you can set your custom button/label visibility
+//findViewById(R.id.btnInviteFriend).setVisibility(View.VISIBLE);
+
+// Now campaign details are ready, pass details to the handler
+CampaignHandler.setCampaignDetails(campaignDetails);
+}
+}
+});
+```
+
+```java
+// Launch the Growth Hack directly or you can launch on btnInviteFriend click event
+CampaignHandler.showGrowthHack(Home.this, CampaignHandler.getCampiagnDetails());
+
+```
+Tip: Let the App users know about referral program by showing mini notification or some banner to achieve great results.
+
+[OR]
+
 Add the following line in your custom button click to launch the GrowthHack.
 ```java
 AppviralityUI.showGrowthHack(MainActivity.this, AppviralityUI.GH.Word_of_Mouth);
@@ -156,34 +186,6 @@ Now , Little clean up. Call <b>AppviralityUI.onStop()</b> in your Activity <b>on
 	    AppviralityUI.onStop();
 	}
 ```
-
-[OR]
-
-###### Show Custom Button(i.e. "Refer & Earn" button) only on Campaign availability
-
-You can use the following method if you want to show some label or message bar, only if there is any campaign available for the user."CampaignReadyListner" will get irrespective of campaign availability but if campaign is not available the "onCampaignReady" shall receive "null". This is mainly useful when you want to have some control over the "Invite" or "Share" button visibility.
-
-```java
-AppviralityAPI.setCampaignHandler(this, AppviralityAPI.GH.Word_of_Mouth,
- new AppviralityAPI.CampaignReadyListner() {
-@Override
-public void onCampaignReady(CampaignDetails campaignDetails) {
-//campaignDetails will be null if there is no active campaigns.
-if(campaignDetails != null) {
-//Here you can set your custom button/label visibility
-//findViewById(R.id.btnInviteFriend).setVisibility(View.VISIBLE);
-
-// Now campaign details are ready, pass details to the handler
-CampaignHandler.setCampaignDetails(campaignDetails);
-
-// Launch the Growth Hack directly or you can launch on btnInviteFriend click event
-CampaignHandler.showGrowthHack(Home.this, CampaignHandler.getCampiagnDetails());
-}
-}
-});
-```
-
-Tip: Let the App users know about referral program by showing mini notification or some banner to achieve great results.
 
 <b>Example:</b>
 
