@@ -74,6 +74,8 @@ Add the following lines to your AndroidManifest.xml within the
 ```
 #### Adding Install Referrer Receiver
 
+AppVirality Uses Google Install Referrer for attribution as a fallback, In addition to Device finger printing.
+
 Add the following code block in your manifest file Application Tag.
 
 ```java
@@ -83,34 +85,23 @@ Add the following code block in your manifest file Application Tag.
    			</intent-filter>
 		</receiver>
 ```
-NOTE: If you want to have multiple install receiver in your App, please go through the documentation [here](https://github.com/appvirality/appvirality-sdk-android/wiki/Using-Multiple-Android-Install-Referrers). 
-<H4>STEP 4 - Initializing the Appvirality SDK</H4>
+NOTE: If you have multiple install receiver in your App, please go through the documentation [here](https://github.com/appvirality/appvirality-sdk-android/wiki/Using-Multiple-Android-Install-Referrers). 
 
-1) IMP: Before start using AppVirality features, Initialize the AppVirality SDK by calling <b>AppviralityAPI.init</b> in <b>onCreate()</b> method of your application Splash Activity class.  
+<H4>STEP 4 - Initialising the AppVirality SDK</H4>
+
+#### 1) IMP: Before start using AppVirality features, initialize the AppVirality SDK by calling <b>AppviralityAPI.init</b> in <b>onCreate()</b> method of your application Splash Activity class.  
+
   (preferably in your Splash Activity or Main Activity, so that your campaigns will be ready in the background by the time your app gets loaded. This ensures smooth user experience). This method will initialize the process of getting campaigns from server asynchronously, without effecting the user experience.
 
 ```java
 AppviralityAPI.init(getApplicationContext());
 ```
 
-
-Use the following block to get the userkey and hasReferrer values
-
-```java
- AppviralityAPI.getInstance(getApplicationContext(), new AppviralityAPI.UserInstance() {
-            @Override
-            public void onInstance(AppviralityAPI instance) {
-                String userkey = instance.getUserKey();
-                boolean isReferrer = instance.hasReferrer();
-            }
-        });
-```
-
 NOTE: For better user experience, please call this method in very first page i.e. before showing your app initial screen. This will not effect your app launch time since the initialization process takes place in background.
 
 #### 2) <b>Identify User:</b>
 
-Set user identity to recognize the user same as your back end system. It is required to personalize the referral messages and welcome screen, which will be shown to new users upon app installation. (Friends shall be able to see the referrer's name and profile picture, which increases conversions). We will also pass these user details through web-hooks to notify you on successful referral or conversion(install,signup or transaction..etc.)
+Set user identity to recognize the user same as your backend system. Also, it is required to personalize the referral messages and welcome screen, which will be shown to new users upon app installation. (Friends shall be able to see the referrer's name and profile picture to increases conversion). We will also pass these user details through web-hooks to notify you on successful referral or conversion(install,signup or transaction..etc.)
 
 ```java
 AppviralityAPI.UserDetails.setInstance(getApplicationContext())
@@ -130,8 +121,6 @@ AppviralityAPI.UserDetails.setInstance(getApplicationContext())
 			}
 		});
 ```
-Use above callback method if you are looking for updateuserDetails response.
-
 * <b>setUserEmail</b> —  email of the user.
 * <b>setUserName</b> — First Name of the user, required to personalize the referral messages.
 * <b>setUseridInStore</b> — ID of the user in your App(helps to identify users on dashboard as you do in your app).
@@ -142,22 +131,9 @@ Use above callback method if you are looking for updateuserDetails response.
 
 * <b>setPushRegID</b> — Provide user push registration id, if you have already registered for push notifications with GCM. If don't have the push registration id you can use "com.appvirality.GCMRegistration.registerGCM(getApplicationContext())" to register now, this method will obtain the push registration id and also updates Appvirality with the details required to send the push notification.
 
-NOTE: Please update user details before sending any conversion events. This will ensure that the correct user email will be used to send reward notification.
+<b>NOTE:</b> Please update user details before sending any conversion event. This will ensure that the correct user details will be used to send reward notification.Upon successful conversion, web-hook will get fired with the provide user details.
 
-<H4>STEP 5 - [Optional] Personalized Welcome Screen</H4>
-
-Personalized welcome screen will be shown to new users (Friend / receiver). You can have a welcome message that includes referrer photograph, reward amount and claim options (such as SignUp or Email Gating etc). By default AppVirality generates a compelling welcome message, based on your campaign configuration settings on Dashboard. You can change this default welcome message any time in your AppVirality dashboard(i.e Left side menu > Landing Pages > textbox under the label "Welcome Intent Configuration Message").
-
-```java
-AppviralityUI.showWelcomeScreen(MyActivity.this);
-```
-
-NOTE: Replace "MyActivity" with your Activity Class Name.
-
-<b>Example:</b>
-
-![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/welcome-activity.jpg?raw=true)
-<H4>STEP 6 - Launching Growth Hack</H4>
+<H4>STEP 5 - Launching Growth Hack</H4>
 
 In-App referral growth hack can be launched in 3 different ways. You can use any / all of these 3 options to launch the growth hack.
 
@@ -239,7 +215,7 @@ Now , Little clean up. Call <b>AppviralityAPI.onStop()</b> in your Activity <b>o
 	}
 ```
 
-<H4>STEP 7 - [Optional] Call Backs on Referrer/Friend Reward</H4>
+<H4>STEP 6 - [Optional] Call Backs on Referrer/Friend Reward</H4>
 
 You will receive call backs on successful conversion(i.e. on successful referral). please follow the integration steps given below to receive the Client-Side(In App) or Server-Side(Webhook) call backs.
 
@@ -248,7 +224,7 @@ This is required if you want to reward the users with in-store credits or Custom
 [Referrer/Friend Rewards and Conversion Notifications](https://github.com/appvirality/appvirality-sdk-android/wiki/Reward-Notifications)
 
 
-<H4>STEP 8 - Register Events</H4>
+<H4>STEP 7 - Register Events</H4>
 
 Registering Events are very important to reward your participants (Referrer/Friend) in case of a successful event. Also to calculate the LTV of participant (Referrer/Friend), Tip: Identify top influencer's and make most of their network.
 
@@ -334,11 +310,12 @@ Please have a look at our [Wiki page](https://github.com/appvirality/appvirality
 1. [Getting Started With Appvirality Android SDK Integration](https://github.com/appvirality/appvirality-sdk-android#integrating-appvirality-into-your-app)
 2. [AppVirality API for referral Growth Hack](https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API)
 3. [How to Add Test Devices & Test Referral Program](https://github.com/appvirality/appvirality-sdk-android/wiki/Testing-Your-Referral-Programs)
-4. [Init Callback | hasReferrer | getUserKey](https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-Init-Callback)
-5. [Optional] [Exclude Premium Users](https://github.com/appvirality/appvirality-sdk-android/wiki/Exclude-Premium-Users)
-6. [Optional] [Dynamic Share Message](https://github.com/appvirality/appvirality-sdk-android/wiki/Dynamic-Share-Message)
-7. [Optional] [Remind Later Settings](https://github.com/appvirality/appvirality-sdk-android/wiki/Remind-Later-Settings)
-8. [Using Custom Domain | Custom Share URL](https://github.com/appvirality/appvirality-sdk-android/wiki/Using-Custom-Domain)
+4. [Using Custom Domain](https://github.com/appvirality/appvirality-sdk-android/wiki/Using-Custom-Domain)
+5. [Init Callback | hasReferrer | getUserKey](https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-Init-Callback)
+6. [Optional] [Exclude Premium Users](https://github.com/appvirality/appvirality-sdk-android/wiki/Exclude-Premium-Users)
+7. [Optional] [Dynamic Share Message](https://github.com/appvirality/appvirality-sdk-android/wiki/Dynamic-Share-Message)
+8. [Optional] [Remind Later Settings](https://github.com/appvirality/appvirality-sdk-android/wiki/Remind-Later-Settings)
 9. [Optional] [To Whom and When to Show Growth Hack](https://github.com/appvirality/appvirality-sdk-android/wiki/To-Whom-and-When-to-Show-Growth-Hack)
 10. [Optional] [Reward Notifications or Web-hook Configuration](https://github.com/appvirality/appvirality-sdk-android/wiki/Reward-Notifications)
 11. [Optional] [Android Push Notification Configuration](https://github.com/appvirality/appvirality-sdk-android/wiki/Android-Push-Notification-Configuration)
+12. [Optional] [Personalied Welcome Screen](https://github.com/appvirality/appvirality-sdk-android/wiki/Personalized-Welcome-Screen)
