@@ -201,7 +201,7 @@ You can launch the GrowthHack from popup dialog. You can configure the popup dia
 AppviralityUI.showLaunchPopup(this, AppviralityUI.GH.Word_of_Mouth);
 ```
 
-####### Clean Up:
+###### Clean Up:
 
 Now , Little clean up. Call <b>AppviralityAPI.onStop()</b> in your Activity <b>onStop()</b> method. this is required only if you are using "Option-2" or "Option-3" in<b> STEP-8</b>
 ```java
