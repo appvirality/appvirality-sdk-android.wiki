@@ -94,83 +94,76 @@ Content-Type application/json
 * <b>totalrecords</b> —  The total number of records(individual rewards) available in the given date time range.
 
 #####<b>Sample Response:</b>
-
-{<br/>
-"rewards":[<br/>
-{<br/>
-"participantid":"93700",<br/>
-"emailid":"refr4@gmail.com",<br/>
-"name":"refr4name",<br/>
-"userkey":"a4953b1e65744732b999d1af1815bf7e",<br/>
-"storeuserid":null,<br/>
-"campaignid":"216",<br/>
-"campaignname":"MySample",<br/>
-"eventname":null,<br/>
-"rewardid":"3325",<br/>
-"reward_type":"Coupon",<br/>
-"rewarded_date":"2-Mar-2015 0:2:29",<br/>
-"status":"All",<br/>
-"amount":"20",<br/>
-"reward_unit":"%24",<br/>
-"couponcode":"REFERRER10",<br/>
-"expires":"31-Mar-2015",<br/>
-"rewarddetails":[<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"rewarddtlid":"790",<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"amount":"10",<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"rewarded_date":"1-Mar-2015 10:25:13",<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"eventname":"Install"<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"friendEmail":"frnd1@gmail.com"<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"friendStoreId":null<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"extrainfo":null<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"status":"UnderReview"<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;},<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"rewarddtlid":"788",<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"amount":"10",<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"rewarded_date":"1-Mar-2015 8:13:34",<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"eventname":"Install"<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"friendEmail":"frnd2@gmail.com"<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"friendStoreId":null<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"extrainfo":null<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"status":"UnderReview"<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;]<br/>
-},<br/>
-{<br/>
-"participantid":"93701",<br/>
-"emailid":"refr2@gmail.com",<br/>
-"name":"refr2name",<br/>
-"userkey":"114589373a2f458198bc617fc3d1f434",<br/>
-"storeuserid":null,<br/>
-"campaignid":"216",<br/>
-"campaignname":"MySample",<br/>
-"eventname":null,<br/>
-"rewardid":"0",<br/>
-"reward_type":"Coupon",<br/>
-"rewarded_date":null,<br/>
-"status":"All",<br/>
-"amount":"10",<br/>
-"reward_unit":"%24",<br/>
-"couponcode":null,<br/>
-"expires":null,<br/>
-"rewarddetails":[<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"rewarddtlid":"789",<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"amount":"10",<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"rewarded_date":"1-Mar-2015 10:18:49",<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"eventname":"Install"<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"friendEmail":"frnd3@gmail.com"<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"friendStoreId":null<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"extrainfo":null<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"status":"UnderReview"<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;]<br/>
-}<br/>
-],<br/>
-"totalrecords":"2",<br/>
-"pagenum":"1"<br/>
-}<br/>
+```json
+{
+	"rewards": [{
+		"participantid": "93700",
+		"emailid": "refr4@gmail.com",
+		"name": "refr4name",
+		"userkey": "a4953b1e65744732b999d1af1815bf7e",
+		"storeuserid": null,
+		"campaignid": "216",
+		"campaignname": "MySample",
+		"eventname": null,
+		"rewardid": "3325",
+		"reward_type": "Coupon",
+		"rewarded_date": "2-Mar-2015 0:2:29",
+		"status": "All",
+		"amount": "20",
+		"reward_unit": "%24",
+		"couponcode": "REFERRER10",
+		"expires": "31-Mar-2015",
+		"rewarddetails": [{
+			"rewarddtlid": "790",
+			"amount": "10",
+			"rewarded_date": "1-Mar-2015 10:25:13",
+			"eventname": "Install",
+			"friendEmail": "frnd1@gmail.com",
+			"friendStoreId": null,
+			"extrainfo": null,
+			"status": "UnderReview"
+		}, {
+			"rewarddtlid": "788",
+			"amount": "10",
+			"rewarded_date": "1-Mar-2015 8:13:34",
+			"eventname": "Install",
+			"friendEmail": "frnd2@gmail.com",
+			"friendStoreId": null,
+			"extrainfo": null,
+			"status": "UnderReview"
+		}]
+	}, {
+		"participantid": "93701",
+		"emailid": "refr2@gmail.com",
+		"name": "refr2name",
+		"userkey": "114589373a2f458198bc617fc3d1f434",
+		"storeuserid": null,
+		"campaignid": "216",
+		"campaignname": "MySample",
+		"eventname": null,
+		"rewardid": "0",
+		"reward_type": "Coupon",
+		"rewarded_date": null,
+		"status": "All",
+		"amount": "10",
+		"reward_unit": "%24",
+		"couponcode": null,
+		"expires": null,
+		"rewarddetails": [{
+			"rewarddtlid": "789",
+			"amount": "10",
+			"rewarded_date": "1-Mar-2015 10:18:49",
+			"eventname": "Install",
+			"friendEmail": "frnd3@gmail.com",
+			"friendStoreId": null,
+			"extrainfo": null,
+			"status": "UnderReview"
+		}]
+	}],
+	"totalrecords": "2",
+	"pagenum": "1"
+}
+```
 
 
 2. Get Friend Rewards
