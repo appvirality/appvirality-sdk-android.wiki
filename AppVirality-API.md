@@ -334,20 +334,19 @@ Use this to redeem rewards earned on a specific conversion event, using _rewardd
 "privatekey":"8a433343ee6241a10419212415496559",
 "rewards":[
 {
-            "participantid":"34216",
-            "rewarddetails":[
-                        {
-                        "rewarddtlid":"43442"
-                        },
-                        {
-                        "rewarddtlid":"43432"
-                        },
-                        {
-                        "rewarddtlid":"43542"
-                        }
-                        ]
-} 
-] }
+"participantid":"34216",
+"rewarddetails":[
+{"rewarddtlid":"43442"
+},
+{
+"rewarddtlid":"43432"
+},
+{
+"rewarddtlid":"43542"
+}
+]} 
+]}
+
 ```
 #####<b>Sample Response:</b>
 ```json
