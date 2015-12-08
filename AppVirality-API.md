@@ -200,16 +200,16 @@ Content-Type application/json
 
 <b>All</b> — Rewards with all the above status.
 #####<b>Sample Input:</b>
-
-{<br/>
-"apikey":"763502957c434314b613d42400ac7a7f",<br/>
-"privatekey":"8a433343ee8241a10419212415496579",<br/>
-"pagenum":"1",<br/>
-"fromdate":null,<br/>
-"todate":"2-Feb-2015 2:13",<br/>
-"status":"Approved"<br/>
-}<br/>
-   
+```json
+{
+"apikey":"763502957c434314b613d42400ac7a7f",
+"privatekey":"8a433343ee8241a10419212415496579",
+"pagenum":"1",
+"fromdate":null,
+"todate":"2-Feb-2015 2:13",
+"status":"Approved"
+}
+```
 
 #####<b>Response Parameters:</b>
 
@@ -232,51 +232,52 @@ Content-Type application/json
 * <b>totalrecords</b> —  The total number of records(individual rewards) available in the given date time range.
 
 #####<b>Sample Response:</b>
-
-{<br/>
-"rewards":[<br/>
-{<br/>
-"participantid":"93705",<br/>
-"emailid":"frnd1@gmail.com",<br/>
-"name":"frnd1name",<br/>
-"userkey":"114589373a2f458198bc617fc3d1f434",<br/>
-"storeuserid":null,<br/>
-"campaignid":"216",<br/>
-"campaignname":"MySample",<br/>
-"eventname":"Signup",<br/>
-"rewardid":"3324",<br/>
-"reward_type":"Coupon",<br/>
-"rewarded_date":"1-Mar-2015 10:25:24",<br/>
-"status":"Rewarded",<br/>
-"amount":"5",<br/>
-"reward_unit":"$",<br/>
-"couponcode":"FRIEND5",<br/>
-"expires":"31-Mar-2015",<br/>
-"rewarddetails":null<br/>
-},<br/>
-{<br/>
-"participantid":"93704",<br/>
-"emailid":"frnd2@gmail.com",<br/>
-"name":"frnd2name",<br/>
-"userkey":"6eee2f4a10204423ac940f3e20b4f7db",<br/>
-"storeuserid":null,<br/>
-"campaignid":"216",<br/>
-"campaignname":"MySample",<br/>
-"eventname":"Signup",<br/>
-"rewardid":"3323",<br/>
-"reward_type":"Coupon",<br/>
-"rewarded_date":"1-Mar-2015 10:19:30",<br/>
-"status":"Approved",<br/>
-"amount":"5",<br/>
-"reward_unit":"$",<br/>
-"couponcode":null,<br/>
-"expires":null,<br/>
-"rewarddetails":null<br/>
-}<br/>
-],<br/>
-"totalrecords":"2",<br/>
-"pagenum":"1"<br/>
-}<br/>
+```json
+{
+"rewards":[
+{
+"participantid":"93705",
+"emailid":"frnd1@gmail.com",
+"name":"frnd1name",
+"userkey":"114589373a2f458198bc617fc3d1f434",
+"storeuserid":null,
+"campaignid":"216",
+"campaignname":"MySample",
+"eventname":"Signup",
+"rewardid":"3324",
+"reward_type":"Coupon",
+"rewarded_date":"1-Mar-2015 10:25:24",
+"status":"Rewarded",
+"amount":"5",
+"reward_unit":"$",
+"couponcode":"FRIEND5",
+"expires":"31-Mar-2015",
+"rewarddetails":null
+},
+{
+"participantid":"93704",
+"emailid":"frnd2@gmail.com",
+"name":"frnd2name",
+"userkey":"6eee2f4a10204423ac940f3e20b4f7db",
+"storeuserid":null,
+"campaignid":"216",
+"campaignname":"MySample",
+"eventname":"Signup",
+"rewardid":"3323",
+"reward_type":"Coupon",
+"rewarded_date":"1-Mar-2015 10:19:30",
+"status":"Approved",
+"amount":"5",
+"reward_unit":"$",
+"couponcode":null,
+"expires":null,
+"rewarddetails":null
+}
+],
+"totalrecords":"2",
+"pagenum":"1"
+}
+```
 
 
 3. Redeem Referrer Rewards
@@ -307,7 +308,7 @@ Content-Type application/json
 #####<b>Sample Input 1:</b>
 
 Use this to redeem specific amount for a particular referrer, using _participantid_.
-
+```json
 {
 "apikey":"763502957c424314b613d42400ac7a7e",
 "privatekey":"8a433343ee6241a10419212415496559",
@@ -317,18 +318,18 @@ Use this to redeem specific amount for a particular referrer, using _participant
             "amount":"200"
             },
             ] }
-
+```
 #####<b>Sample Response:</b>
-
-{<br/>
-"success":true,<br/>
-"message":""<br/>
+```json
+{
+"success":true,
+"message":""
 }
-
+```
 #####<b>Sample Input 2:</b>
 
 Use this to redeem rewards earned on a specific conversion event, using _rewarddtlid_.
-
+```json
 {
 "apikey":"763502957c424314b613d42400ac7a7e",
 "privatekey":"8a433343ee6241a10419212415496559",
@@ -348,14 +349,14 @@ Use this to redeem rewards earned on a specific conversion event, using _rewardd
                         ]
 } 
 ] }
-
+```
 #####<b>Sample Response:</b>
-
-{<br/>
-"success":true,<br/>
-"message":""<br/>
+```json
+{
+"success":true,
+"message":""
 }
-
+```
 4. Change Reward Status
 ----------------------
 
@@ -376,25 +377,25 @@ Content-Type application/json
  * <b>reward_status</b> — Reward status can be <b>Approved/Rejected/Suspicious/UnderReview</b>.
 
 #####<b>Sample Input:</b>
-
-{<br/>
-"apikey":"7ffdda00fd5c4338a9c1a44e00663648",<br/>
-"privatekey":"d1e881dc60fa4856be34a44f00d96c9a",<br/>
-"rewardslist":[<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"rewarddtlid":"797",<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"reward_status":"Approved"<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br/>
-]<br/>
-}<br/>
-
-#####<b>Sample Response:</b>
-
-{<br/>
-"success":true,<br/>
-"message":""<br/>
+```json
+{
+"apikey":"7ffdda00fd5c4338a9c1a44e00663648",
+"privatekey":"d1e881dc60fa4856be34a44f00d96c9a",
+"rewardslist":[
+{
+"rewarddtlid":"797",
+"reward_status":"Approved"
 }
-
+]
+}
+```
+#####<b>Sample Response:</b>
+```json
+{
+"success":true,
+"message":""
+}
+```
 5. Redeem Friend Rewards
 ----------------------
 
@@ -416,26 +417,26 @@ Content-Type application/json
  * <b>status</b> — Status can be <b>Distribute/Reject</b>.
 
 #####<b>Sample Input:</b>
-
-{<br/>
-"apikey":"7ffdda00fd5c4338a9c1a44e00663648",<br/>
-"privatekey":"d1e881dc60fa4856be34a44f00d96c9a",<br/>
-"rewards":[<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"rewardid":"797",<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"reward_type":"Coupon",<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"status":"Distribute"<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br/>
-]<br/>
-}<br/>
-
-#####<b>Sample Response:</b>
-
-{<br/>
-"success":true,<br/>
-"message":""<br/>
+```json
+{
+"apikey":"7ffdda00fd5c4338a9c1a44e00663648",
+"privatekey":"d1e881dc60fa4856be34a44f00d96c9a",
+"rewards":[
+{
+"rewardid":"797",
+"reward_type":"Coupon",
+"status":"Distribute"
 }
-
+]
+}
+```
+#####<b>Sample Response:</b>
+```json
+{
+"success":true,
+"message":""
+}
+```
 6. Get Referrer/Friend Balance
 ----------------------
 
@@ -454,13 +455,13 @@ Content-Type application/json
 * <b>privatekey</b> — Private key for API requests, get this from Dashboard > App Details > Change Settings > Advanced Settings
 
 #####<b>Sample Input:</b>
-
-{<br/>
-"userkey":"588d87d8d9e89ac5d710caf68910ac5d",<br/>
-"apikey":"7ffdda00fd5c4338a9c1a44e00663648",<br/>
-"privatekey":"d1e881dc60fa4856be34a44f00d96c9a",<br/>
-}<br/>
-
+```json
+{
+"userkey":"588d87d8d9e89ac5d710caf68910ac5d",
+"apikey":"7ffdda00fd5c4338a9c1a44e00663648",
+"privatekey":"d1e881dc60fa4856be34a44f00d96c9a",
+}
+```
 #####<b>Response Parameters:</b>
 
 * <b>success</b> —  Response status
@@ -476,24 +477,24 @@ Content-Type application/json
  * <b>redemptionthreshold</b> — Redemption cap, it helps to let you know when to distribute the referrer reward.
 
 #####<b>Sample Response:</b>
-
-{<br/>
-"success":true,<br/>
-"message":null,<br/>
-"userpoints":[<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"campaignid":34,<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"participantid":"93719",<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"total":"10",<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"claimed":"10",<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"redeemable_balance":"0",<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"underreview":"0",<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"rewardunit":"$",<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"redemptionthreshold":"0"<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br/>
-]<br/>
-}<br/>
-
+```json
+{
+"success":true,
+"message":null,
+"userpoints":[
+{
+"campaignid":34,
+"participantid":"93719",
+"total":"10",
+"claimed":"10",
+"redeemable_balance":"0",
+"underreview":"0",
+"rewardunit":"$",
+"redemptionthreshold":"0"
+}
+]
+}
+```
 7. Register Conversion Event
 ----------------------
 
@@ -516,29 +517,29 @@ Content-Type application/json
 * <b>extrainfo</b> —  Custom Info which is stored across the event and will be provided on query of rewards. It is generally used to save transaction information which can be used to cross check later while rewarding. Extra Info is expected in encoded Uri format.
 
 #####<b>Sample Input:</b>
-
-{<br/>
-"userkey":"588d87d8d9e89ac5d710caf68910ac5d",<br/>
-"apikey":"7ffdda00fd5c4338a9c1a44e00663648",<br/>
-"privatekey":"d1e881dc60fa4856be34a44f00d96c9a",<br/>
-"eventName":"Transaction",<br/>
-"transactionValue":"250.00",<br/>
-"transactionUnit":"$"<br/>
-"extrainfo":"%7B%22OrderID%22%3A%22465%22%2C%22Ordernote%22%3A%22CashonDelivery%22%7D"<br/>
-}<br/>
-
+```json
+{
+"userkey":"588d87d8d9e89ac5d710caf68910ac5d",
+"apikey":"7ffdda00fd5c4338a9c1a44e00663648",
+"privatekey":"d1e881dc60fa4856be34a44f00d96c9a",
+"eventName":"Transaction",
+"transactionValue":"250.00",
+"transactionUnit":"$"
+"extrainfo":"%7B%22OrderID%22%3A%22465%22%2C%22Ordernote%22%3A%22CashonDelivery%22%7D"
+}
+```
 #####<b>Response Parameters:</b>
 
 * <b>success</b> —  returns true on successful conversion(i.e. Referrer/Frined got rewarded).
 * <b>message</b> — Conversion event message if any.
 
 #####<b>Sample Response:</b>
-
-{<br/>
-"success":true,<br/>
-"message":null<br/>
-}<br/>
-
+```json
+{
+"success":true,
+"message":null
+}
+```
 
 8. Update User details
 ----------------------
@@ -567,34 +568,34 @@ Content-Type application/json
 * <b>isExistingUser</b> — Set this as True, if you identify the user as existing user(this is useful if you don't want to reward existing users).
 
 #####<b>Sample Input:</b>
-
-{<br/>
-"userkey":"588d87d8d9e89ac5d710caf68910ac5d",<br/>
-"apikey":"7ffdda00fd5c4338a9c1a44e00663648",<br/>
-"privatekey":"d1e881dc60fa4856be34a44f00d96c9a",<br/>
-"EmailId":"test@test.com",<br/>
-"AppUserName":"MYT",<br/>
-"ProfileImage":"",<br/>
-"UserIdInstore":"167",<br/>
-"isExistingUser":"false",<br/>
-"city":"HYD",<br/>
-"state":"TS",<br/>
-"country":"IND",<br/>
-"Phone":""<br/>
-}<br/>
-
+```json
+{
+"userkey":"588d87d8d9e89ac5d710caf68910ac5d",
+"apikey":"7ffdda00fd5c4338a9c1a44e00663648",
+"privatekey":"d1e881dc60fa4856be34a44f00d96c9a",
+"EmailId":"test@test.com",
+"AppUserName":"MYT",
+"ProfileImage":"",
+"UserIdInstore":"167",
+"isExistingUser":"false",
+"city":"HYD",
+"state":"TS",
+"country":"IND",
+"Phone":""
+}
+```
 #####<b>Response Parameters:</b>
 
 * <b>success</b> —  returns true on successful update.
 * <b>message</b> — message if any.
 
 #####<b>Sample Response:</b>
-
-{<br/>
-"success":true,<br/>
-"message":null<br/>
-}<br/>
-
+```json
+{
+"success":true,
+"message":null
+}
+```
 
 9. Approve Dynamic Coupon
 ----------------------
@@ -617,26 +618,26 @@ Content-Type application/json
  * <b>status</b> — Status can be <b>Distribute/Reject</b>.
 
 #####<b>Sample Input:</b>
-
-{<br/>
-"apikey":"7ffdda00fd5c4338a9c1a44e00663648",<br/>
-"privatekey":"d1e881dc60fa4856be34a44f00d96c9a",<br/>
-"rewards":[<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"rewardid":"797",<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"reward_type":"Coupon",<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"status":"Distribute"<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br/>
-]<br/>
-}<br/>
-
-#####<b>Sample Response:</b>
-
-{<br/>
-"success":true,<br/>
-"message":""<br/>
+```json
+{
+"apikey":"7ffdda00fd5c4338a9c1a44e00663648",
+"privatekey":"d1e881dc60fa4856be34a44f00d96c9a",
+"rewards":[
+{
+"rewardid":"797",
+"reward_type":"Coupon",
+"status":"Distribute"
 }
-
+]
+}
+```
+#####<b>Sample Response:</b>
+```json
+{
+"success":true,
+"message":""
+}
+```
 
 10. Check Reward Status
 ----------------------
@@ -656,13 +657,13 @@ Content-Type application/json
 * <b>rewarddtlid</b> — Reward Detail ID.
 
 #####<b>Sample Input:</b>
-
-{<br/>
-"apikey":"7ffdda00fd5c4338a9c1a44e00663648",<br/>
-"privatekey":"d1e881dc60fa4856be34a44f00d96c9a",<br/>
-"rewarddtlid":"797"<br/>
-}<br/>
-
+```json
+{
+"apikey":"7ffdda00fd5c4338a9c1a44e00663648",
+"privatekey":"d1e881dc60fa4856be34a44f00d96c9a",
+"rewarddtlid":"797"
+}
+```
 #####<b>Response Parameters:</b>
 
 * <b>success</b> —  Call Success Response (<b>true/false</b>)
@@ -671,10 +672,11 @@ Content-Type application/json
 * <b>comment</b> — Information regarding the status change if any.
 
 #####<b>Sample Response:</b>
-
-{<br/>
-"success":true,<br/>
-"rewarddtlid":"797",<br/>
-"reward_status":"Suspicious",<br/>
-"comment":"Friend has No Email / Invalid Hardware ID"<br/>
+```json
+{
+"success":true,
+"rewarddtlid":"797",
+"reward_status":"Suspicious",
+"comment":"Friend has No Email / Invalid Hardware ID"
 }
+```
