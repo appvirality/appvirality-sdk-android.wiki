@@ -310,14 +310,13 @@ Content-Type application/json
 Use this to redeem specific amount for a particular referrer, using _participantid_.
 ```json
 {
-"apikey":"763502957c424314b613d42400ac7a7e",
-"privatekey":"8a433343ee6241a10419212415496559",
-"rewards":[
-            {
-            "participantid":"23234",
-            "amount":"200"
-            },
-            ] }
+	"apikey": "763502957c424314b613d42400ac7a7e",
+	"privatekey": "8a433343ee6241a10419212415496559",
+	"rewards": [            {            
+		"participantid": "23234",
+		            "amount": "200"            
+	}            ]
+}
 ```
 #####<b>Sample Response:</b>
 ```json
@@ -519,13 +518,13 @@ Content-Type application/json
 #####<b>Sample Input:</b>
 ```json
 {
-"userkey":"588d87d8d9e89ac5d710caf68910ac5d",
-"apikey":"7ffdda00fd5c4338a9c1a44e00663648",
-"privatekey":"d1e881dc60fa4856be34a44f00d96c9a",
-"eventName":"Transaction",
-"transactionValue":"250.00",
-"transactionUnit":"$"
-"extrainfo":"%7B%22OrderID%22%3A%22465%22%2C%22Ordernote%22%3A%22CashonDelivery%22%7D"
+	"userkey": "588d87d8d9e89ac5d710caf68910ac5d",
+	"apikey": "7ffdda00fd5c4338a9c1a44e00663648",
+	"privatekey": "d1e881dc60fa4856be34a44f00d96c9a",
+	"eventName": "Transaction",
+	"transactionValue": "250.00",
+	"transactionUnit": "$",
+	"extrainfo": "%7B%22OrderID%22%3A%22465%22%2C%22Ordernote%22%3A%22CashonDelivery%22%7D"
 }
 ```
 #####<b>Response Parameters:</b>
