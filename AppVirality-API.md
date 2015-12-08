@@ -54,16 +54,16 @@ Content-Type application/json
 <b>All</b> — Rewards with all the above status.
 
 #####<b>Sample Input:</b>
-
-{<br/>
-"apikey":"763502957c434314b613d42400ac7a7f",<br/>
-"privatekey":"8a433343ee8241a10419212415496579",<br/>
-"pagenum":"1",<br/>
-"fromdate":null,<br/>
-"todate":"2-Feb-2015 2:13",<br/>
-"status":"EligibleForReward"<br/>
-}<br/>
-   
+```json
+{
+"apikey":"763502957c434314b613d42400ac7a7f",
+"privatekey":"8a433343ee8241a10419212415496579",
+"pagenum":"1",
+"fromdate":null,
+"todate":"2-Feb-2015 2:13",
+"status":"EligibleForReward"
+}
+```  
 
 #####<b>Response Parameters:</b>
 
