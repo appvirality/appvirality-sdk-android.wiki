@@ -125,8 +125,8 @@ AppviralityAPI.UserDetails.setInstance(getApplicationContext())
                 .setCountry("Country")
                 .setState("State")
                 .setCity("City")
-                .isExistingUser(false)
-                .setPushRegID("User-Push-Registration-ID")
+                //.isExistingUser(false)
+                //.setPushRegID("User-Push-Registration-ID")
 		.Update(new AppviralityAPI.UpdateUserDetailsListner() {		
 			@Override
 			public void onSuccess(boolean isSuccess) {
