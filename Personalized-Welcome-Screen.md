@@ -7,7 +7,7 @@ Personalized welcome screen will be shown to new users (Friend / receiver). You 
 AppviralityUI.showWelcomeScreen(MyActivity.this);
 ```
 
-NOTE: Replace "MyActivity" with your Activity Class Name.
+NOTE: Replace "MyActivity" with your Activity Class Name.Please call the above line after initializing the AppVirality SDK by calling "AppViralityAPI.Init".
 
 <b>Example:</b>
 
