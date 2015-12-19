@@ -11,7 +11,7 @@ Use the following block to get the userkey and hasReferrer values to user [AppVi
             @Override
             public void onInstance(AppviralityAPI instance) {
                 String userkey = instance.getUserKey();
-                boolean isReferrer = instance.hasReferrer();
+                boolean hasReferrer = instance.hasReferrer();
             }
         });
 </code></pre> 
