@@ -140,7 +140,7 @@ AppviralityAPI.UserDetails.setInstance(getApplicationContext())
 * <b>setProfileImage</b> — User profile picture URL, required to personalize the referral messages. 
 * <b>isExistingUser</b> — Set this as True, if you identify the user as existing user(this is useful if you don't want to reward existing users).
 
-###### Set "isExistingUser" property only on first App launch i.e. only once. On subsequent launches please don't set this property. At any point of time if you set this property to "True" all the existing user rewards will be set to "Rejected" state. Request to use this property carefully.
+###### Set "isExistingUser" property only on first App launch i.e. only once. On subsequent launches please don't set this property. At any point of time if you set this property to "True" all the existing user rewards will be set to "Rejected" state and also stops rewarding the user future actions. Request to use this property carefully.
 
 * <b>setPushRegID</b> — Unique id assigned to the device by your Push Notification Service. Providing this helps AppVirality in sending Push Notifications to Users. Please find the help to [Configure Push Notifications](https://github.com/appvirality/appvirality-sdk-android/wiki/Android-Push-Notification-Configuration) using GCM.
 
