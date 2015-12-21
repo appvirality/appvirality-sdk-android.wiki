@@ -1,4 +1,12 @@
-#### Current Version - [1.1.18](https://github.com/appvirality/AppVirality-Android-SDK)
+#### Current Version - [1.1.19](https://github.com/appvirality/AppVirality-Android-SDK)
+
+#### Version - 1.1.19
+
+###### Major Changes:
+
+1. Referral Code Introduced
+2. isExistingUser property can be set only once.
+3. Modified welcome screen & Growth hack page
 
 #### Version - 1.1.18
 
