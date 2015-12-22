@@ -29,7 +29,7 @@ AppVirality supports referral code, where user installs the App and enters their
 
 AppVirality uses generic device finger printing technology to attribute the users primarily if friend installs the App by clicking on referral link.But rewards will not be processed.once user enters his friends referral code, AppVirality verifies previously performed attribution(with device finger printing and deep link) and makes changes to the attribution based on entered referral code and starts processing the rewards. Rewards will be processed based on reward rules and conversion events.
 
-NOTE: Rewards will not be process until user enters his friends referral code.i.e. Rewards will be process only in case 1.
+NOTE: Rewards will not be process until user enters his friends referral code.
 
 ### Link + Referral Code:
 
