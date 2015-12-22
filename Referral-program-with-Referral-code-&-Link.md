@@ -22,7 +22,9 @@ NOTE: Attribution and Reward processing will happen only based on Deep Link.
 ### Only Referral Code:
 
 AppVirality supports referral code to attribute friend to the concerned referrer whose referral code being used by friend during signup.Even though attribution method set to "Only Referral Code", there are two possibilities. 
+
 1) Friend may directly install the App and enter the referral code 
+
 2) Friend can click on referral link and install the App. 
 
 AppVirality uses generic device finger printing technology to attribute the users primarily if friend installs the App by clicking on referral link.But rewards will not be processed.once user enters his friends referral code, AppVirality verifies previously performed attribution(with device finger printing and deep link) and makes changes to the attribution based on entered referral code and starts processing the rewards. Rewards will be processed based on reward rules and conversion events.
@@ -34,6 +36,7 @@ NOTE: Rewards will not be process until user enters his friends referral code.i.
 We can have attribution setting set to "Link+Referral Code". Which will enable users to get attributed and rewarded based on both Referral Link and Referral Code. Here again two different cases
 
 1) User may install the App by clicking on referral link 
+
 2) User may install the App directly and enter his friends referral code.
 
 NOTE: Rewards will be processed in both the cases.
