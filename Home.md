@@ -1,7 +1,7 @@
 Welcome to the Appvirality Android SDK wiki!
 
 
-1. [Getting Started With Appvirality Android SDK Integration](https://github.com/appvirality/appvirality-sdk-android#integrating-appvirality-into-your-app)
+1. [Getting Started With Appvirality Android SDK Integration](https://github.com/appvirality/appvirality-sdk-android/wiki/Personalized-In-App-Referrals)
 2. [AppVirality API for referral Growth Hack](https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API)
 3. [How to Add Test Devices & Test Referral Program](https://github.com/appvirality/appvirality-sdk-android/wiki/Testing-Your-Referral-Programs)
 4. [Using Custom Domain](https://github.com/appvirality/appvirality-sdk-android/wiki/Using-Custom-Domain)
