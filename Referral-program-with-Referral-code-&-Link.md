@@ -76,7 +76,7 @@ AppviralityAPI.SubmitReferralCode(referralcode, new AppviralityAPI.SubmitReferra
 					});
 ```
 
-NOTE: If you are opted for "Only Referral Code" attribution setting, please make sure to execute the above callback before sending any conversion events(i.e. Signup,Transaction..etc)
+NOTE: If you have opted for "Only Referral Code" attribution setting, please make sure to execute the above callback before sending any conversion events(i.e. Signup,Transaction..etc)
 
 
  
