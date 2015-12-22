@@ -5,7 +5,7 @@ Where as for App’s having Login & LogOut features and having chance that multi
 AppVirality handles such situation by providing two SDK methods. These SDK methods need to be executed when a user clicks on LogOut button.
 ```java
 AppviralityAPI.LogOut(getApplicationContext());
- AppviralityAPI.init(getApplicationContext());
+AppviralityAPI.init(getApplicationContext());
 ```
 #### Things to be taken care before running referral program on Apps having Login & LogOut:
 
