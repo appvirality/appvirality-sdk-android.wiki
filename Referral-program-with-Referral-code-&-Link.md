@@ -33,13 +33,15 @@ NOTE: Rewards will not be process until user enters his friends referral code.
 
 ### Link + Referral Code:
 
-We can have attribution setting set to "Link+Referral Code". Which will enable users to get attributed and rewarded based on both Referral Link and Referral Code. Here again two different cases
+We can have attribution setting set to "Link+Referral Code". Which will enable users to get attributed and rewarded based on both Referral Link and Referral Code. Here again three different cases
 
-1) User may install the App by clicking on referral link 
+1) User may install the App by clicking on referral link in same network/IP
 
-2) User may install the App directly and enter his friends referral code.
+2) User may install the App by clicking on referral link in from different network/IP
 
-NOTE: Rewards will be processed in both the cases.
+3) User may install the App directly and enter his friends referral code.
+
+NOTE: Rewards will be processed in all the cases.
 
 ### How can I get Referral code to be populated directly on friends first App launch(i.e. during signup)?
 
