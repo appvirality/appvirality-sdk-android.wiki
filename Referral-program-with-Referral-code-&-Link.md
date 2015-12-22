@@ -8,7 +8,7 @@ NOTE: Get in touch with AppVirality Support to configure your campaign attributi
 
 ### Only Referral Link(Default) :
 
-Deep link will be used to attribute user in combination with Device finger printing. This method is already proven and 99% accurate. Appvirality made this as 100% accurate by taking advantage of Google Install Referrer on Android and "SFSafariViewController" cookie support on iOS. AppVirality includes click ID in Share URL, which will be returned by the google install referrer on App first launch. 
+Deep link will be used to attribute user in combination with Device finger printing. This method is already proven and 99% accurate. Appvirality made this as 100% accurate by taking advantage of Google Install Referrer on Android and "SFSafariViewController" cookie support on iOS. AppVirality includes click ID in Share URL, which will be returned back by the google install referrer on App first launch. 
 
 Example: 1) Referrer invites his friend by sharing his personal referral link
 2) Friend Clicks on the referral link, which redirect to Play store or Appstore based on Friend device.
