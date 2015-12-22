@@ -1,4 +1,4 @@
-AppVirality now Supporting both referral code and referral link to attribute friend and Referrer.Referral program can be configured with 3 different attribution settings.
+AppVirality now Supports both referral code and referral link to attribute friend and Referrer. Referral program can be configured with 3 different attribution settings.
 
 1. Only Referral Link (Default)
 2. Only Referral Code
@@ -8,14 +8,14 @@ NOTE: Get in touch with AppVirality Support to configure your campaign attributi
 
 ### Only Referral Link(Default) :
 
-Deep link will be used to attribute user in combination with Device finger printing. This method is already proven and 99% accurate. Appvirality made this as 100% accurate by taking advantage of Google Install Referrer on Android and "SFSafariViewController" cookie support on iOS. AppVirality includes click ID in Share URL, which will be returned back by the google install referrer on App first launch. 
+Deep link will be used to attribute user in combination with Device finger printing. This method is already proven and 99% accurate. Appvirality makes this 100% accurate by taking advantage of Google Install Referrer on Android and "SFSafariViewController" cookie support on iOS. AppVirality includes click ID in Share URL, which will be returned back by the google install referrer on App first launch. 
 
 Example: 
 
 1. Referrer invites his friend by sharing his personal referral link<br/>
-2. Friend Clicks on the referral link, which redirect to Play store or Appstore based on Friend device.<br/>
+2. Friend Clicks on the referral link, which redirects to Play store or Appstore based on Friend's device OS.<br/>
 3. Friend installs the App and launches for the first time.<br/>
-4. AppVirality uses device finger printing and Google Install Referrer(Android)/SFSafariViewController(iOS) to attribute the friend install to genuine referrer and process the rewards based on the reward rules.<br/>
+4. AppVirality uses device finger printing and Google Install Referrer(Android)/SFSafariViewController(iOS) to attribute the friend install to genuine referrer and thereby process the rewards based on the reward rules.<br/>
 
 NOTE: Attribution and Reward processing will happen only based on Deep Link.
 
@@ -27,9 +27,10 @@ AppVirality supports referral code, where user installs the App and enters their
 
 2) Friend can click on referral link and install the App. 
 
-AppVirality uses generic device finger printing technology to attribute the users primarily if friend installs the App by clicking on referral link.But rewards will not be processed.once user enters his friends referral code, AppVirality verifies previously performed attribution(with device finger printing and deep link) and makes changes to the attribution based on entered referral code and starts processing the rewards. Rewards will be processed based on reward rules and conversion events.
+AppVirality uses generic device finger printing technology to attribute the users primarily if friend installs the App by clicking on referral link. But rewards will not be processed.
+Once user enters his friends referral code, AppVirality verifies previously performed attribution(with device finger printing and deep link) and makes changes to the attribution based on entered referral code and starts processing the rewards. Rewards will be processed based on reward rules and conversion events.
 
-NOTE: Rewards will not be process until user enters his friends referral code.
+NOTE: Rewards will not be process until user enters his friend's referral code.
 
 ### Link + Referral Code:
 
@@ -55,7 +56,7 @@ NOTE: If you are taking advantage of Google Install referrer, you need not wait 
 
 ### How to send user entered/auto populated referral code back to AppVirality for attribution and reward processing?
 
-Please use the following callback method to send back the user entered referral code. This will be used if the user is not attributed using Deep link(due to network changes/IP changes) or if user installs the App directly with out clicking on referral link.
+Please use the following callback method to send back the user entered referral code. This will be used if the user is not attributed using Deep link(due to network changes/IP changes) or if user installs the App directly without clicking on referral link.
 
 ```java
 String referralcode = "AV7YZ";
