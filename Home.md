@@ -1,7 +1,7 @@
-Welcome to the Appvirality Android SDK wiki!
+Welcome to the AppVirality Android SDK wiki!
 
 
-1. [Getting Started With Appvirality Android SDK Integration](https://github.com/appvirality/appvirality-sdk-android/wiki/Personalized-In-App-Referrals)
+1. [Getting Started With AppVirality Android SDK Integration](https://github.com/appvirality/appvirality-sdk-android/wiki/Personalized-In-App-Referrals)
 2. [AppVirality API](https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API)
 3. [How to Add Test Devices & Test Referral Program](https://github.com/appvirality/appvirality-sdk-android/wiki/Testing-Your-Referral-Programs)
 4. [Using Custom Domain](https://github.com/appvirality/appvirality-sdk-android/wiki/Using-Custom-Domain)
@@ -15,7 +15,7 @@ Welcome to the Appvirality Android SDK wiki!
 12. [Optional] [Reward Notifications or Web-hook Configuration](https://github.com/appvirality/appvirality-sdk-android/wiki/Reward-Notifications)
 13. [Optional] [Android Push Notification Configuration](https://github.com/appvirality/appvirality-sdk-android/wiki/Android-Push-Notification-Configuration)
 14. [Optional] [Personalized Welcome Screen](https://github.com/appvirality/appvirality-sdk-android/wiki/Personalized-Welcome-Screen)
-15. [Facebook Integration with Appvirality](https://github.com/appvirality/appvirality-sdk-android/wiki/Facebook-Integration-with-Appvirality)
+15. [Facebook Integration with AppVirality](https://github.com/appvirality/appvirality-sdk-android/wiki/Facebook-Integration-with-Appvirality)
 16. [Proguard Configuration](https://github.com/appvirality/appvirality-sdk-android/wiki/Proguard-Configuration)
 17. [Optional] [Custom Fonts](https://github.com/appvirality/appvirality-sdk-android/wiki/Using-Custom-Fonts)
 18. [Optional] [Remind Later Settings](https://github.com/appvirality/appvirality-sdk-android/wiki/Remind-Later-Settings)
