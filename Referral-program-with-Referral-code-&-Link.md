@@ -51,7 +51,7 @@ Instead of user entering his friends referral code manually, we can auto populat
                 String referralCode = AppviralityAPI.getFriendReferralCode();
 ```
 
-NOTE: If you are taking advantage of Google Install referrer, you need not wait for AppVirality init callback method to collect the referralcode. You can directly call the above method to populate the referral code during user signup.
+NOTE: If you are taking advantage of Google Install referrer, you need not wait for AppVirality init callback method for referral code. You can directly call the above method to populate the referral code during user signup.
 
 ### How to send user entered/auto populated referral code back to AppVirality for attribution and reward processing?
 
