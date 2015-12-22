@@ -66,7 +66,7 @@ AppviralityAPI.SubmitReferralCode(refcode, new AppviralityAPI.SubmitReferralCode
 							{
 								Toast.makeText(Registration.this, "Failed to apply referral code", Toast.LENGTH_SHORT).show();
 							}
-                                               //process Any conversion events(i.e. install/Signup/Transaction..etc) here.
+                            //process Any conversion events(i.e. install/Signup/Transaction..etc) here.
 						}
 
 					});
