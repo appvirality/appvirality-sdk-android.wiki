@@ -32,7 +32,7 @@ AppVirality SDK source for Android Studio can be downloaded from [here](https://
 
 <H4>STEP 2 - Set up your AppVirality Keys</H4>
 
-1) Once you've registered with Appvirality.com and add a new app, you will be given an App key.
+1) Once you've registered with AppVirality.com and add a new app, you will be given an App key.
 
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/App-key-obtaining.jpg?raw=true)
 
@@ -298,7 +298,7 @@ This is required if you want to reward the users with in-store credits or Custom
 
 
 <b>Proguard Configuration:</b>
-If you use proguard with your application, there are a set of rules that you will need to include to get Appvirality to work. Appvirality will not function correctly if proguard obfuscates its classes.
+If you use proguard with your application, there are a set of rules that you will need to include to get AppVirality to work. AppVirality will not function correctly if proguard obfuscates its classes.
 
 ```java
 -keep class com.appvirality.** { *; }
@@ -312,7 +312,7 @@ You have successfully completed the "Personalized-Referral" GrowthHack integrati
 
 <H4>Whats Next</H4>
 
-Sitback and watch Appvirality in action by creating the campaigns from <a href="http://growth.appvirality.com/dashboard">Appvirality Dashboard.</a>
+Sitback and watch AppVirality in action by creating the campaigns from <a href="http://growth.appvirality.com/dashboard">AppVirality Dashboard.</a>
 
 <H4>Testing Referral Program</H4>
 
@@ -322,7 +322,7 @@ Sitback and watch Appvirality in action by creating the campaigns from <a href="
 
 Please have a look at our [Wiki page](https://github.com/appvirality/appvirality-sdk-android/wiki)
 
-1. [Getting Started With Appvirality Android SDK Integration](https://github.com/appvirality/appvirality-sdk-android#integrating-appvirality-into-your-app)
+1. [Getting Started With AppVirality Android SDK Integration](https://github.com/appvirality/appvirality-sdk-android#integrating-appvirality-into-your-app)
 2. [AppVirality API for referral Growth Hack](https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API)
 3. [How to Add Test Devices & Test Referral Program](https://github.com/appvirality/appvirality-sdk-android/wiki/Testing-Your-Referral-Programs)
 4. [Using Custom Domain](https://github.com/appvirality/appvirality-sdk-android/wiki/Using-Custom-Domain)
