@@ -21,7 +21,7 @@ NOTE: Attribution and Reward processing will happen only based on Deep Link.
 
 ### Only Referral Code:
 
-AppVirality supports referral code to attribute friend to the concerned referrer whose referral code being used by friend during signup.Even though attribution method set to "Only Referral Code", there are two possibilities. 
+AppVirality supports referral code, where user installs the App and enters their friends referral code during signup.Even though attribution method set to "Only Referral Code", there are two possibilities. 
 
 1) Friend may directly install the App and enter the referral code 
 
