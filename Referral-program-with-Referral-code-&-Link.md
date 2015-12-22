@@ -56,7 +56,9 @@ NOTE: If you are taking advantage of Google Install referrer, you need not wait 
 Please use the following callback method to send back the user entered referral code. This will be used if the user is not attributed using Deep link(due to network changes/IP changes) or if user installs the App directly with out clicking on referral link.
 
 ```java
-AppviralityAPI.SubmitReferralCode("refcode", new AppviralityAPI.SubmitReferralCodeListner() {
+				String referralcode = "AV7YZ";
+
+AppviralityAPI.SubmitReferralCode(referralcode, new AppviralityAPI.SubmitReferralCodeListner() {
 						@Override
 						public void onResponse(boolean isSuccess) {
 							if (isSuccess) {
