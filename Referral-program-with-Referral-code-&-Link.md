@@ -106,5 +106,5 @@ btnShowGrowthHack.setVisibility(View.VISIBLE);
 #### Examples on how to get referral code
 [Example 1](https://github.com/appvirality/AppVirality-Android-SDK/blob/master/AppviralityUI-TestApp/src/main/java/com/appvirality/appviralitytestapp/InviteButtonOnCampaignAvailability.java#L26-L38){:target="_blank"}
 
-[Example 2](https://github.com/appvirality/AppVirality-Android-SDK/blob/master/AppviralityUI/src/main/java/com/appvirality/wom/ShowGrowthHack.java#L110-L110){:target="_blank"}
+[Example 2](https://github.com/appvirality/AppVirality-Android-SDK/blob/master/AppviralityUI/src/main/java/com/appvirality/wom/ShowGrowthHack.java#L110-L110)
  
