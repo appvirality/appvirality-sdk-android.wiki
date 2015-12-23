@@ -83,7 +83,7 @@ NOTE: If you have opted for "Only Referral Code" attribution setting, please mak
 
 AppVirality generates user referral code as soon as user requests for a campaign. The referral code depends the campaign that user interested to participate. To cut short the story, referral code is nothing but campaign participation ID. This gets generated when AppVirality receives request for campaign for the first time.
 
-We can get referral code with the help of following line, please call the following line in  
+We can get the referral code with the help of following codeblock  
 
 ```java
  AppviralityAPI.setCampaignHandler(InviteButtonOnCampaignAvailability.this, AppviralityAPI.GH.Word_of_Mouth, new AppviralityAPI.CampaignReadyListner() {
@@ -92,7 +92,7 @@ public void onCampaignReady(CampaignDetails campaignDetails) {
 if (campaignDetails != null) {
 Log.i("AVLOG", "Campaign Details Ready now");
 //Referral code to invite friends
-String myReferralCode =campaignDetails.Shortcode;
+### String myReferralCode =campaignDetails.Shortcode;
 //Set Campaign Details
 CampaignHandler.setCampaignDetails(campaignDetails);
 // make the Invite button visible as the campaign details are available
