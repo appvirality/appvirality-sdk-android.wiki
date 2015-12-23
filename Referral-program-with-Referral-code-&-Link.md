@@ -79,5 +79,29 @@ AppviralityAPI.SubmitReferralCode(referralcode, new AppviralityAPI.SubmitReferra
 
 NOTE: If you have opted for "Only Referral Code" attribution setting, please make sure to execute the above callback before sending any conversion events(i.e. Signup,Transaction..etc)
 
+### How to get user referral code to invite their friends?
 
+AppVirality generates user referral code as soon as user requests for a campaign. The referral code depends the campaign that user interested to participate. To cut short the story, referral code is nothing but campaign participation ID. This gets generated when AppVirality receives request for campaign for the first time.
+
+We can get referral code with the help of following line, please call the following line in  
+
+```java
+ AppviralityAPI.setCampaignHandler(InviteButtonOnCampaignAvailability.this, AppviralityAPI.GH.Word_of_Mouth, new AppviralityAPI.CampaignReadyListner() {
+@Override
+public void onCampaignReady(CampaignDetails campaignDetails) {
+if (campaignDetails != null) {
+Log.i("AVLOG", "Campaign Details Ready now");
+//Referral code to invite friends
+String myReferralCode =campaignDetails.Shortcode;
+//Set Campaign Details
+CampaignHandler.setCampaignDetails(campaignDetails);
+// make the Invite button visible as the campaign details are available
+btnShowGrowthHack.setVisibility(View.VISIBLE);
+}
+}
+});
+```
+
+[Example 1](https://github.com/appvirality/AppVirality-Android-SDK/blob/master/AppviralityUI-TestApp/src/main/java/com/appvirality/appviralitytestapp/InviteButtonOnCampaignAvailability.java#L26-L38)
+[Example 2](https://github.com/appvirality/AppVirality-Android-SDK/blob/master/AppviralityUI/src/main/java/com/appvirality/wom/ShowGrowthHack.java#L110-L110)
  
