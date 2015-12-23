@@ -219,7 +219,7 @@ AppviralityUI.showLaunchPopup(this, AppviralityUI.GH.Word_of_Mouth);
 
 ###### Clean Up:
 
-Now , Little clean up. Call <b>AppviralityAPI.onStop()</b> in your Activity <b>onStop()</b> method. this is required only if you are using "Option-2" or "Option-3" in<b> STEP-8</b>
+Now , Little clean up. Call <b>AppviralityAPI.onStop()</b> in your Activity <b>onStop()</b> method. this is required only if you are using "Option-3" or "Option-4".
 ```java
 @Override
 	protected void onStop() {
