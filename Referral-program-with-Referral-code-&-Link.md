@@ -83,7 +83,7 @@ NOTE: If you have opted for "Only Referral Code" attribution setting, please mak
 ```java
 String myReferralCode =campaignDetails.Shortcode;
 ```
-AppVirality generates user referral code as soon as user requests for a campaign. The referral code depends the campaign that user interested to participate. To cut short the story, referral code is nothing but campaign participation ID. This gets generated when AppVirality receives request for campaign for the first time.
+AppVirality generates user referral code as soon as user requests for a campaign. The referral code depends on the campaign that user interested to participate. Referral code is nothing but campaign participation ID. This gets generated when AppVirality receives request for campaign from a user for the first time.
 
 We can get the referral code with the help of following code block  
 
