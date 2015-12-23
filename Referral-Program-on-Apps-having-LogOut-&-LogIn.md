@@ -1,6 +1,6 @@
 Running Referral program on Mobile Apps that have LogIn and Logout functionality is a challenge.  Sometimes, multiple users login and logout with different email ids use a single mobile device.  In such cases handling fraud becomes a difficult task. Usually, referral programs are designed by treating the mobile device as personal and are tightly linked up with a user until the device is reset and all the device parameters are cross checked before rewarding the user.This is to make sure that existing users are not treated as new users. 
 
-Whereas, for App’s having Login & Logout features and having chance that multiple users can use the same device, we can’t tightly couple the device with single user. Hence we can’t use device parameters for fraud verification. To deal with such a situation, we have to use OTP check, to deal with fraud. 
+Whereas, for apps having Login & Logout features and having chance that multiple users can use the same device, we can’t tightly couple the device with single user. Hence we can’t use device parameters for fraud verification. To deal with such a situation, we have to use OTP check, to deal with fraud. 
 
 AppVirality handles such situation by providing two SDK methods. These SDK methods need to be executed when a user clicks on Logout button.
 ```java
