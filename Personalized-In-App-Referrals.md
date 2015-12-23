@@ -167,7 +167,8 @@ public void onCampaignReady(CampaignDetails campaignDetails) {
 if(campaignDetails != null) {
 //Here you can set your custom button/label visibility
 //findViewById(R.id.btnInviteFriend).setVisibility(View.VISIBLE);
-
+//Get the user referralCode
+  String myReferralCode =campaignDetails.Shortcode;
 // Now campaign details are ready, pass details to the handler
 CampaignHandler.setCampaignDetails(campaignDetails);
 }
