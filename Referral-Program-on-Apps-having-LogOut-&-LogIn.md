@@ -9,7 +9,7 @@ AppviralityAPI.init(getApplicationContext());
 ```
 #### Things to be taken care before running referral program on Apps having Login & Logout:
 
-1. Having OTP verification in Refer & Earn screen, so that the verification would get completed even before a users starts to referring his friends.
+1. Having OTP verification in Refer & Earn screen, so that the verification would get completed even before a user starts to referring his friends.
 2. Reach out to AppVirality support and ask them for necessary fraud checks to be disabled to allow multiple users to use a  single device.
 3. Implement the following method in logout button click event, to allow multiple users to use single device.
 
