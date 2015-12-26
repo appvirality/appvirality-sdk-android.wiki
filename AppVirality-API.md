@@ -16,6 +16,7 @@ INDEX
 8. [Update User details] (https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#8-update-user-details)
 9. [Approve Dynamic Coupon] (https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#9-approve-dynamic-coupon)
 10. [Check Reward Status] (https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#10-check-reward-status)
+11. [Get AppUser Details] (https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#10-get-appuser-details)
 
 1. Get Referrer Rewards
 ----------------------
@@ -676,5 +677,59 @@ Content-Type application/json
 "rewarddtlid":"797",
 "reward_status":"Suspicious",
 "comment":"Friend has No Email / Invalid Hardware ID"
+}
+```
+
+11. Get AppUser Details
+----------------------
+
+Get the details of App User.
+
+<b>Route</b>
+<pre><code>POST /v1/getappuserdetails
+
+Content-Type application/json
+</code></pre>
+
+#####<b>Input Parameters:</b>
+
+* <b>apikey</b> —  API Key of the App, get this from Dashboard > App Details
+* <b>privatekey</b> — Private key for API requests, get this from Dashboard > App Details > Change Settings > Advanced Settings
+* <b>userkey</b> — User key for the App.
+
+#####<b>Sample Input:</b>
+```json
+{
+"userkey":"588d87d8d9e89ac5d710caf68910ac5d",
+"apikey":"7ffdda00fd5c4338a9c1a44e00663648",
+"privatekey":"d1e881dc60fa4856be34a44f00d96c9a",
+}
+```
+#####<b>Response Parameters:</b>
+
+* <b>success</b> —  Call Success Response (<b>true/false</b>)
+* <b>message</b> — Information regarding the status change if any.
+* <b>userkey</b> — Unique key to identify App User
+* <b>deviceId</b> — Unique Id assigned to the device.
+* <b>EmailId</b> — Email of the user.
+* <b>AdvertiserId</b> — Advertising Id assigned by Google/Apple.
+* <b>AppUserName</b> — Name of the user provided.
+* <b>FriendReferralCode</b> — Friend's Referral Code (By whom the User is referred).
+* <b>ReferralCode</b> — User Referral Code.
+* <b>StoreID</b> — This is the ID with which you recognize the user uniquely in your store.
+
+#####<b>Sample Response:</b>
+```json
+{
+  "userkey": "d2d2be61edc8453c8cf8ec3089c9036f",
+  "deviceId": "00test0576890325442",
+  "EmailId": null,
+  "AdvertiserId": "7ebddcbf-50f0-4bd7-a271-b106648117b8",
+  "AppUserName": "test210752name",
+  "FriendReferralCode": "2def",
+  "ReferralCode": "2der",
+  "StoreID": null,
+  "success": true,
+  "message": null
 }
 ```
