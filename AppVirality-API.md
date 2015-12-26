@@ -712,11 +712,11 @@ Content-Type application/json
 * <b>userkey</b> — Unique key to identify App User
 * <b>deviceId</b> — Unique Id assigned to the device.
 * <b>EmailId</b> — Email of the user.
-* <b>AdvertiserId</b> — Device Advertising Id assigned by Google/Apple.
+* <b>DeviceAdvertisingId</b> — Device Advertising Id assigned by Google/Apple.
 * <b>AppUserName</b> — Name of the user.
 * <b>FriendReferralCode</b> — Friend's Referral Code (By whom the User is referred).
 * <b>ReferralCode</b> — User Referral Code.
-* <b>StoreID</b> — This is the ID with which you recognize the user uniquely in your store.
+* <b>UserIdInstore</b> — ID of the user in your App(helps to identify users on dashboard as you do in your app).
 
 #####<b>Sample Response:</b>
 ```json
@@ -724,11 +724,11 @@ Content-Type application/json
   "userkey": "588d87d8d9e89ac5d710caf68910ac5d",
   "deviceId": "00test0576890325442",
   "EmailId": null,
-  "AdvertiserId": "7ebddcbf-50f0-4bd7-a271-b106648117b8",
+  "DeviceAdvertisingId": "7ebddcbf-50f0-4bd7-a271-b106648117b8",
   "AppUserName": "test210752name",
   "FriendReferralCode": "2def",
   "ReferralCode": "2der",
-  "StoreID": null,
+  "UserIdInstore": null,
   "success": true,
   "message": null
 }
