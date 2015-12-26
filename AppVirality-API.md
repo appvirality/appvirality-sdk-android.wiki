@@ -721,7 +721,7 @@ Content-Type application/json
 #####<b>Sample Response:</b>
 ```json
 {
-  "userkey": "d2d2be61edc8453c8cf8ec3089c9036f",
+  "userkey": "588d87d8d9e89ac5d710caf68910ac5d",
   "deviceId": "00test0576890325442",
   "EmailId": null,
   "AdvertiserId": "7ebddcbf-50f0-4bd7-a271-b106648117b8",
