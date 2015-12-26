@@ -712,7 +712,7 @@ Content-Type application/json
 * <b>userkey</b> — Unique key to identify App User
 * <b>deviceId</b> — Unique Id assigned to the device.
 * <b>EmailId</b> — Email of the user.
-* <b>AdvertiserId</b> — Advertising Id assigned by Google/Apple.
+* <b>AdvertiserId</b> — Device Advertising Id assigned by Google/Apple.
 * <b>AppUserName</b> — Name of the user provided.
 * <b>FriendReferralCode</b> — Friend's Referral Code (By whom the User is referred).
 * <b>ReferralCode</b> — User Referral Code.
