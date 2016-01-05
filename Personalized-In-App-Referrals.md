@@ -112,6 +112,8 @@ AppviralityAPI.init(getApplicationContext());
 
 NOTE: For better user experience, please call this method in very first page i.e. before showing your app initial screen. This will not effect your app launch time since the initialization process takes place in background.
 
+NOTE: For security reasons, you may want to update details such as <b>user information</b> & <b>user conversion events(like signup/Transaction events)</b> from backend server with the help of API. Userkey is required to perform such operations using API. You can obtain userkey with the help of [init callback](https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-Init-Callback) 
+
 #### 2) <b>Set User Details:</b>
 
 Set user identity to recognize the user same as your backend system. Also, it is required to personalize the referral messages and welcome screen, which will be shown to new users upon app installation. (Friends shall be able to see the referrer's name and profile picture to increases conversion). We will also pass these user details through web-hooks to notify you on successful referral or conversion(install,signup or transaction..etc.)
