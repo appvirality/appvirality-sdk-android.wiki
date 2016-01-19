@@ -1,6 +1,6 @@
 ## Pre-requisites
 
-**Please make sure you've a campaign in live mode on AppVirality dashboard**
+**Please make sure, your campaign is in "LIVE" mode (AppVirality dashboard -> Select App -> Campaigns)**
 
 1)In [STEP 4](https://github.com/appvirality/appvirality-sdk-android/wiki/Personalized-In-App-Referrals#step-4---set-up-your-appvirality-keys) of github, along with "appvirality.appkey", do add "**appvirality.debug = true**"
 
