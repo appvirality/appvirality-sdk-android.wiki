@@ -1,6 +1,8 @@
 ## Pre-requisites
 
-1) In [STEP 4](https://github.com/appvirality/appvirality-sdk-android/wiki/Personalized-In-App-Referrals#step-4---set-up-your-appvirality-keys) of github, along with "appvirality.appkey", do add "**appvirality.debug = true**"
+**Please make sure you've a campaign in live mode on AppVirality dashboard**
+
+1)In [STEP 4](https://github.com/appvirality/appvirality-sdk-android/wiki/Personalized-In-App-Referrals#step-4---set-up-your-appvirality-keys) of github, along with "appvirality.appkey", do add "**appvirality.debug = true**"
 
 ![Alt text](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/debug-true_with_border.jpg?raw=true "Code sample")
 
