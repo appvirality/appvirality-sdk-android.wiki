@@ -525,7 +525,7 @@ Content-Type application/json
 	"eventName": "Transaction",
 	"transactionValue": "250.00",
 	"transactionUnit": "$",
-	"extrainfo": "%7B%22OrderID%22%3A%22465%22%2C%22Ordernote%22%3A%22CashonDelivery%22%7D"
+	"extrainfo": "%7B%22OrderID%22%3A%22465%22%2C%22Ordernote%22%3A%22CashonDelivery%22%7D",
         "tskey": 1453300397
 }
 ```
