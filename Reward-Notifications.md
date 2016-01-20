@@ -8,7 +8,7 @@ Reward notifications through Web hooks are user-defined HTTP post backs which ar
 
 <b>NOTE:</b> Web hook call expects HTTP <b>200 OK</b> Status Code as response. In case of any failure, the re-send call attempt is made for a maximum of 5 times.
 
-![Alt Webhook Configuration](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/Webhook_Config.jpg?raw=true)
+![Alt Webhook Configuration](https://github.com/appvirality/appvirality-sdk-android/blob/master/images/Webhook_Config.png?raw=true)
 
 <b>Secure Key</b> – This is a key parameter that is set by you to identify AppVirality as an authorized server to call the web hook.
 
