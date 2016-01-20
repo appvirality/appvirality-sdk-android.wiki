@@ -514,6 +514,7 @@ Content-Type application/json
 * <b>transactionValue</b> —  Transaction amount
 * <b>transactionUnit</b> —  Transaction currency unit
 * <b>extrainfo</b> —  Custom Info which is stored across the event and will be provided on query of rewards. It is generally used to save transaction information which can be used to cross check later while rewarding. Extra Info is expected in encoded Uri format.
+* <b>tskey</b> — Unique Integer for an Event to avoid duplicate rewards on retry. (Eg: Unix Timestamp 1453300397)
 
 #####<b>Sample Input:</b>
 ```json
@@ -525,6 +526,7 @@ Content-Type application/json
 	"transactionValue": "250.00",
 	"transactionUnit": "$",
 	"extrainfo": "%7B%22OrderID%22%3A%22465%22%2C%22Ordernote%22%3A%22CashonDelivery%22%7D"
+        "tskey": 1453300397
 }
 ```
 #####<b>Response Parameters:</b>
