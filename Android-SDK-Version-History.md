@@ -1,4 +1,13 @@
-#### Current Version - [1.1.19](https://github.com/appvirality/AppVirality-Android-SDK)
+#### Current Version - [1.1.20](https://github.com/appvirality/AppVirality-Android-SDK)
+
+
+#### Version - 1.1.20
+
+###### Major Changes:
+
+1. Added ReferralCode replacement token in social share messages.
+2. Used “isReferrerConfirmed” parameters in Getuser call response to
+determine when to submit referral code by calling “setreferrercode”.
 
 #### Version - 1.1.19
 
