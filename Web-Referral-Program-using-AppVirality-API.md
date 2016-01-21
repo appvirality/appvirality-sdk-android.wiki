@@ -22,6 +22,7 @@ Content-Type application/json
 "apikey":"763502957c434314b613d42400ac7a7f",
 "privatekey":"8a433343ee8241a10419212415496579",
 "avClick":"ae5751d8f7cc2f87c75ab7fb52eb21cd4d977bf184956a15522339c55eb1713d",
+"ReferrerCode":"e3f31",
 "EmailId":"myemail@domain.com",
 "AppUserName":"Myname",
 "UserIdInstore":"HYD78890",
@@ -40,6 +41,7 @@ Content-Type application/json
 * <b>apikey</b> —  API Key of the App, get this from Dashboard > App Details
 * <b>privatekey</b> — Private key for API requests, get this from Dashboard > App Details > Change Settings > Advanced Settings
 * <b>avClick</b> — AppVirality Click ID, this is query string parameter "avclk" value, this will be available if a user visits your website by clicking on the referral link. If the user is already registered with you don't send this parameter.
+* <b>ReferrerCode</b> — Friend's Referral Code, user will be attributed to his friend when on providing his friend referral code.
 * <b>EmailId</b> — User Email Address, with which he has signed up.
 * <b>AppUserName</b> — Name of the User
 * <b>UserIdInstore</b> — This is the ID with which you recognize the user uniquely in your store.
@@ -130,4 +132,3 @@ Use this call to check the referrer/friend available balance and under review cr
 Please visit the API documentation [STEP - 6](https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#6-get-referrerfriend-balance) on how to get user balance.
 
 <b>Live Sample :</b> [http://referral.roi2solutions.com](http://referral.roi2solutions.com)
-
