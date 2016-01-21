@@ -137,6 +137,8 @@ Please visit the API documentation [STEP - 6](https://github.com/appvirality/app
 
 Use this call to register an email as a test user, in order to register using the same email while testing.
 
+<b>NOTE - </b> It is mandatory to click on "Add Test Device" button in the AppVirality Dashboard -> Test Devices page before you execute this call. It will give a window of 30 sec to register the email for testing. 
+
 <b>Route</b>
 <pre><code>POST /v1/webdebugregister
 
