@@ -132,3 +132,43 @@ Use this call to check the referrer/friend available balance and under review cr
 Please visit the API documentation [STEP - 6](https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#6-get-referrerfriend-balance) on how to get user balance.
 
 <b>Live Sample :</b> [http://referral.roi2solutions.com](http://referral.roi2solutions.com)
+
+<H4>STEP 7 - Register Email for Testing</H4>
+
+Use this call to register an email as a test user, in order to register using the same email while testing.
+
+<b>Route</b>
+<pre><code>POST /v1/webdebugregister
+
+Content-Type application/json
+</code></pre>
+
+#####<b>Sample Input:</b>
+
+```json
+{
+"apikey":"004d37de619e41777eb7a4f800715468",
+"privatekey":"0ef86e6ee69017abb18aa50900554688",
+"email":"test1998@gmail.com"
+}
+   
+```
+
+#####<b>Input Parameters:</b>
+
+* <b>apikey</b> —  API Key of the App, get this from Dashboard > App Details
+* <b>privatekey</b> — Private key for API requests, get this from Dashboard > App Details > Change Settings > Advanced Settings
+* <b>email</b> — User Email Address, with which he has signed up.
+
+#####<b>Sample Response:</b>
+
+```json
+{
+  "success": true,
+  "message": null
+}
+```
+#####<b>Response Parameters:</b>
+
+* <b>success</b> —  returns true when successfully registered
+* <b>message</b> — message if any
