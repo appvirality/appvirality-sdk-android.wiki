@@ -89,7 +89,7 @@ This completes one basic cycle of testing. You might want to repeat the tests wi
 
 If you’ve any queries, feel free to email me at **lax [at] appvirality.com**.
 
-<H3>Need more Customization:</H3>
+<H3>Help on other topics:</H3>
 
 Please have a look at our [Wiki page](https://github.com/appvirality/appvirality-sdk-android/wiki)
 
