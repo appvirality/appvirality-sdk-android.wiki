@@ -737,7 +737,7 @@ Content-Type application/json
 ```
 
 
-<H3>Need more Customization:</H3>
+<H3>Help on other topics:</H3>
 
 Please have a look at our [Wiki page](https://github.com/appvirality/appvirality-sdk-android/wiki)
 
