@@ -829,15 +829,6 @@ Content-Type application/json
                     "displayorder": null
                 },
                 {
-                    "socialActionId": 13,
-                    "socialActionName": "Line",
-                    "sharetitle": "refer+your+friend+and+get+%3cbr%3e10+points+bla+bla",
-                    "ShareMessage": "Just+found+a+great+app!+I%27m+sure+you+will+like+it+too%3a+SHARE_URL.+Use+my+referral+code+SHARE_CODE",
-                    "ShareImageURL": "1growthcampaign064728-09242015e2e92.png",
-                    "ShareURL": "",
-                    "displayorder": null
-                },
-                {
                     "socialActionId": 14,
                     "socialActionName": "CustomLink",
                     "sharetitle": "refer+your+friend+and+get+%3cbr%3e10+points+bla+bla",
