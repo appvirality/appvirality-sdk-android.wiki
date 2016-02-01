@@ -88,13 +88,8 @@ Add the following code block if you don't have <b>INSTALL_REFERRER</b> in your m
 If you already have <b>INSTALL_REFERRER</b> broadcast receiver, use following code block in your onReceive method:
 
 ```java
-public class AppviralityInstallReferrerReceiver extends BroadcastReceiver {
-	@Override
-	public void onReceive(Context context, Intent intent) {
 		String referrer = intent.getStringExtra("referrer");
 		AppviralityAPI.setBroadcastReferrerString(context, referrer);
-	}
-}
 ```
 (or)
 
