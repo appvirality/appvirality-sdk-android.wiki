@@ -802,26 +802,8 @@ Content-Type application/json
                     "displayorder": null
                 },
                 {
-                    "socialActionId": 2,
-                    "socialActionName": "Twitter",
-                    "sharetitle": "",
-                    "ShareMessage": "Just+found+a+great+app!+I%27m+sure+you+will+like+it+too%3a+SHARE_URL.+Use+my+referral+code+SHARE_CODE",
-                    "ShareImageURL": "",
-                    "ShareURL": "",
-                    "displayorder": null
-                },
-                {
                     "socialActionId": 3,
                     "socialActionName": "WhatsApp",
-                    "sharetitle": "refer+your+friend+and+get+%3cbr%3e10+points+bla+bla",
-                    "ShareMessage": "Just+found+a+great+app!+I%27m+sure+you+will+like+it+too%3a+SHARE_URL.+Use+my+referral+code+SHARE_CODE",
-                    "ShareImageURL": "1growthcampaign064728-09242015e2e92.png",
-                    "ShareURL": "",
-                    "displayorder": null
-                },
-                {
-                    "socialActionId": 4,
-                    "socialActionName": "Messaging",
                     "sharetitle": "refer+your+friend+and+get+%3cbr%3e10+points+bla+bla",
                     "ShareMessage": "Just+found+a+great+app!+I%27m+sure+you+will+like+it+too%3a+SHARE_URL.+Use+my+referral+code+SHARE_CODE",
                     "ShareImageURL": "1growthcampaign064728-09242015e2e92.png",
@@ -838,56 +820,11 @@ Content-Type application/json
                     "displayorder": null
                 },
                 {
-                    "socialActionId": 6,
-                    "socialActionName": "Instagram",
-                    "sharetitle": "",
-                    "ShareMessage": "Just+found+a+great+app!+I%27m+sure+you+will+like+it+too%3a+SHARE_URL.+Use+my+referral+code+SHARE_CODE",
-                    "ShareImageURL": "http://www.planwallpaper.com/static/images/Winter-Tiger-Wild-Cat-Images.jpg",
-                    "ShareURL": "",
-                    "displayorder": null
-                },
-                {
-                    "socialActionId": 7,
-                    "socialActionName": "WeChat",
-                    "sharetitle": "refer+your+friend+and+get+%3cbr%3e10+points+bla+bla",
-                    "ShareMessage": "Just+found+a+great+app!+I%27m+sure+you+will+like+it+too%3a+SHARE_URL.+Use+my+referral+code+SHARE_CODE",
-                    "ShareImageURL": "1growthcampaign064728-09242015e2e92.png",
-                    "ShareURL": "",
-                    "displayorder": null
-                },
-                {
-                    "socialActionId": 8,
-                    "socialActionName": "GooglePlus",
-                    "sharetitle": "refer+your+friend+and+get+%3cbr%3e10+points+bla+bla",
-                    "ShareMessage": "Just+found+a+great+app!+I%27m+sure+you+will+like+it+too%3a+SHARE_URL.+Use+my+referral+code+SHARE_CODE",
-                    "ShareImageURL": "1growthcampaign064728-09242015e2e92.png",
-                    "ShareURL": "",
-                    "displayorder": null
-                },
-                {
                     "socialActionId": 10,
                     "socialActionName": "Pinterest",
                     "sharetitle": "",
                     "ShareMessage": "Just+found+a+great+app!+I%27m+sure+you+will+like+it+too%3a+SHARE_URL.+Use+my+referral+code+SHARE_CODE",
                     "ShareImageURL": "http://www.planwallpaper.com/static/images/Winter-Tiger-Wild-Cat-Images.jpg",
-                    "ShareURL": "",
-                    "displayorder": null
-                },
-                {
-                    "socialActionId": 11,
-                    "socialActionName": "HangOuts",
-                    "sharetitle": "refer+your+friend+and+get+%3cbr%3e10+points+bla+bla",
-                    "ShareMessage": "Just+found+a+great+app!+I%27m+sure+you+will+like+it+too%3a+SHARE_URL.+Use+my+referral+code+SHARE_CODE",
-                    "ShareImageURL": "1growthcampaign064728-09242015e2e92.png",
-                    "ShareURL": "",
-                    "displayorder": null
-                },
-                {
-                    "socialActionId": 12,
-                    "socialActionName": "Messenger",
-                    "sharetitle": "refer+your+friend+and+get+%3cbr%3e10+points+bla+bla",
-                    "ShareMessage": "Just+found+a+great+app!+I%27m+sure+you+will+like+it+too%3a+SHARE_URL.+Use+my+referral+code+SHARE_CODE",
-                    "ShareImageURL": "1growthcampaign064728-09242015e2e92.png",
                     "ShareURL": "",
                     "displayorder": null
                 },
@@ -908,57 +845,9 @@ Content-Type application/json
                     "ShareImageURL": "1growthcampaign064728-09242015e2e92.png",
                     "ShareURL": "",
                     "displayorder": null
-                },
-                {
-                    "socialActionId": 15,
-                    "socialActionName": "InviteContacts",
-                    "sharetitle": "refer+your+friend+and+get+%3cbr%3e10+points+bla+bla",
-                    "ShareMessage": "Just+found+a+great+app!+I%27m+sure+you+will+like+it+too%3a+SHARE_URL.+Use+my+referral+code+SHARE_CODE",
-                    "ShareImageURL": "1growthcampaign064728-09242015e2e92.png",
-                    "ShareURL": "",
-                    "displayorder": null
-                },
-                {
-                    "socialActionId": 16,
-                    "socialActionName": "AppInvite",
-                    "sharetitle": "Referrer+link",
-                    "ShareMessage": "",
-                    "ShareImageURL": "http://www.planwallpaper.com/static/images/Winter-Tiger-Wild-Cat-Images.jpg",
-                    "ShareURL": "",
-                    "displayorder": null
                 }
             ],
             "RewardRules": [
-                {
-                    "CampaignId": 283,
-                    "RewardUserType": "Referrer",
-                    "EventName": "Install",
-                    "Reward": "10",
-                    "RewardUnit": "points",
-                    "RewardFrequency": "1",
-                    "MinTranValue": "",
-                    "MaxRewardAmount": ""
-                },
-                {
-                    "CampaignId": 283,
-                    "RewardUserType": "Friend",
-                    "EventName": "Install",
-                    "Reward": "10",
-                    "RewardUnit": "points",
-                    "RewardFrequency": "1",
-                    "MinTranValue": "",
-                    "MaxRewardAmount": ""
-                },
-                {
-                    "CampaignId": 283,
-                    "RewardUserType": "Friend",
-                    "EventName": "Transaction",
-                    "Reward": "10",
-                    "RewardUnit": "points",
-                    "RewardFrequency": "0",
-                    "MinTranValue": "100",
-                    "MaxRewardAmount": ""
-                },
                 {
                     "CampaignId": 283,
                     "RewardUserType": "Friend",
