@@ -766,17 +766,6 @@ Content-Type application/json
 ```
 #####<b>Response Parameters:</b>
 
-* <b>success</b> —  Call Success Response (<b>true/false</b>)
-* <b>message</b> — Information regarding the status change if any.
-* <b>userkey</b> — Unique key to identify App User
-* <b>deviceId</b> — Unique Id assigned to the device.
-* <b>EmailId</b> — Email of the user.
-* <b>DeviceAdvertisingId</b> — Advertising Id assigned to Device by Google/Apple.
-* <b>AppUserName</b> — Name of the user.
-* <b>FriendReferralCode</b> — Friend's Referral Code (By whom the User is referred).
-* <b>ReferralCode</b> — User Referral Code.
-* <b>UserIdInstore</b> — ID of the user in your App(helps to identify users on dashboard as you do in your app).
-
 #####<b>Sample Response:</b>
 ```json
 {
