@@ -17,7 +17,7 @@ INDEX
 9. [Approve Dynamic Coupon] (https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#9-approve-dynamic-coupon)
 10. [Check Reward Status] (https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#10-check-reward-status)
 11. [Get AppUser Details] (https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#11-get-appuser-details)
-12. [Get Campaign] (https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#11-get-campaign)
+12. [Get Campaign] (https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#12-get-campaign)
 
 1. Get Referrer Rewards
 ----------------------
