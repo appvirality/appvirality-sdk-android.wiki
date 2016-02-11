@@ -48,12 +48,23 @@ NOTE: Rewards will be processed in all the cases.
 
 Instead of user entering his friends referral code manually, we can auto populate his friends referral code. Use AppVirality [init callback](https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-Init-Callback) to get the referral code after [initializing](https://github.com/appvirality/appvirality-sdk-android/wiki/Personalized-In-App-Referrals#1-imp-before-start-using-appvirality-features-initialize-the-appvirality-sdk-by-calling-appviralityapiinit-in-oncreate-method-of-your-application-splash-activity-class--) the AppVirality SDK.
 
+#### Android
+
 ```java
                 String referralCode = AppviralityAPI.getFriendReferralCode();
 ```
 
 NOTE: If you are taking advantage of Google Install referrer, you need not wait for AppVirality init callback method for referral code. You can directly call the above method to populate the referral code during user signup.
 
+#### iOS
+
+Referrer Code is available in Init callback.i.e. in referrerDetails.
+
+```objc
+[AppVirality initWithApiKey:@"YOUR-APP-KEY" OnCompletion:^(NSDictionary *referrerDetails,NSError*error) {
+            NSLog(@"User has Referrer %@", referrerDetails);
+        }];
+```
 ### How to send user entered/auto populated referral code back to AppVirality for attribution and reward processing?
 
 Please use the following callback method to send back the user entered referral code. This will be used if the user is not attributed using Deep link(due to network changes/IP changes) or if user installs the App directly without clicking on referral link.
@@ -96,8 +107,19 @@ NOTE: If you have opted for "Only Referral Code" attribution setting, please mak
 ```
 
 ### How to get user referral code to invite their friends?
+
+#### Android
 ```java
 String myReferralCode =campaignDetails.Shortcode;
+```
+
+#### iOS
+
+```objc
+[AppVirality showGrowthHack:growthHack completion:^(NSDictionary *campaignDetails,NSError*error) {
+NSString * myReferralCode = [campaignDetails valueForKey:@"shortcode"];
+}];
+    
 ```
 AppVirality generates user referral code as soon as user requests for a campaign. The referral code depends on the campaign that user interested to participate. Referral code is nothing but campaign participation ID. This gets generated when AppVirality receives request for campaign from a user for the first time.
 
