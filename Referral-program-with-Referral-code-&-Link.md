@@ -48,7 +48,7 @@ NOTE: Rewards will be processed in all the cases.
 
 Instead of user entering his friends referral code manually, we can auto populate his friends referral code. Use AppVirality [init callback](https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-Init-Callback) to get the referral code after [initializing](https://github.com/appvirality/appvirality-sdk-android/wiki/Personalized-In-App-Referrals#1-imp-before-start-using-appvirality-features-initialize-the-appvirality-sdk-by-calling-appviralityapiinit-in-oncreate-method-of-your-application-splash-activity-class--) the AppVirality SDK.
 
-#### Android
+##### Android
 
 ```java
                 String referralCode = AppviralityAPI.getFriendReferralCode();
@@ -56,7 +56,7 @@ Instead of user entering his friends referral code manually, we can auto populat
 
 NOTE: If you are taking advantage of Google Install referrer, you need not wait for AppVirality init callback method for referral code. You can directly call the above method to populate the referral code during user signup.
 
-#### iOS
+##### iOS
 
 Referrer Code is available in Init callback.i.e. in referrerDetails.
 
