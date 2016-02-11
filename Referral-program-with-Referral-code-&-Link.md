@@ -69,7 +69,7 @@ Referrer Code is available in Init callback.i.e. in referrerDetails.
 
 Please use the following callback method to send back the user entered referral code. This will be used if the user is not attributed using Deep link(due to network changes/IP changes) or if user installs the App directly without clicking on referral link.
 
-#### Android
+##### Android
 
 ```java
 String referralcode = "AV7YZ";
@@ -92,7 +92,7 @@ AppviralityAPI.SubmitReferralCode(referralcode, new AppviralityAPI.SubmitReferra
 
 NOTE: If you have opted for "Only Referral Code" attribution setting, please make sure to execute the above callback before sending any conversion events(i.e. Signup,Transaction..etc)
 
-#### iOS
+##### iOS
 
 ```objc
 [AppVirality submitReferralCode:self.txtReferrerCode.text completion:^(BOOL success, NSError *error) {
@@ -108,12 +108,12 @@ NOTE: If you have opted for "Only Referral Code" attribution setting, please mak
 
 ### How to get user referral code to invite their friends?
 
-#### Android
+##### Android
 ```java
 String myReferralCode =campaignDetails.Shortcode;
 ```
 
-#### iOS
+##### iOS
 
 ```objc
 [AppVirality showGrowthHack:growthHack completion:^(NSDictionary *campaignDetails,NSError*error) {
