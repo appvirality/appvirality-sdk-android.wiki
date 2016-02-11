@@ -58,6 +58,8 @@ NOTE: If you are taking advantage of Google Install referrer, you need not wait 
 
 Please use the following callback method to send back the user entered referral code. This will be used if the user is not attributed using Deep link(due to network changes/IP changes) or if user installs the App directly without clicking on referral link.
 
+#### Android
+
 ```java
 String referralcode = "AV7YZ";
 
@@ -78,6 +80,20 @@ AppviralityAPI.SubmitReferralCode(referralcode, new AppviralityAPI.SubmitReferra
 ```
 
 NOTE: If you have opted for "Only Referral Code" attribution setting, please make sure to execute the above callback before sending any conversion events(i.e. Signup,Transaction..etc)
+
+#### iOS
+
+```objc
+[AppVirality submitReferralCode:self.txtReferrerCode.text completion:^(BOOL success, NSError *error) {
+            if (success) {
+                NSLog(@"Referral Code applied Successfully");
+            }
+            else{
+                NSLog(@"Invalid Referral Code");
+            }
+            
+        }];
+```
 
 ### How to get user referral code to invite their friends?
 ```java
