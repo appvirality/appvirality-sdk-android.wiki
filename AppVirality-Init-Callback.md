@@ -13,7 +13,7 @@ Use the following block to get the userkey and hasReferrer values. userkey is re
                 String userkey = instance.getUserKey();
                 boolean hasReferrer = instance.hasReferrer();
                 String referralCode = AppviralityAPI.getFriendReferralCode();
-// The status of isExistingUser will not be changed until user un-install and re-install the App again
+                // The status of isExistingUser will not be changed until user un-install and re-install the App again
 				boolean isExistingUser = instance.isExistingUser();
 				Log.i("AV isExisting User: ",""+ isExistingUser);
             }
