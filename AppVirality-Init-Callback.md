@@ -13,6 +13,9 @@ Use the following block to get the userkey and hasReferrer values. userkey is re
                 String userkey = instance.getUserKey();
                 boolean hasReferrer = instance.hasReferrer();
                 String referralCode = AppviralityAPI.getFriendReferralCode();
+// The status of isExistingUser will not be changed until user un-install and re-install the App again
+				boolean isExistingUser = instance.isExistingUser();
+				Log.i("AV isExisting User: ",""+ isExistingUser);
             }
         });
 ```
@@ -20,5 +23,7 @@ Use the following block to get the userkey and hasReferrer values. userkey is re
 hasReferrer -  Returns bool value True, if the user has a Referrer.
 
 getUserKey - Returns UserKey as string.
+
+isExistingUser - Returns True if the user is an existing user. The value of this property will be changed only if the user un-install and re-installs the App. If you are planing to use this property, please maintain it's value in shared preferences and update the value of shared Preference variable to "True" after showing welcome screen.  
 
 NOTE: [Initialize](https://github.com/appvirality/appvirality-sdk-android/wiki/Personalized-In-App-Referrals#1-imp-before-start-using-appvirality-features-initialize-the-appvirality-sdk-by-calling-appviralityapiinit-in-oncreate-method-of-your-application-splash-activity-class--) the AppVirality SDK before using the above callback.
