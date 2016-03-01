@@ -18,8 +18,8 @@ INDEX
 10. [Check Reward Status] (https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#10-check-reward-status)
 11. [Get AppUser Details] (https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#11-get-appuser-details)
 12. [Get Campaign] (https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#12-get-campaign)
-13. [Add Test Device] (https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#12-get-campaign)
-14. [Reset Test Device] (https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#12-get-campaign)
+13. [Add Test Device] (https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#13-add-test-device)
+14. [Reset Test Device] (https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#14-Reset-test-device)
 
 
 1. Get Referrer Rewards
