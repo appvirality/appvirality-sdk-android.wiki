@@ -18,8 +18,8 @@ INDEX
 10. [Check Reward Status] (https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#10-check-reward-status)
 11. [Get AppUser Details] (https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#11-get-appuser-details)
 12. [Get Campaign] (https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#12-get-campaign)
-13. [Add TestDevice] (https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#12-get-campaign)
-14. [Reset TestDevice] (https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#12-get-campaign)
+13. [Add Test Device] (https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#12-get-campaign)
+14. [Reset Test Device] (https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#12-get-campaign)
 
 
 1. Get Referrer Rewards
@@ -911,7 +911,7 @@ Content-Type application/json
 It helps to Reset Test Device.
 
 <b>Route</b>
-<pre><code>POST /v1/addtestdevice
+<pre><code>POST /v1/resettestdevice
 
 Content-Type application/json
 </code></pre>
@@ -942,6 +942,7 @@ Content-Type application/json
   "message": null
 }
 ```
+
 
 <H3>Help on other topics:</H3>
 
