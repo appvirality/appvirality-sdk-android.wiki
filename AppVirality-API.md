@@ -18,6 +18,9 @@ INDEX
 10. [Check Reward Status] (https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#10-check-reward-status)
 11. [Get AppUser Details] (https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#11-get-appuser-details)
 12. [Get Campaign] (https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#12-get-campaign)
+13. [Add TestDevice] (https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#12-get-campaign)
+14. [Reset TestDevice] (https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#12-get-campaign)
+
 
 1. Get Referrer Rewards
 ----------------------
@@ -777,7 +780,7 @@ Content-Type application/json
             "OfferTitle": "refer+your+friend+and+get+%3cbr%3e10+points+bla+bla",
             "OfferDescription": "get+10+Rs+if+your+friend+installs%2csignup+and+transaction",
             "CampaignStartDate": "Jul 06, 2015 12:00:00 AM",
-            "CampaignTerms": "%e2%80%a2%09You+are+here%3a+Home%c2%bb+Political+News%0a%e2%80%a2%09Politician+Turns+TV+Host+For+Money%3f%0a%e2%80%a2%09December+9th%2c+2015%2c+05%3a26+PM+IST%0a%0a%e2%80%a2%09After+severe+poll+drubbing+in+the+general+elections+and+losing+his+own+seat%2c+Dr+Jayaprakash+Narayan%2c+well-known+as+Lok+Satta+JP+in+political+circles%2c+is+returning+to+Television.+JP+is+going+to+host+a+TV+show+in+a+regional+news+channel+(HMTV)+and+planning+to+get+closer+to+the+public.+JP%27s+show+is+christened+as+Dasa+Disa.+Given+that+the+channel%27s+claim+to+fame+was+%27AP+Dasa+Disa%27+which+made+it+popular%2c+the+channel+wants+to+revive+the+show+with+Dr+JP+by+raising+current+social%2c+political+issues.%0a%0a%3cimg+src%3d%22http%3a%2f%2fwww.gulte.com%2fcontent%2f2016%2f01%2fnews%2f1452157738-1511.jpg%22+alt%3d%22Pawan+Kalyan+Entry+Into+Small+Screen%22+title%3d%22Pawan+Kalyan+Entry+Into+Small+Screen%22%3e",
+            "CampaignTerms": "terms",
             "LaunchMessage": "text+message",
             "GrowthHackName": "Word_of_Mouth",
             "SocialActions": [
@@ -864,6 +867,81 @@ Content-Type application/json
 }
 ```
 
+13. Add Test Device
+----------------------
+
+It helps to Add Test Device.To add test device, please click on "Add Test Device" button in AV Dashboard > Test Devices page. After clicking on button within 30 sec execute the following API.
+
+<b>Route</b>
+<pre><code>POST /v1/addtestdevice
+
+Content-Type application/json
+</code></pre>
+
+#####<b>Input Parameters:</b>
+
+* <b>apikey</b> —  API Key of the App, get this from Dashboard > App Details
+* <b>privatekey</b> — Private key for API requests, get this from Dashboard > App Details > Change Settings > Advanced Settings
+* <b>DeviceID</b> — Device ID of the Mobile.
+
+#####<b>Sample Input:</b>
+```json
+{
+"apikey":"7b808b1f934448db8463a4c60091c49b",
+"privatekey":"097262223465191eda4ec006d601b",
+"deviceid":"d3e7190ac98140faa9932e89f2ba84e3"
+}
+```
+#####<b>Response Parameters:</b>
+
+* <b>success</b> —  Call Success Response (<b>true/false</b>)
+* <b>message</b> — Information regarding the status change if any.
+
+#####<b>Sample Response:</b>
+```json
+{
+  "success": true,
+  "message": null
+}
+```
+
+14. Reset Test Device
+----------------------
+
+It helps to Reset Test Device.
+
+<b>Route</b>
+<pre><code>POST /v1/addtestdevice
+
+Content-Type application/json
+</code></pre>
+
+#####<b>Input Parameters:</b>
+
+* <b>apikey</b> —  API Key of the App, get this from Dashboard > App Details
+* <b>privatekey</b> — Private key for API requests, get this from Dashboard > App Details > Change Settings > Advanced Settings
+* <b>DeviceID</b> — Device ID of the Mobile.
+
+#####<b>Sample Input:</b>
+```json
+{
+"apikey":"7b808b1f934448db8463a4c60091c49b",
+"privatekey":"097262223465191eda4ec006d601b",
+"deviceid":"d3e7190ac98140faa9932e89f2ba84e3"
+}
+```
+#####<b>Response Parameters:</b>
+
+* <b>success</b> —  Call Success Response (<b>true/false</b>)
+* <b>message</b> — Information regarding the status change if any.
+
+#####<b>Sample Response:</b>
+```json
+{
+  "success": true,
+  "message": null
+}
+```
 
 <H3>Help on other topics:</H3>
 
