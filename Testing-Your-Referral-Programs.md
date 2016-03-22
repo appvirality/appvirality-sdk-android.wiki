@@ -22,7 +22,11 @@ Going forward, **Device-A** acts as Referrer and **Device-B** acts as Friend.
 
 ## Step by Step Guide
 
-### Listing Test Devices
+You can add test devices either through API or Dashboard.
+
+### Listing Test Devices [via API](https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API#13-add-test-device)
+### Listing Test Devices via Dashboard
+
 
 4) Go to AppVirality dashboard → Test Devices
 
