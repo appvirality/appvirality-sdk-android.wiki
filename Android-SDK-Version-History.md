@@ -1,5 +1,22 @@
 #### Current Version - [1.1.22](https://github.com/appvirality/AppVirality-Android-SDK)
 
+#### Version - 1.1.22
+
+###### Major Changes:
+
+1. Added New callback to Initialize the SDK with UserEmail and
+ReferralCode. This is Required for Apps which has Signup/SignIn and want to have unique ReferralCode.
+2. Added New API V1.1.2 for Campaign Details to return unique Referral
+Code across all platforms. Invite link remains different across all
+platforms to track platform specific stats.
+
+#### Version - 1.1.21
+
+###### Major Changes:
+
+1. Introduced new property “isExistingUser” , this will help to identify
+is the user is existing user or new user. This property will not be
+changed until App re-install.
 
 #### Version - 1.1.20
 
