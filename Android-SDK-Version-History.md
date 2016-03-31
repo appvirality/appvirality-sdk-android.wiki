@@ -1,4 +1,4 @@
-#### Current Version - [1.1.20](https://github.com/appvirality/AppVirality-Android-SDK)
+#### Current Version - [1.1.22](https://github.com/appvirality/AppVirality-Android-SDK)
 
 
 #### Version - 1.1.20
