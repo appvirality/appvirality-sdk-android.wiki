@@ -1,4 +1,12 @@
-#### Current Version - [1.1.22](https://github.com/appvirality/AppVirality-Android-SDK)
+#### Current Version - [1.1.23](https://github.com/appvirality/AppVirality-Android-SDK)
+
+#### Version - 1.1.23
+
+###### Major Changes:
+
+1. fixed setreferralcode
+2. fixed SDK invocation issue due to background services.
+3. Bug fixes
 
 #### Version - 1.1.22
 
