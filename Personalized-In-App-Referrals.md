@@ -17,7 +17,7 @@ This applies for Gradle based projects. Add the following dependency to your <b>
 ```java
 dependencies {
 
-    compile 'com.appvirality:AppviralityUI:1.1.22+'
+    compile 'com.appvirality:AppviralityUI:1.1.23+'
 
 }
 ```
@@ -321,7 +321,7 @@ Sitback and watch AppVirality in action by creating the campaigns from <a href="
 Please have a look at our [Wiki page](https://github.com/appvirality/appvirality-sdk-android/wiki)
 
 1. [Getting Started With AppVirality Android SDK Integration](https://github.com/appvirality/appvirality-sdk-android#integrating-appvirality-into-your-app)
-2. [AppVirality API for referral Growth Hack](https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-API)
+2. [AppVirality API for referral Growth Hack](https://github.com/appvirality/AppVirality-API)
 3. [How to Add Test Devices & Test Referral Program](https://github.com/appvirality/appvirality-sdk-android/wiki/Testing-Your-Referral-Programs)
 4. [Using Custom Domain](https://github.com/appvirality/appvirality-sdk-android/wiki/Using-Custom-Domain)
 5. [Init Callback | hasReferrer | getUserKey](https://github.com/appvirality/appvirality-sdk-android/wiki/AppVirality-Init-Callback)
