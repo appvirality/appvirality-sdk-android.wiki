@@ -415,7 +415,7 @@ Content-Type application/json
 * <b>apikey</b> —  API Key of the App, get this from Dashboard > App Details
 * <b>privatekey</b> — Private key for API requests, get this from Dashboard > App Details > Change Settings > Advanced Settings
 * <b>rewards</b> — Rewards List
- * <b>rewardid</b> — Reward Detail ID.
+ * <b>rewardid</b> — Reward ID.
  * <b>reward_type</b> — Reward type can be <b>Coupon/InstoreCredits/Other</b>.
  * <b>status</b> — Status can be <b>Distribute/Reject</b>.
 
@@ -618,7 +618,7 @@ Content-Type application/json
 * <b>apikey</b> —  API Key of the App, get this from Dashboard > App Details
 * <b>privatekey</b> — Private key for API requests, get this from Dashboard > App Details > Change Settings > Advanced Settings
 * <b>rewards</b> — Rewards List
- * <b>rewardid</b> — Reward Detail ID.
+ * <b>rewardid</b> — Reward ID.
  * <b>reward_type</b> — Reward type can be <b>Coupon/InstoreCredits/Other</b>.
  * <b>status</b> — Status can be <b>Distribute/Reject</b>.
 
