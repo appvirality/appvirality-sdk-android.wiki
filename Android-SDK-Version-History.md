@@ -1,4 +1,10 @@
-#### Current Version - [1.1.23](https://github.com/appvirality/AppVirality-Android-SDK)
+#### Current Version - [1.1.24](https://github.com/appvirality/AppVirality-Android-SDK)
+
+#### Version - 1.1.24
+
+###### Major Changes:
+
+1. modified fraud checks according to recent google policy.
 
 #### Version - 1.1.23
 
