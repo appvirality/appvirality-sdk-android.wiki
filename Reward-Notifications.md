@@ -15,6 +15,9 @@ Reward notifications through Web hooks are user-defined HTTP post backs which ar
 #### 1) <b>On Conversion Success (Conversion Event URL) </b> 
 
 This callback is received when a successful Conversion Event is triggered. The payload contains information regarding the rewards received by Referrer and Friend.
+
+NOTE: Conversion webhook will get fired immediately on successful conversion. Fraud check will not happen by the time this webhook get's fired. Please use [Check Reward status](https://github.com/appvirality/AppVirality-API#10-check-reward-status) API before rewarding the users.
+
 <pre><code>Method POST
 Content-Type application/json</code></pre>
 
