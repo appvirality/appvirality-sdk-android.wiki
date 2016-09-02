@@ -7,10 +7,15 @@ AppVirality handles such situation by providing two SDK methods. These SDK metho
 AppviralityAPI.LogOut(getApplicationContext());
 
 ```
-When user SignUp/SignIn
+When user SignUp/SignIn, initialize the SDK with user email
 
 ```java
-			AppviralityAPI.initWithAppKey(getApplicationContext(), AV_Key, userDetails, new AppviralityAPI.InitListner() {
+JSONObject userDetails = new JSONObject();
+				
+userDetails.put("emailid", editTextEmailID.getText().toString());
+userDetails.put("referrercode", editTextrefcode.getText().toString());
+
+AppviralityAPI.initWithAppKey(getApplicationContext(), AV_Key, userDetails, new AppviralityAPI.InitListner() {
 					@Override
 					public void onInit(boolean isSuccess, JSONObject userDetails) {
 						
@@ -26,5 +31,4 @@ When user SignUp/SignIn
 
 ```java
 AppviralityAPI.LogOut(getApplicationContext());
-AppviralityAPI.init(getApplicationContext());
 ```
