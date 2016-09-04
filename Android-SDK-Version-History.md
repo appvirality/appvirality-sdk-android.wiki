@@ -1,10 +1,31 @@
-#### Current Version - [1.1.24](https://github.com/appvirality/AppVirality-Android-SDK)
+#### Current Version - [1.1.27](https://github.com/appvirality/AppVirality-Android-SDK)
+
+#### Version - 1.1.27
+
+###### Major Changes:
+
+1. AV will not access Google accounts to automatically capture EmailId.
+2. Changed API URLs to register user
+3. Encrypting sensitive user details during user registration.
+4. User location will not be used automatically for location targeting
+
+#### Version - 1.1.26
+
+###### Major Changes:
+
+  Fixed static variables reset issue on logout.
+
+#### Version - 1.1.25
+
+###### Major Changes:
+
+  Bug fixes and improvements.
 
 #### Version - 1.1.24
 
 ###### Major Changes:
 
-1. modified fraud checks according to recent google policy.
+  modified fraud checks according to recent google policy.
 
 #### Version - 1.1.23
 
