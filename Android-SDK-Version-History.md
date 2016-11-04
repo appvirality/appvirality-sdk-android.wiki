@@ -1,4 +1,39 @@
-#### Current Version - [1.1.27](https://github.com/appvirality/AppVirality-Android-SDK)
+#### Current Version - [2.0.3](https://github.com/appvirality/AppVirality-Android-SDK-2.0)
+
+
+#### Version - 2.0.3
+###### Major Changes:
+
+1. Fixed welcome screen issue while using with Check attribution call
+2. Fixed issue with campaign details after logout.
+
+#### Version - 2.0.2
+###### Major Changes:
+
+1. Fixed SDK auto init on get campaign/other calls
+2. Added product sharing features
+3. Fixed Logout and preferences clearing issue,
+4. Optimized EarningsFragment class and its layout file
+
+#### Version - 2.0.1
+###### Major Changes:
+
+1. API encoding
+2. Dropped user location auto access for user targeting
+
+#### Version - 2.0.0
+###### Major Changes:
+
+1. Initial commit, it's completely new and re-written SDK.
+2. All callback names and methods got modified.
+3. Improved request management. 
+
+#### Version - 1.1.28
+
+###### Major Changes:
+
+1. Fixed Logout issues with Shared pref
+2. Handled App Key changes
 
 #### Version - 1.1.27
 
