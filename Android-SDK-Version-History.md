@@ -1,5 +1,11 @@
-#### Current Version - [2.0.3](https://github.com/appvirality/AppVirality-Android-SDK-2.0)
+#### Current Version - [2.0.4](https://github.com/appvirality/AppVirality-Android-SDK-2.0)
 
+
+#### Version - 2.0.4
+###### Major Changes:
+
+1. Fixed issue with context
+2. Accepting referrercode in checkAttribution callback to show welcome screen in case of referrer code
 
 #### Version - 2.0.3
 ###### Major Changes:
