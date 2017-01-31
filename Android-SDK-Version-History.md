@@ -1,5 +1,37 @@
-#### Current Version - [2.0.4](https://github.com/appvirality/AppVirality-Android-SDK-2.0)
+#### Current Version - [2.0.5](https://github.com/appvirality/AppVirality-Android-SDK-2.0)
 
+
+#### Version - 2.0.5
+###### Major Changes:
+
+1. Fixed Social Action Images share issue.
+2. Improved checks to identify emulators and rooted devices.
+3. Implemented check for campaign and social action images so as to
+refresh images only if any image has been changed.
+4. Fixed memory leaks issues.
+5. Provided new method recordSocialAction() to record social actions
+incase of custom UI.
+6. Modified error messages so as to return more meaningful message in
+callbacks.
+7.Added methods to set instagram, pinterest, twitter and whatsapp share
+image paths.
+8. Modified saveConversionEvent() method arguments.
+9. Modified invokeInvite() method arguments.
+10. Added getUserKey() method in AppVirality class.
+
+#### Class or Method Name and Signature Changes:
+
+1. Class “Items” has been renamed to class “SocialItem”
+2. Method “copiedToClipboard()” doesn’t require arguments
+3. ArrayList with name “allSocialActions” in CampaignDetail Class has
+been renamed to “allSocialItems”
+4. SubmitReferralCodeListener has been modified to include additional
+response information in the callback.
+5. saveConversionEvent() method arguments have been changed. No longer
+need to provide campaign ID, added extraInfo parameter.
+6. invokeInvite() method arguments have been changed.
+7. Method setPushRegId() has been renamed to setPushToken() in
+userDetails Class
 
 #### Version - 2.0.4
 ###### Major Changes:
