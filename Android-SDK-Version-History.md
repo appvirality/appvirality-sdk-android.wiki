@@ -1,5 +1,15 @@
-#### Current Version - [2.0.5](https://github.com/appvirality/AppVirality-Android-SDK-2.0)
+#### Current Version - [2.0.6](https://github.com/appvirality/AppVirality-Android-SDK-2.0)
 
+#### Version - 2.0.6
+###### Major Changes:
+
+1. Referral Invite screen update
+2. Added new invite action - Invite from contacts
+3. Option to add custom social actions other than default.
+4. Added Config class to enable or disable features like rooted device
+check and Emulator check.
+5. Fixed multiple social action with same package name issue.
+6. Other bug fixes/improvements.
 
 #### Version - 2.0.5
 ###### Major Changes:
