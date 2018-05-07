@@ -1,4 +1,17 @@
-#### Current Version - [2.0.6](https://github.com/appvirality/AppVirality-Android-SDK-2.0)
+#### Current Version - [2.0.8](https://github.com/appvirality/AppVirality-Android-SDK-2.0)
+
+#### Version - 2.0.8
+###### Major Changes:
+
+1. No longer accessing few device parameters in line with google policy update.
+2. Handled few social channel package name changes(messaging) and multiple share intents(Facebook).
+3. Fixed display invite contacts option in post Lollipop devices.
+4. Using content uri in place of file uri, as mandated by Google in Nougat.
+
+#### Version - 2.0.7
+###### Major Changes:
+
+1. Welcome screen action button customization
 
 #### Version - 2.0.6
 ###### Major Changes:
