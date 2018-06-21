@@ -1,4 +1,13 @@
-#### Current Version - [2.0.8](https://github.com/appvirality/AppVirality-Android-SDK-2.0)
+#### Current Version - [2.0.9](https://github.com/appvirality/AppVirality-Android-SDK-2.0)
+
+#### Version - 2.0.9
+###### Major Changes:
+
+1. optimised check attribution call.
+2. Improved update user details callback.
+3. Changed image handling from external storage to internal
+4. Bug Fixes and improvements
+
 
 #### Version - 2.0.8
 ###### Major Changes:
