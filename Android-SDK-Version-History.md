@@ -1,4 +1,13 @@
-#### Current Version - [2.0.9](https://github.com/appvirality/AppVirality-Android-SDK-2.0)
+#### Current Version - [2.0.10](https://github.com/appvirality/AppVirality-Android-SDK-2.0)
+
+#### Version - 2.0.10
+###### Major Changes:
+
+1. built with target sdk version 28
+2. Implemented caching for userbalance call
+3. removed network type param in dev profile
+4. Improved request queuing to avoid duplicate calls
+5. Bug Fixes and improvements
 
 #### Version - 2.0.9
 ###### Major Changes:
