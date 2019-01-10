@@ -1,4 +1,10 @@
-#### Current Version - [2.0.10](https://github.com/appvirality/AppVirality-Android-SDK-2.0)
+#### Current Version - [2.0.11](https://github.com/appvirality/AppVirality-Android-SDK-2.0)
+
+#### Version - 2.0.11
+###### Major Changes:
+
+1. Allowed appkey to be updated
+2. Fixed sharedpref issue with Appkey changes.
 
 #### Version - 2.0.10
 ###### Major Changes:
